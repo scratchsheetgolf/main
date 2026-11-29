@@ -50,17 +50,17 @@
         "dg_id": 22231,
         "player_name": "Von Dellingshausen, Nicolai",
         "fin_text": "1",
-        "score": "-16"
-      },
-      {
-        "dg_id": 19068,
-        "player_name": "Barron, Haydn",
-        "fin_text": "T2",
-        "score": "-14"
+        "score": "-17"
       },
       {
         "dg_id": 23602,
         "player_name": "Hojgaard, Nicolai",
+        "fin_text": "T2",
+        "score": "-14"
+      },
+      {
+        "dg_id": 19068,
+        "player_name": "Barron, Haydn",
         "fin_text": "T2",
         "score": "-14"
       },
@@ -83,14 +83,14 @@
         "score": "-13"
       },
       {
-        "dg_id": 10419,
-        "player_name": "Noren, Alex",
+        "dg_id": 22322,
+        "player_name": "McKibbin, Tom",
         "fin_text": "T7",
         "score": "-12"
       },
       {
-        "dg_id": 22322,
-        "player_name": "McKibbin, Tom",
+        "dg_id": 10419,
+        "player_name": "Noren, Alex",
         "fin_text": "T7",
         "score": "-12"
       },
@@ -119,14 +119,14 @@
         "score": "-10"
       },
       {
-        "dg_id": 32593,
-        "player_name": "Morrison, Tommy",
+        "dg_id": 16841,
+        "player_name": "Lee, Min Woo",
         "fin_text": "T13",
         "score": "-9"
       },
       {
-        "dg_id": 16841,
-        "player_name": "Lee, Min Woo",
+        "dg_id": 32593,
+        "player_name": "Morrison, Tommy",
         "fin_text": "T13",
         "score": "-9"
       },
@@ -472,24 +472,24 @@
     "22231": {
       "name": "Nicolai Von Dellingshausen",
       "pos": "1",
-      "score": -16,
-      "today": 0,
-      "thru": 15,
+      "score": -17,
+      "today": -1,
+      "thru": 16,
       "rank": 1
-    },
-    "19068": {
-      "name": "Haydn Barron",
-      "pos": "T2",
-      "score": -14,
-      "today": -3,
-      "thru": 17,
-      "rank": 2
     },
     "23602": {
       "name": "Nicolai Hojgaard",
       "pos": "T2",
       "score": -14,
       "today": -7,
+      "thru": 18,
+      "rank": 2
+    },
+    "19068": {
+      "name": "Haydn Barron",
+      "pos": "T2",
+      "score": -14,
+      "today": -3,
       "thru": 18,
       "rank": 3
     },
@@ -517,19 +517,19 @@
       "thru": 18,
       "rank": 6
     },
-    "10419": {
-      "name": "Alex Noren",
-      "pos": "T7",
-      "score": -12,
-      "today": 1,
-      "thru": 15,
-      "rank": 7
-    },
     "22322": {
       "name": "Tom McKibbin",
       "pos": "T7",
       "score": -12,
       "today": 0,
+      "thru": 16,
+      "rank": 7
+    },
+    "10419": {
+      "name": "Alex Noren",
+      "pos": "T7",
+      "score": -12,
+      "today": 1,
       "thru": 16,
       "rank": 8
     },
@@ -565,19 +565,19 @@
       "thru": 18,
       "rank": 12
     },
-    "32593": {
-      "name": "Tommy Morrison",
-      "pos": "T13",
-      "score": -9,
-      "today": -4,
-      "thru": 18,
-      "rank": 13
-    },
     "16841": {
       "name": "Min Woo Lee",
       "pos": "T13",
       "score": -9,
       "today": -2,
+      "thru": 18,
+      "rank": 13
+    },
+    "32593": {
+      "name": "Tommy Morrison",
+      "pos": "T13",
+      "score": -9,
+      "today": -4,
       "thru": 18,
       "rank": 14
     },
@@ -586,7 +586,7 @@
       "pos": "T13",
       "score": -9,
       "today": 1,
-      "thru": 17,
+      "thru": 18,
       "rank": 15
     },
     "29925": {
@@ -1759,8 +1759,8 @@
     "22231": {
       "round": 4,
       "start": 1,
-      "thru": 15,
-      "today": 0,
+      "thru": 16,
+      "today": -1,
       "course": "LK",
       "rel": {
         "1": 0,
@@ -1775,7 +1775,8 @@
         "12": 0,
         "13": 0,
         "14": -1,
-        "15": 0
+        "15": 0,
+        "16": -1
       }
     },
     "12321": {
@@ -1801,30 +1802,6 @@
         "16": 0
       }
     },
-    "19068": {
-      "round": 4,
-      "start": 1,
-      "thru": 17,
-      "today": -3,
-      "course": "LK",
-      "rel": {
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": -1,
-        "9": 0,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": -1,
-        "15": 0,
-        "16": 0,
-        "17": -1
-      }
-    },
     "23602": {
       "round": 4,
       "start": 1,
@@ -1845,26 +1822,29 @@
         "18": 0
       }
     },
-    "10419": {
+    "19068": {
       "round": 4,
       "start": 1,
-      "thru": 15,
-      "today": 1,
+      "thru": 18,
+      "today": -3,
       "course": "LK",
       "rel": {
-        "1": 1,
+        "3": 0,
         "4": 0,
-        "5": -1,
+        "5": 0,
         "6": 0,
-        "7": 1,
-        "8": 1,
+        "7": 0,
+        "8": -1,
         "9": 0,
         "10": 0,
-        "11": -1,
-        "12": 1,
-        "13": -1,
+        "11": 0,
+        "12": 0,
+        "13": 0,
         "14": -1,
-        "15": -1
+        "15": 0,
+        "16": 0,
+        "17": -1,
+        "18": 0
       }
     },
     "22322": {
@@ -1890,22 +1870,27 @@
         "16": 0
       }
     },
-    "32593": {
+    "10419": {
       "round": 4,
       "start": 1,
-      "thru": 18,
-      "today": -4,
+      "thru": 16,
+      "today": 1,
       "course": "LK",
       "rel": {
-        "10": -1,
-        "11": 0,
-        "12": 0,
+        "1": 1,
+        "4": 0,
+        "5": -1,
+        "6": 0,
+        "7": 1,
+        "8": 1,
+        "9": 0,
+        "10": 0,
+        "11": -1,
+        "12": 1,
         "13": -1,
-        "14": -2,
-        "15": 1,
-        "16": 0,
-        "17": -1,
-        "18": 0
+        "14": -1,
+        "15": -1,
+        "16": 0
       }
     },
     "16841": {
@@ -1979,6 +1964,24 @@
       "today": 0,
       "course": "LK",
       "rel": {}
+    },
+    "32593": {
+      "round": 4,
+      "start": 1,
+      "thru": 18,
+      "today": -4,
+      "course": "LK",
+      "rel": {
+        "10": -1,
+        "11": 0,
+        "12": 0,
+        "13": -1,
+        "14": -2,
+        "15": 1,
+        "16": 0,
+        "17": -1,
+        "18": 0
+      }
     },
     "24369": {
       "round": 4,
@@ -2063,7 +2066,7 @@
     "28912": {
       "round": 4,
       "start": 1,
-      "thru": 17,
+      "thru": 18,
       "today": 1,
       "course": "LK",
       "rel": {
@@ -2081,7 +2084,8 @@
         "14": -1,
         "15": 1,
         "16": -1,
-        "17": 0
+        "17": 0,
+        "18": 0
       }
     },
     "19453": {
