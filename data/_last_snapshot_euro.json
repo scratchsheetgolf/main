@@ -53,6 +53,12 @@
         "score": "-17"
       },
       {
+        "dg_id": 12321,
+        "player_name": "Aphibarnrat, Kiradech",
+        "fin_text": "T2",
+        "score": "-14"
+      },
+      {
         "dg_id": 23602,
         "player_name": "Hojgaard, Nicolai",
         "fin_text": "T2",
@@ -65,45 +71,39 @@
         "score": "-14"
       },
       {
-        "dg_id": 12321,
-        "player_name": "Aphibarnrat, Kiradech",
-        "fin_text": "T4",
+        "dg_id": 22322,
+        "player_name": "McKibbin, Tom",
+        "fin_text": "T5",
         "score": "-13"
       },
       {
         "dg_id": 6430,
         "player_name": "Scott, Adam",
-        "fin_text": "T4",
+        "fin_text": "T5",
         "score": "-13"
       },
       {
         "dg_id": 21362,
         "player_name": "Hillier, Daniel",
-        "fin_text": "T4",
+        "fin_text": "T5",
         "score": "-13"
-      },
-      {
-        "dg_id": 22322,
-        "player_name": "McKibbin, Tom",
-        "fin_text": "T7",
-        "score": "-12"
       },
       {
         "dg_id": 10419,
         "player_name": "Noren, Alex",
-        "fin_text": "T7",
-        "score": "-12"
-      },
-      {
-        "dg_id": 24369,
-        "player_name": "Kobori, Kazuma",
-        "fin_text": "T7",
+        "fin_text": "T8",
         "score": "-12"
       },
       {
         "dg_id": 19453,
         "player_name": "Maguire, MJ",
-        "fin_text": "T7",
+        "fin_text": "T8",
+        "score": "-12"
+      },
+      {
+        "dg_id": 24369,
+        "player_name": "Kobori, Kazuma",
+        "fin_text": "T8",
         "score": "-12"
       },
       {
@@ -119,14 +119,14 @@
         "score": "-10"
       },
       {
-        "dg_id": 16841,
-        "player_name": "Lee, Min Woo",
+        "dg_id": 32593,
+        "player_name": "Morrison, Tommy",
         "fin_text": "T13",
         "score": "-9"
       },
       {
-        "dg_id": 32593,
-        "player_name": "Morrison, Tommy",
+        "dg_id": 16841,
+        "player_name": "Lee, Min Woo",
         "fin_text": "T13",
         "score": "-9"
       },
@@ -477,13 +477,21 @@
       "thru": 16,
       "rank": 1
     },
+    "12321": {
+      "name": "Kiradech Aphibarnrat",
+      "pos": "T2",
+      "score": -14,
+      "today": -2,
+      "thru": 17,
+      "rank": 2
+    },
     "23602": {
       "name": "Nicolai Hojgaard",
       "pos": "T2",
       "score": -14,
       "today": -7,
       "thru": 18,
-      "rank": 2
+      "rank": 3
     },
     "19068": {
       "name": "Haydn Barron",
@@ -491,61 +499,53 @@
       "score": -14,
       "today": -3,
       "thru": 18,
-      "rank": 3
+      "rank": 4
     },
-    "12321": {
-      "name": "Kiradech Aphibarnrat",
-      "pos": "T4",
+    "22322": {
+      "name": "Tom McKibbin",
+      "pos": "T5",
       "score": -13,
       "today": -1,
-      "thru": 16,
-      "rank": 4
+      "thru": 17,
+      "rank": 5
     },
     "6430": {
       "name": "Adam Scott",
-      "pos": "T4",
-      "score": -13,
-      "today": -4,
-      "thru": 18,
-      "rank": 5
-    },
-    "21362": {
-      "name": "Daniel Hillier",
-      "pos": "T4",
+      "pos": "T5",
       "score": -13,
       "today": -4,
       "thru": 18,
       "rank": 6
     },
-    "22322": {
-      "name": "Tom McKibbin",
-      "pos": "T7",
-      "score": -12,
-      "today": 0,
-      "thru": 16,
+    "21362": {
+      "name": "Daniel Hillier",
+      "pos": "T5",
+      "score": -13,
+      "today": -4,
+      "thru": 18,
       "rank": 7
     },
     "10419": {
       "name": "Alex Noren",
-      "pos": "T7",
+      "pos": "T8",
       "score": -12,
       "today": 1,
       "thru": 16,
       "rank": 8
     },
-    "24369": {
-      "name": "Kazuma Kobori",
-      "pos": "T7",
+    "19453": {
+      "name": "MJ Maguire",
+      "pos": "T8",
       "score": -12,
-      "today": -6,
+      "today": -3,
       "thru": 18,
       "rank": 9
     },
-    "19453": {
-      "name": "MJ Maguire",
-      "pos": "T7",
+    "24369": {
+      "name": "Kazuma Kobori",
+      "pos": "T8",
       "score": -12,
-      "today": -3,
+      "today": -6,
       "thru": 18,
       "rank": 10
     },
@@ -565,19 +565,19 @@
       "thru": 18,
       "rank": 12
     },
-    "16841": {
-      "name": "Min Woo Lee",
-      "pos": "T13",
-      "score": -9,
-      "today": -2,
-      "thru": 18,
-      "rank": 13
-    },
     "32593": {
       "name": "Tommy Morrison",
       "pos": "T13",
       "score": -9,
       "today": -4,
+      "thru": 18,
+      "rank": 13
+    },
+    "16841": {
+      "name": "Min Woo Lee",
+      "pos": "T13",
+      "score": -9,
+      "today": -2,
       "thru": 18,
       "rank": 14
     },
@@ -1782,8 +1782,8 @@
     "12321": {
       "round": 4,
       "start": 1,
-      "thru": 16,
-      "today": -1,
+      "thru": 17,
+      "today": -2,
       "course": "LK",
       "rel": {
         "3": 0,
@@ -1799,7 +1799,8 @@
         "13": -1,
         "14": 0,
         "15": 0,
-        "16": 0
+        "16": 0,
+        "17": -1
       }
     },
     "23602": {
@@ -1847,29 +1848,6 @@
         "18": 0
       }
     },
-    "22322": {
-      "round": 4,
-      "start": 1,
-      "thru": 16,
-      "today": 0,
-      "course": "LK",
-      "rel": {
-        "3": 1,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 0,
-        "10": 0,
-        "11": 0,
-        "12": -1,
-        "13": -1,
-        "14": 1,
-        "15": 0,
-        "16": 0
-      }
-    },
     "10419": {
       "round": 4,
       "start": 1,
@@ -1891,6 +1869,48 @@
         "14": -1,
         "15": -1,
         "16": 0
+      }
+    },
+    "22322": {
+      "round": 4,
+      "start": 1,
+      "thru": 17,
+      "today": -1,
+      "course": "LK",
+      "rel": {
+        "3": 1,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": -1,
+        "13": -1,
+        "14": 1,
+        "15": 0,
+        "16": 0,
+        "17": -1
+      }
+    },
+    "32593": {
+      "round": 4,
+      "start": 1,
+      "thru": 18,
+      "today": -4,
+      "course": "LK",
+      "rel": {
+        "10": -1,
+        "11": 0,
+        "12": 0,
+        "13": -1,
+        "14": -2,
+        "15": 1,
+        "16": 0,
+        "17": -1,
+        "18": 0
       }
     },
     "16841": {
@@ -1965,55 +1985,25 @@
       "course": "LK",
       "rel": {}
     },
-    "32593": {
+    "19453": {
       "round": 4,
       "start": 1,
       "thru": 18,
-      "today": -4,
+      "today": -3,
       "course": "LK",
       "rel": {
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": -1,
-        "14": -2,
-        "15": 1,
-        "16": 0,
-        "17": -1,
-        "18": 0
-      }
-    },
-    "24369": {
-      "round": 4,
-      "start": 1,
-      "thru": 18,
-      "today": -6,
-      "course": "LK",
-      "rel": {
-        "10": -2,
-        "11": 0,
-        "12": 0,
-        "13": 1,
-        "14": -1,
-        "15": -1,
-        "16": -1,
-        "17": 0,
-        "18": 0
-      }
-    },
-    "13944": {
-      "round": 4,
-      "start": 1,
-      "thru": 18,
-      "today": 0,
-      "course": "LK",
-      "rel": {
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 1,
         "12": 0,
         "13": 0,
         "14": 0,
-        "15": 0,
+        "15": -1,
         "16": 0,
-        "17": 0,
+        "17": -1,
         "18": 0
       }
     },
@@ -2037,6 +2027,22 @@
         "15": 0,
         "16": 0,
         "17": -1,
+        "18": 0
+      }
+    },
+    "13944": {
+      "round": 4,
+      "start": 1,
+      "thru": 18,
+      "today": 0,
+      "course": "LK",
+      "rel": {
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
         "18": 0
       }
     },
@@ -2088,25 +2094,21 @@
         "18": 0
       }
     },
-    "19453": {
+    "24369": {
       "round": 4,
       "start": 1,
       "thru": 18,
-      "today": -3,
+      "today": -6,
       "course": "LK",
       "rel": {
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 0,
-        "10": 0,
-        "11": 1,
+        "10": -2,
+        "11": 0,
         "12": 0,
-        "13": 0,
-        "14": 0,
+        "13": 1,
+        "14": -1,
         "15": -1,
-        "16": 0,
-        "17": -1,
+        "16": -1,
+        "17": 0,
         "18": 0
       }
     },
