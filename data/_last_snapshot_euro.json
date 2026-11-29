@@ -89,16 +89,16 @@
         "score": "-12"
       },
       {
-        "dg_id": 24369,
-        "player_name": "Kobori, Kazuma",
+        "dg_id": 19453,
+        "player_name": "Maguire, MJ",
         "fin_text": "T6",
         "score": "-12"
       },
       {
-        "dg_id": 19453,
-        "player_name": "Maguire, MJ",
-        "fin_text": "9",
-        "score": "-11"
+        "dg_id": 24369,
+        "player_name": "Kobori, Kazuma",
+        "fin_text": "T6",
+        "score": "-12"
       },
       {
         "dg_id": 10419,
@@ -173,8 +173,8 @@
         "score": "-8"
       },
       {
-        "dg_id": 25588,
-        "player_name": "Wilson, Andrew",
+        "dg_id": 19232,
+        "player_name": "Smyth, Trav",
         "fin_text": "T22",
         "score": "-7"
       },
@@ -209,33 +209,33 @@
         "score": "-7"
       },
       {
-        "dg_id": 19232,
-        "player_name": "Smyth, Trav",
+        "dg_id": 18157,
+        "player_name": "Proverbs, Blake",
         "fin_text": "T22",
         "score": "-7"
       },
       {
-        "dg_id": 18157,
-        "player_name": "Proverbs, Blake",
-        "fin_text": "T29",
-        "score": "-6"
+        "dg_id": 25588,
+        "player_name": "Wilson, Andrew",
+        "fin_text": "T22",
+        "score": "-7"
       },
       {
         "dg_id": 23708,
         "player_name": "Scott, Sandy",
-        "fin_text": "T29",
+        "fin_text": "T30",
         "score": "-6"
       },
       {
         "dg_id": 18239,
         "player_name": "Truslow, Austen",
-        "fin_text": "T29",
+        "fin_text": "T30",
         "score": "-6"
       },
       {
         "dg_id": 24091,
         "player_name": "Voke, Nick",
-        "fin_text": "T29",
+        "fin_text": "T30",
         "score": "-6"
       },
       {
@@ -525,20 +525,20 @@
       "thru": 16,
       "rank": 7
     },
+    "19453": {
+      "name": "MJ Maguire",
+      "pos": "T6",
+      "score": -12,
+      "today": -3,
+      "thru": 17,
+      "rank": 8
+    },
     "24369": {
       "name": "Kazuma Kobori",
       "pos": "T6",
       "score": -12,
       "today": -6,
       "thru": 18,
-      "rank": 8
-    },
-    "19453": {
-      "name": "MJ Maguire",
-      "pos": "9",
-      "score": -11,
-      "today": -2,
-      "thru": 16,
       "rank": 9
     },
     "10419": {
@@ -562,7 +562,7 @@
       "pos": "T12",
       "score": -9,
       "today": -1,
-      "thru": 16,
+      "thru": 17,
       "rank": 12
     },
     "16841": {
@@ -570,7 +570,7 @@
       "pos": "T12",
       "score": -9,
       "today": -2,
-      "thru": 17,
+      "thru": 18,
       "rank": 13
     },
     "32593": {
@@ -637,11 +637,11 @@
       "thru": 18,
       "rank": 21
     },
-    "25588": {
-      "name": "Andrew Wilson",
+    "19232": {
+      "name": "Trav Smyth",
       "pos": "T22",
       "score": -7,
-      "today": -3,
+      "today": -1,
       "thru": 18,
       "rank": 22
     },
@@ -685,25 +685,25 @@
       "thru": 18,
       "rank": 27
     },
-    "19232": {
-      "name": "Trav Smyth",
+    "18157": {
+      "name": "Blake Proverbs",
       "pos": "T22",
       "score": -7,
-      "today": -1,
+      "today": 0,
       "thru": 18,
       "rank": 28
     },
-    "18157": {
-      "name": "Blake Proverbs",
-      "pos": "T29",
-      "score": -6,
-      "today": 1,
-      "thru": 17,
+    "25588": {
+      "name": "Andrew Wilson",
+      "pos": "T22",
+      "score": -7,
+      "today": -3,
+      "thru": 18,
       "rank": 29
     },
     "23708": {
       "name": "Sandy Scott",
-      "pos": "T29",
+      "pos": "T30",
       "score": -6,
       "today": 0,
       "thru": 18,
@@ -711,7 +711,7 @@
     },
     "18239": {
       "name": "Austen Truslow",
-      "pos": "T29",
+      "pos": "T30",
       "score": -6,
       "today": -1,
       "thru": 18,
@@ -719,7 +719,7 @@
     },
     "24091": {
       "name": "Nick Voke",
-      "pos": "T29",
+      "pos": "T30",
       "score": -6,
       "today": 0,
       "thru": 18,
@@ -1725,9 +1725,7 @@
       "charge:24369:4"
     ],
     "last_ts": 1795928135.5908132,
-    "times": [
-      1795928135.5908132
-    ]
+    "times": []
   },
   "wraps": [],
   "last_leaderboard_top5": [
@@ -1842,6 +1840,26 @@
         "15": 0
       }
     },
+    "23602": {
+      "round": 4,
+      "start": 1,
+      "thru": 18,
+      "today": -7,
+      "course": "LK",
+      "rel": {
+        "8": 0,
+        "9": -1,
+        "10": 1,
+        "11": -2,
+        "12": 0,
+        "13": 0,
+        "14": -1,
+        "15": -1,
+        "16": 0,
+        "17": -2,
+        "18": 0
+      }
+    },
     "22322": {
       "round": 4,
       "start": 1,
@@ -1861,26 +1879,6 @@
         "12": -1,
         "13": -1,
         "14": 1
-      }
-    },
-    "23602": {
-      "round": 4,
-      "start": 1,
-      "thru": 18,
-      "today": -7,
-      "course": "LK",
-      "rel": {
-        "8": 0,
-        "9": -1,
-        "10": 1,
-        "11": -2,
-        "12": 0,
-        "13": 0,
-        "14": -1,
-        "15": -1,
-        "16": 0,
-        "17": -2,
-        "18": 0
       }
     },
     "6430": {
@@ -1927,8 +1925,8 @@
     "19453": {
       "round": 4,
       "start": 1,
-      "thru": 16,
-      "today": -2,
+      "thru": 17,
+      "today": -3,
       "course": "LK",
       "rel": {
         "6": 0,
@@ -1941,7 +1939,8 @@
         "13": 0,
         "14": 0,
         "15": -1,
-        "16": 0
+        "16": 0,
+        "17": -1
       }
     },
     "28984": {
@@ -1975,7 +1974,7 @@
     "29776": {
       "round": 4,
       "start": 1,
-      "thru": 16,
+      "thru": 17,
       "today": -1,
       "course": "LK",
       "rel": {
@@ -1989,7 +1988,8 @@
         "13": -1,
         "14": -1,
         "15": 0,
-        "16": 0
+        "16": 0,
+        "17": 0
       }
     },
     "13944": {
@@ -2029,7 +2029,7 @@
     "16841": {
       "round": 4,
       "start": 1,
-      "thru": 17,
+      "thru": 18,
       "today": -2,
       "course": "LK",
       "rel": {
@@ -2044,7 +2044,8 @@
         "14": 0,
         "15": -1,
         "16": 0,
-        "17": -1
+        "17": -1,
+        "18": 0
       }
     },
     "32593": {
@@ -2124,18 +2125,20 @@
       "course": "LK",
       "rel": {}
     },
-    "25588": {
+    "19232": {
       "round": 4,
       "start": 1,
       "thru": 18,
-      "today": -3,
+      "today": -1,
       "course": "LK",
       "rel": {
-        "13": 0,
+        "11": 1,
+        "12": 0,
+        "13": -1,
         "14": -1,
         "15": 0,
         "16": 0,
-        "17": -2,
+        "17": -1,
         "18": 1
       }
     },
@@ -2230,28 +2233,11 @@
         "18": 0
       }
     },
-    "19232": {
-      "round": 4,
-      "start": 1,
-      "thru": 18,
-      "today": -1,
-      "course": "LK",
-      "rel": {
-        "11": 1,
-        "12": 0,
-        "13": -1,
-        "14": -1,
-        "15": 0,
-        "16": 0,
-        "17": -1,
-        "18": 1
-      }
-    },
     "18157": {
       "round": 4,
       "start": 1,
-      "thru": 17,
-      "today": 1,
+      "thru": 18,
+      "today": 0,
       "course": "LK",
       "rel": {
         "6": 0,
@@ -2265,7 +2251,23 @@
         "14": 0,
         "15": -1,
         "16": 2,
-        "17": -1
+        "17": -1,
+        "18": -1
+      }
+    },
+    "25588": {
+      "round": 4,
+      "start": 1,
+      "thru": 18,
+      "today": -3,
+      "course": "LK",
+      "rel": {
+        "13": 0,
+        "14": -1,
+        "15": 0,
+        "16": 0,
+        "17": -2,
+        "18": 1
       }
     },
     "23549": {
