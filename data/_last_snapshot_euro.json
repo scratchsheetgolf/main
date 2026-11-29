@@ -53,44 +53,44 @@
         "score": "-16"
       },
       {
+        "dg_id": 19068,
+        "player_name": "Barron, Haydn",
+        "fin_text": "T2",
+        "score": "-14"
+      },
+      {
         "dg_id": 23602,
         "player_name": "Hojgaard, Nicolai",
-        "fin_text": "2",
+        "fin_text": "T2",
         "score": "-14"
       },
       {
         "dg_id": 12321,
         "player_name": "Aphibarnrat, Kiradech",
-        "fin_text": "T3",
-        "score": "-13"
-      },
-      {
-        "dg_id": 19068,
-        "player_name": "Barron, Haydn",
-        "fin_text": "T3",
+        "fin_text": "T4",
         "score": "-13"
       },
       {
         "dg_id": 6430,
         "player_name": "Scott, Adam",
-        "fin_text": "T3",
+        "fin_text": "T4",
         "score": "-13"
       },
       {
         "dg_id": 21362,
         "player_name": "Hillier, Daniel",
-        "fin_text": "T3",
+        "fin_text": "T4",
         "score": "-13"
-      },
-      {
-        "dg_id": 22322,
-        "player_name": "McKibbin, Tom",
-        "fin_text": "T7",
-        "score": "-12"
       },
       {
         "dg_id": 10419,
         "player_name": "Noren, Alex",
+        "fin_text": "T7",
+        "score": "-12"
+      },
+      {
+        "dg_id": 22322,
+        "player_name": "McKibbin, Tom",
         "fin_text": "T7",
         "score": "-12"
       },
@@ -119,14 +119,14 @@
         "score": "-10"
       },
       {
-        "dg_id": 16841,
-        "player_name": "Lee, Min Woo",
+        "dg_id": 32593,
+        "player_name": "Morrison, Tommy",
         "fin_text": "T13",
         "score": "-9"
       },
       {
-        "dg_id": 32593,
-        "player_name": "Morrison, Tommy",
+        "dg_id": 16841,
+        "player_name": "Lee, Min Woo",
         "fin_text": "T13",
         "score": "-9"
       },
@@ -477,53 +477,45 @@
       "thru": 15,
       "rank": 1
     },
+    "19068": {
+      "name": "Haydn Barron",
+      "pos": "T2",
+      "score": -14,
+      "today": -3,
+      "thru": 17,
+      "rank": 2
+    },
     "23602": {
       "name": "Nicolai Hojgaard",
-      "pos": "2",
+      "pos": "T2",
       "score": -14,
       "today": -7,
       "thru": 18,
-      "rank": 2
+      "rank": 3
     },
     "12321": {
       "name": "Kiradech Aphibarnrat",
-      "pos": "T3",
+      "pos": "T4",
       "score": -13,
       "today": -1,
-      "thru": 15,
-      "rank": 3
-    },
-    "19068": {
-      "name": "Haydn Barron",
-      "pos": "T3",
-      "score": -13,
-      "today": -2,
       "thru": 16,
       "rank": 4
     },
     "6430": {
       "name": "Adam Scott",
-      "pos": "T3",
+      "pos": "T4",
       "score": -13,
       "today": -4,
-      "thru": 17,
+      "thru": 18,
       "rank": 5
     },
     "21362": {
       "name": "Daniel Hillier",
-      "pos": "T3",
+      "pos": "T4",
       "score": -13,
       "today": -4,
-      "thru": 17,
+      "thru": 18,
       "rank": 6
-    },
-    "22322": {
-      "name": "Tom McKibbin",
-      "pos": "T7",
-      "score": -12,
-      "today": 0,
-      "thru": 15,
-      "rank": 7
     },
     "10419": {
       "name": "Alex Noren",
@@ -531,6 +523,14 @@
       "score": -12,
       "today": 1,
       "thru": 15,
+      "rank": 7
+    },
+    "22322": {
+      "name": "Tom McKibbin",
+      "pos": "T7",
+      "score": -12,
+      "today": 0,
+      "thru": 16,
       "rank": 8
     },
     "24369": {
@@ -565,19 +565,19 @@
       "thru": 18,
       "rank": 12
     },
-    "16841": {
-      "name": "Min Woo Lee",
-      "pos": "T13",
-      "score": -9,
-      "today": -2,
-      "thru": 18,
-      "rank": 13
-    },
     "32593": {
       "name": "Tommy Morrison",
       "pos": "T13",
       "score": -9,
       "today": -4,
+      "thru": 18,
+      "rank": 13
+    },
+    "16841": {
+      "name": "Min Woo Lee",
+      "pos": "T13",
+      "score": -9,
+      "today": -2,
       "thru": 18,
       "rank": 14
     },
@@ -586,7 +586,7 @@
       "pos": "T13",
       "score": -9,
       "today": 1,
-      "thru": 16,
+      "thru": 17,
       "rank": 15
     },
     "29925": {
@@ -1781,7 +1781,7 @@
     "12321": {
       "round": 4,
       "start": 1,
-      "thru": 15,
+      "thru": 16,
       "today": -1,
       "course": "LK",
       "rel": {
@@ -1797,14 +1797,15 @@
         "12": 0,
         "13": -1,
         "14": 0,
-        "15": 0
+        "15": 0,
+        "16": 0
       }
     },
     "19068": {
       "round": 4,
       "start": 1,
-      "thru": 16,
-      "today": -2,
+      "thru": 17,
+      "today": -3,
       "course": "LK",
       "rel": {
         "3": 0,
@@ -1820,7 +1821,8 @@
         "13": 0,
         "14": -1,
         "15": 0,
-        "16": 0
+        "16": 0,
+        "17": -1
       }
     },
     "23602": {
@@ -1841,28 +1843,6 @@
         "16": 0,
         "17": -2,
         "18": 0
-      }
-    },
-    "22322": {
-      "round": 4,
-      "start": 1,
-      "thru": 15,
-      "today": 0,
-      "course": "LK",
-      "rel": {
-        "3": 1,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 0,
-        "10": 0,
-        "11": 0,
-        "12": -1,
-        "13": -1,
-        "14": 1,
-        "15": 0
       }
     },
     "10419": {
@@ -1887,48 +1867,45 @@
         "15": -1
       }
     },
-    "6430": {
+    "22322": {
       "round": 4,
       "start": 1,
-      "thru": 17,
-      "today": -4,
+      "thru": 16,
+      "today": 0,
       "course": "LK",
       "rel": {
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": -1,
-        "9": 0,
-        "10": 0,
-        "11": 0,
-        "12": -1,
-        "13": 0,
-        "14": -1,
-        "15": 0,
-        "16": 0,
-        "17": -1
-      }
-    },
-    "21362": {
-      "round": 4,
-      "start": 1,
-      "thru": 17,
-      "today": -4,
-      "course": "LK",
-      "rel": {
+        "3": 1,
+        "4": 0,
         "5": 0,
         "6": 0,
         "7": 0,
         "8": 0,
         "9": 0,
         "10": 0,
-        "11": -1,
+        "11": 0,
+        "12": -1,
+        "13": -1,
+        "14": 1,
+        "15": 0,
+        "16": 0
+      }
+    },
+    "32593": {
+      "round": 4,
+      "start": 1,
+      "thru": 18,
+      "today": -4,
+      "course": "LK",
+      "rel": {
+        "10": -1,
+        "11": 0,
         "12": 0,
         "13": -1,
-        "14": -1,
-        "15": -1,
-        "16": 1,
-        "17": 0
+        "14": -2,
+        "15": 1,
+        "16": 0,
+        "17": -1,
+        "18": 0
       }
     },
     "16841": {
@@ -2003,24 +1980,6 @@
       "course": "LK",
       "rel": {}
     },
-    "32593": {
-      "round": 4,
-      "start": 1,
-      "thru": 18,
-      "today": -4,
-      "course": "LK",
-      "rel": {
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": -1,
-        "14": -2,
-        "15": 1,
-        "16": 0,
-        "17": -1,
-        "18": 0
-      }
-    },
     "24369": {
       "round": 4,
       "start": 1,
@@ -2055,10 +2014,56 @@
         "18": 0
       }
     },
+    "6430": {
+      "round": 4,
+      "start": 1,
+      "thru": 18,
+      "today": -4,
+      "course": "LK",
+      "rel": {
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": -1,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": -1,
+        "13": 0,
+        "14": -1,
+        "15": 0,
+        "16": 0,
+        "17": -1,
+        "18": 0
+      }
+    },
+    "21362": {
+      "round": 4,
+      "start": 1,
+      "thru": 18,
+      "today": -4,
+      "course": "LK",
+      "rel": {
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": -1,
+        "12": 0,
+        "13": -1,
+        "14": -1,
+        "15": -1,
+        "16": 1,
+        "17": 0,
+        "18": 0
+      }
+    },
     "28912": {
       "round": 4,
       "start": 1,
-      "thru": 16,
+      "thru": 17,
       "today": 1,
       "course": "LK",
       "rel": {
@@ -2075,7 +2080,8 @@
         "13": 0,
         "14": -1,
         "15": 1,
-        "16": -1
+        "16": -1,
+        "17": 0
       }
     },
     "19453": {
