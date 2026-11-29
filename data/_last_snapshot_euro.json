@@ -53,33 +53,33 @@
         "score": "-15"
       },
       {
-        "dg_id": 21362,
-        "player_name": "Hillier, Daniel",
-        "fin_text": "T2",
-        "score": "-14"
-      },
-      {
         "dg_id": 23602,
         "player_name": "Hojgaard, Nicolai",
-        "fin_text": "T2",
+        "fin_text": "2",
         "score": "-14"
       },
       {
         "dg_id": 22322,
         "player_name": "McKibbin, Tom",
-        "fin_text": "T4",
+        "fin_text": "T3",
         "score": "-13"
       },
       {
         "dg_id": 12321,
         "player_name": "Aphibarnrat, Kiradech",
-        "fin_text": "T4",
+        "fin_text": "T3",
+        "score": "-13"
+      },
+      {
+        "dg_id": 21362,
+        "player_name": "Hillier, Daniel",
+        "fin_text": "T3",
         "score": "-13"
       },
       {
         "dg_id": 19068,
         "player_name": "Barron, Haydn",
-        "fin_text": "T4",
+        "fin_text": "T3",
         "score": "-13"
       },
       {
@@ -125,8 +125,8 @@
         "score": "-9"
       },
       {
-        "dg_id": 28912,
-        "player_name": "Van Der Vight, Lars",
+        "dg_id": 29925,
+        "player_name": "Yellamaraju, Sudarshan",
         "fin_text": "T11",
         "score": "-9"
       },
@@ -143,8 +143,8 @@
         "score": "-8"
       },
       {
-        "dg_id": 29925,
-        "player_name": "Yellamaraju, Sudarshan",
+        "dg_id": 28912,
+        "player_name": "Van Der Vight, Lars",
         "fin_text": "T16",
         "score": "-8"
       },
@@ -477,44 +477,44 @@
       "thru": 13,
       "rank": 1
     },
-    "21362": {
-      "name": "Daniel Hillier",
-      "pos": "T2",
-      "score": -14,
-      "today": -5,
-      "thru": 15,
-      "rank": 2
-    },
     "23602": {
       "name": "Nicolai Hojgaard",
-      "pos": "T2",
+      "pos": "2",
       "score": -14,
       "today": -7,
       "thru": 17,
-      "rank": 3
+      "rank": 2
     },
     "22322": {
       "name": "Tom McKibbin",
-      "pos": "T4",
+      "pos": "T3",
+      "score": -13,
+      "today": -1,
+      "thru": 13,
+      "rank": 3
+    },
+    "12321": {
+      "name": "Kiradech Aphibarnrat",
+      "pos": "T3",
       "score": -13,
       "today": -1,
       "thru": 13,
       "rank": 4
     },
-    "12321": {
-      "name": "Kiradech Aphibarnrat",
-      "pos": "T4",
+    "21362": {
+      "name": "Daniel Hillier",
+      "pos": "T3",
       "score": -13,
-      "today": -1,
-      "thru": 13,
+      "today": -4,
+      "thru": 16,
       "rank": 5
     },
     "19068": {
       "name": "Haydn Barron",
-      "pos": "T4",
+      "pos": "T3",
       "score": -13,
       "today": -2,
-      "thru": 14,
+      "thru": 15,
       "rank": 6
     },
     "6430": {
@@ -522,7 +522,7 @@
       "pos": "T7",
       "score": -12,
       "today": -3,
-      "thru": 15,
+      "thru": 16,
       "rank": 7
     },
     "24369": {
@@ -573,12 +573,12 @@
       "thru": 17,
       "rank": 13
     },
-    "28912": {
-      "name": "Lars Van Der Vight",
+    "29925": {
+      "name": "Sudarshan Yellamaraju",
       "pos": "T11",
       "score": -9,
-      "today": 1,
-      "thru": 14,
+      "today": -2,
+      "thru": 18,
       "rank": 14
     },
     "29119": {
@@ -597,12 +597,12 @@
       "thru": 18,
       "rank": 16
     },
-    "29925": {
-      "name": "Sudarshan Yellamaraju",
+    "28912": {
+      "name": "Lars Van Der Vight",
       "pos": "T16",
       "score": -8,
-      "today": -1,
-      "thru": 17,
+      "today": 2,
+      "thru": 15,
       "rank": 17
     },
     "16841": {
@@ -618,7 +618,7 @@
       "pos": "T16",
       "score": -8,
       "today": -1,
-      "thru": 17,
+      "thru": 18,
       "rank": 19
     },
     "21197": {
@@ -1778,26 +1778,6 @@
         "13": 0
       }
     },
-    "21362": {
-      "round": 4,
-      "start": 1,
-      "thru": 15,
-      "today": -5,
-      "course": "LK",
-      "rel": {
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 0,
-        "10": 0,
-        "11": -1,
-        "12": 0,
-        "13": -1,
-        "14": -1,
-        "15": -1
-      }
-    },
     "22322": {
       "round": 4,
       "start": 1,
@@ -1838,10 +1818,31 @@
         "13": -1
       }
     },
+    "21362": {
+      "round": 4,
+      "start": 1,
+      "thru": 16,
+      "today": -4,
+      "course": "LK",
+      "rel": {
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": -1,
+        "12": 0,
+        "13": -1,
+        "14": -1,
+        "15": -1,
+        "16": 1
+      }
+    },
     "19068": {
       "round": 4,
       "start": 1,
-      "thru": 14,
+      "thru": 15,
       "today": -2,
       "course": "LK",
       "rel": {
@@ -1856,7 +1857,8 @@
         "11": 0,
         "12": 0,
         "13": 0,
-        "14": -1
+        "14": -1,
+        "15": 0
       }
     },
     "23602": {
@@ -1881,7 +1883,7 @@
     "6430": {
       "round": 4,
       "start": 1,
-      "thru": 15,
+      "thru": 16,
       "today": -3,
       "course": "LK",
       "rel": {
@@ -1895,7 +1897,8 @@
         "12": -1,
         "13": 0,
         "14": -1,
-        "15": 0
+        "15": 0,
+        "16": 0
       }
     },
     "10419": {
@@ -2041,25 +2044,24 @@
         "17": -1
       }
     },
-    "28912": {
+    "29925": {
       "round": 4,
       "start": 1,
-      "thru": 14,
-      "today": 1,
+      "thru": 18,
+      "today": -2,
       "course": "LK",
       "rel": {
-        "3": 1,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
         "8": 0,
         "9": 0,
         "10": 0,
         "11": -1,
-        "12": -1,
+        "12": 0,
         "13": 0,
-        "14": -1
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": -1
       }
     },
     "29119": {
@@ -2134,23 +2136,26 @@
         "18": 1
       }
     },
-    "29925": {
+    "28912": {
       "round": 4,
       "start": 1,
-      "thru": 17,
-      "today": -1,
+      "thru": 15,
+      "today": 2,
       "course": "LK",
       "rel": {
+        "3": 1,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
         "8": 0,
         "9": 0,
         "10": 0,
         "11": -1,
-        "12": 0,
+        "12": -1,
         "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0
+        "14": -1,
+        "15": 1
       }
     },
     "14459": {
@@ -2359,7 +2364,7 @@
     "15856": {
       "round": 4,
       "start": 1,
-      "thru": 17,
+      "thru": 18,
       "today": -1,
       "course": "LK",
       "rel": {
@@ -2372,7 +2377,8 @@
         "14": -1,
         "15": -1,
         "16": 0,
-        "17": -1
+        "17": -1,
+        "18": 0
       }
     },
     "21197": {
