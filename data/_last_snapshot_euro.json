@@ -53,8 +53,8 @@
         "score": "-16"
       },
       {
-        "dg_id": 19068,
-        "player_name": "Barron, Haydn",
+        "dg_id": 12321,
+        "player_name": "Aphibarnrat, Kiradech",
         "fin_text": "T2",
         "score": "-14"
       },
@@ -65,8 +65,8 @@
         "score": "-14"
       },
       {
-        "dg_id": 12321,
-        "player_name": "Aphibarnrat, Kiradech",
+        "dg_id": 19068,
+        "player_name": "Barron, Haydn",
         "fin_text": "T2",
         "score": "-14"
       },
@@ -477,11 +477,11 @@
       "thru": 17,
       "rank": 1
     },
-    "19068": {
-      "name": "Haydn Barron",
+    "12321": {
+      "name": "Kiradech Aphibarnrat",
       "pos": "T2",
       "score": -14,
-      "today": -3,
+      "today": -2,
       "thru": 18,
       "rank": 2
     },
@@ -493,11 +493,11 @@
       "thru": 18,
       "rank": 3
     },
-    "12321": {
-      "name": "Kiradech Aphibarnrat",
+    "19068": {
+      "name": "Haydn Barron",
       "pos": "T2",
       "score": -14,
-      "today": -2,
+      "today": -3,
       "thru": 18,
       "rank": 4
     },
@@ -1780,25 +1780,25 @@
         "17": 1
       }
     },
-    "19068": {
+    "12321": {
       "round": 4,
       "start": 1,
       "thru": 18,
-      "today": -3,
+      "today": -2,
       "course": "LK",
       "rel": {
         "3": 0,
         "4": 0,
-        "5": 0,
-        "6": 0,
+        "5": 1,
+        "6": -1,
         "7": 0,
         "8": -1,
         "9": 0,
         "10": 0,
-        "11": 0,
+        "11": 1,
         "12": 0,
-        "13": 0,
-        "14": -1,
+        "13": -1,
+        "14": 0,
         "15": 0,
         "16": 0,
         "17": -1,
@@ -1825,25 +1825,25 @@
         "18": 0
       }
     },
-    "12321": {
+    "19068": {
       "round": 4,
       "start": 1,
       "thru": 18,
-      "today": -2,
+      "today": -3,
       "course": "LK",
       "rel": {
         "3": 0,
         "4": 0,
-        "5": 1,
-        "6": -1,
+        "5": 0,
+        "6": 0,
         "7": 0,
         "8": -1,
         "9": 0,
         "10": 0,
-        "11": 1,
+        "11": 0,
         "12": 0,
-        "13": -1,
-        "14": 0,
+        "13": 0,
+        "14": -1,
         "15": 0,
         "16": 0,
         "17": -1,
