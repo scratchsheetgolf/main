@@ -40,7 +40,7 @@
   },
   "event_name": "Hero World Challenge",
   "leader_name": "Matt Fitzpatrick",
-  "last_leaderboard_post_ts": 1796331037.0579588,
+  "last_leaderboard_post_ts": 1796334698.770056,
   "standings": {
     "event_name": "Hero World Challenge",
     "round": 1,
@@ -337,35 +337,33 @@
       "hole:19895:1:15"
     ],
     "last_ts": 1796330739.3721917,
-    "times": [
-      1796330739.3721917
-    ]
+    "times": []
   },
   "wraps": [],
   "last_leaderboard_top5": [
     {
-      "pos": "T1",
+      "pos": "1",
+      "name": "Matt Fitzpatrick",
+      "score": "-7"
+    },
+    {
+      "pos": "2",
       "name": "Xander Schauffele",
+      "score": "-6"
+    },
+    {
+      "pos": "T3",
+      "name": "Scottie Scheffler",
       "score": "-5"
     },
     {
-      "pos": "T1",
+      "pos": "T3",
       "name": "Sam Burns",
       "score": "-5"
     },
     {
-      "pos": "T1",
-      "name": "Matt Fitzpatrick",
-      "score": "-5"
-    },
-    {
-      "pos": "T4",
-      "name": "Scottie Scheffler",
-      "score": "-4"
-    },
-    {
-      "pos": "T4",
-      "name": "Hideki Matsuyama",
+      "pos": "T5",
+      "name": "Michael Brennan",
       "score": "-4"
     }
   ],
@@ -759,6 +757,6 @@
       "18": 4
     }
   },
-  "last_public_post_ts": 1796331037.0579588,
+  "last_public_post_ts": 1796334698.770056,
   "final_posted": "The RSM Classic"
 }
