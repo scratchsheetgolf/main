@@ -49,37 +49,37 @@
       {
         "dg_id": 29197,
         "player_name": "Brennan, Michael",
-        "fin_text": "1",
+        "fin_text": "T1",
         "score": "-1"
-      },
-      {
-        "dg_id": 23323,
-        "player_name": "MacIntyre, Robert",
-        "fin_text": "T2",
-        "score": "E"
       },
       {
         "dg_id": 26096,
         "player_name": "Bhatia, Akshay",
-        "fin_text": "T2",
+        "fin_text": "T1",
+        "score": "-1"
+      },
+      {
+        "dg_id": 14609,
+        "player_name": "Kim, Si Woo",
+        "fin_text": "T3",
+        "score": "E"
+      },
+      {
+        "dg_id": 23323,
+        "player_name": "MacIntyre, Robert",
+        "fin_text": "T3",
         "score": "E"
       },
       {
         "dg_id": 17511,
         "player_name": "Straka, Sepp",
-        "fin_text": "T2",
+        "fin_text": "T3",
         "score": "E"
-      },
-      {
-        "dg_id": 14609,
-        "player_name": "Kim, Si Woo",
-        "fin_text": "T5",
-        "score": "+1"
       },
       {
         "dg_id": 29767,
         "player_name": "Gerard, Ryan",
-        "fin_text": "T5",
+        "fin_text": "6",
         "score": "+1"
       },
       {
@@ -101,14 +101,14 @@
         "score": "E"
       },
       {
-        "dg_id": 27774,
-        "player_name": "Gotterup, Chris",
+        "dg_id": 19483,
+        "player_name": "Burns, Sam",
         "fin_text": "--",
         "score": "E"
       },
       {
-        "dg_id": 19483,
-        "player_name": "Burns, Sam",
+        "dg_id": 27774,
+        "player_name": "Gotterup, Chris",
         "fin_text": "--",
         "score": "E"
       },
@@ -119,14 +119,14 @@
         "score": "E"
       },
       {
-        "dg_id": 17536,
-        "player_name": "Spaun, J.J.",
+        "dg_id": 24766,
+        "player_name": "Kim, Tom",
         "fin_text": "--",
         "score": "E"
       },
       {
-        "dg_id": 24766,
-        "player_name": "Kim, Tom",
+        "dg_id": 17536,
+        "player_name": "Spaun, J.J.",
         "fin_text": "--",
         "score": "E"
       },
@@ -171,47 +171,47 @@
   "live_scores": {
     "29197": {
       "name": "Michael Brennan",
-      "pos": "1",
+      "pos": "T1",
       "score": -1,
       "today": -1,
       "thru": 2,
       "rank": 1
     },
-    "23323": {
-      "name": "Robert MacIntyre",
-      "pos": "T2",
-      "score": 0,
-      "today": 0,
-      "thru": 1,
-      "rank": 2
-    },
     "26096": {
       "name": "Akshay Bhatia",
-      "pos": "T2",
+      "pos": "T1",
+      "score": -1,
+      "today": -1,
+      "thru": 3,
+      "rank": 2
+    },
+    "14609": {
+      "name": "Si Woo Kim",
+      "pos": "T3",
       "score": 0,
       "today": 0,
-      "thru": 2,
+      "thru": 3,
       "rank": 3
     },
-    "17511": {
-      "name": "Sepp Straka",
-      "pos": "T2",
+    "23323": {
+      "name": "Robert MacIntyre",
+      "pos": "T3",
       "score": 0,
       "today": 0,
       "thru": 1,
       "rank": 4
     },
-    "14609": {
-      "name": "Si Woo Kim",
-      "pos": "T5",
-      "score": 1,
-      "today": 1,
-      "thru": 2,
+    "17511": {
+      "name": "Sepp Straka",
+      "pos": "T3",
+      "score": 0,
+      "today": 0,
+      "thru": 1,
       "rank": 5
     },
     "29767": {
       "name": "Ryan Gerard",
-      "pos": "T5",
+      "pos": "6",
       "score": 1,
       "today": 1,
       "thru": 2,
@@ -241,16 +241,16 @@
       "thru": 0,
       "rank": 9
     },
-    "27774": {
-      "name": "Chris Gotterup",
+    "19483": {
+      "name": "Sam Burns",
       "pos": "--",
       "score": 0,
       "today": 0,
       "thru": 0,
       "rank": 10
     },
-    "19483": {
-      "name": "Sam Burns",
+    "27774": {
+      "name": "Chris Gotterup",
       "pos": "--",
       "score": 0,
       "today": 0,
@@ -265,16 +265,16 @@
       "thru": 0,
       "rank": 12
     },
-    "17536": {
-      "name": "J.J. Spaun",
+    "24766": {
+      "name": "Tom Kim",
       "pos": "--",
       "score": 0,
       "today": 0,
       "thru": 0,
       "rank": 13
     },
-    "24766": {
-      "name": "Tom Kim",
+    "17536": {
+      "name": "J.J. Spaun",
       "pos": "--",
       "score": 0,
       "today": 0,
@@ -389,7 +389,7 @@
       "course": "AB",
       "rel": {}
     },
-    "27774": {
+    "19483": {
       "round": 1,
       "start": 1,
       "thru": 0,
@@ -397,7 +397,7 @@
       "course": "AB",
       "rel": {}
     },
-    "19483": {
+    "27774": {
       "round": 1,
       "start": 1,
       "thru": 0,
@@ -413,7 +413,7 @@
       "course": "AB",
       "rel": {}
     },
-    "17536": {
+    "24766": {
       "round": 1,
       "start": 1,
       "thru": 0,
@@ -421,7 +421,7 @@
       "course": "AB",
       "rel": {}
     },
-    "24766": {
+    "17536": {
       "round": 1,
       "start": 1,
       "thru": 0,
@@ -436,6 +436,16 @@
       "today": 0,
       "course": "AB",
       "rel": {}
+    },
+    "14609": {
+      "round": 1,
+      "start": 1,
+      "thru": 3,
+      "today": 0,
+      "course": "AB",
+      "rel": {
+        "3": -1
+      }
     },
     "29197": {
       "round": 1,
@@ -473,14 +483,6 @@
       "course": "AB",
       "rel": {}
     },
-    "14609": {
-      "round": 1,
-      "start": 1,
-      "thru": 2,
-      "today": 1,
-      "course": "AB",
-      "rel": {}
-    },
     "29767": {
       "round": 1,
       "start": 1,
@@ -502,10 +504,12 @@
     "26096": {
       "round": 1,
       "start": 1,
-      "thru": 2,
-      "today": 0,
+      "thru": 3,
+      "today": -1,
       "course": "AB",
-      "rel": {}
+      "rel": {
+        "3": -1
+      }
     },
     "12965": {
       "round": 1,
