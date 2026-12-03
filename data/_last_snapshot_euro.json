@@ -39,7 +39,7 @@
     }
   },
   "event_name": "Nedbank Golf Challenge in honour of Gary Player",
-  "leader_name": null,
+  "leader_name": "Andy Sullivan",
   "last_leaderboard_post_ts": 1796283638.249608,
   "standings": {
     "event_name": "Nedbank Golf Challenge in honour of Gary Player",
@@ -47,75 +47,111 @@
     "final": false,
     "event_stats": [
       {
+        "dg_id": 15326,
+        "player_name": "Sullivan, Andy",
+        "fin_text": "1",
+        "score": "-2"
+      },
+      {
         "dg_id": 19421,
         "player_name": "Du Plessis, Hennie",
-        "fin_text": "T1",
+        "fin_text": "T2",
         "score": "-1"
       },
       {
         "dg_id": 23733,
         "player_name": "LaCroix, Frederic",
-        "fin_text": "T1",
+        "fin_text": "T2",
         "score": "-1"
       },
       {
         "dg_id": 14780,
         "player_name": "Lagergren, Joakim",
-        "fin_text": "T1",
+        "fin_text": "T2",
+        "score": "-1"
+      },
+      {
+        "dg_id": 7049,
+        "player_name": "Sterne, Richard",
+        "fin_text": "T2",
         "score": "-1"
       },
       {
         "dg_id": 14016,
         "player_name": "Campillo, Jorge",
-        "fin_text": "T1",
+        "fin_text": "T2",
         "score": "-1"
+      },
+      {
+        "dg_id": 11397,
+        "player_name": "Jamieson, Scott",
+        "fin_text": "T2",
+        "score": "-1"
+      },
+      {
+        "dg_id": 20730,
+        "player_name": "Perez, Victor",
+        "fin_text": "T8",
+        "score": "E"
       },
       {
         "dg_id": 14987,
         "player_name": "Laporta, Francesco",
-        "fin_text": "T5",
+        "fin_text": "T8",
+        "score": "E"
+      },
+      {
+        "dg_id": 9531,
+        "player_name": "Wiesberger, Bernd",
+        "fin_text": "T8",
         "score": "E"
       },
       {
         "dg_id": 21646,
         "player_name": "Ferguson, Ewen",
-        "fin_text": "T5",
+        "fin_text": "T8",
         "score": "E"
       },
       {
-        "dg_id": 15326,
-        "player_name": "Sullivan, Andy",
-        "fin_text": "T5",
+        "dg_id": 27588,
+        "player_name": "Schott, Freddy",
+        "fin_text": "T8",
+        "score": "E"
+      },
+      {
+        "dg_id": 7677,
+        "player_name": "Norris, Shaun",
+        "fin_text": "T8",
         "score": "E"
       },
       {
         "dg_id": 22259,
         "player_name": "Del Rey, Alejandro",
-        "fin_text": "T5",
+        "fin_text": "T8",
         "score": "E"
       },
       {
         "dg_id": 26193,
         "player_name": "Ding, Wenyi",
-        "fin_text": "T5",
+        "fin_text": "T8",
         "score": "E"
       },
       {
         "dg_id": 25890,
         "player_name": "Premlall, Yurav",
-        "fin_text": "T5",
+        "fin_text": "T8",
         "score": "E"
       },
       {
         "dg_id": 16497,
         "player_name": "Dean, Joe",
-        "fin_text": "T11",
+        "fin_text": "T17",
         "score": "+1"
       },
       {
         "dg_id": 15993,
         "player_name": "Hollick, Michael",
-        "fin_text": "T11",
+        "fin_text": "T17",
         "score": "+1"
       },
       {
@@ -143,14 +179,14 @@
         "score": "E"
       },
       {
-        "dg_id": 26991,
-        "player_name": "Schaper, Jayden",
+        "dg_id": 24968,
+        "player_name": "Griffin, Ben",
         "fin_text": "--",
         "score": "E"
       },
       {
-        "dg_id": 24968,
-        "player_name": "Griffin, Ben",
+        "dg_id": 26991,
+        "player_name": "Schaper, Jayden",
         "fin_text": "--",
         "score": "E"
       },
@@ -167,8 +203,14 @@
         "score": "E"
       },
       {
-        "dg_id": 20730,
-        "player_name": "Perez, Victor",
+        "dg_id": 14424,
+        "player_name": "Burmester, Dean",
+        "fin_text": "--",
+        "score": "E"
+      },
+      {
+        "dg_id": 28984,
+        "player_name": "Puig, David",
         "fin_text": "--",
         "score": "E"
       },
@@ -179,14 +221,8 @@
         "score": "E"
       },
       {
-        "dg_id": 14424,
-        "player_name": "Burmester, Dean",
-        "fin_text": "--",
-        "score": "E"
-      },
-      {
-        "dg_id": 28984,
-        "player_name": "Puig, David",
+        "dg_id": 11952,
+        "player_name": "Grace, Branden",
         "fin_text": "--",
         "score": "E"
       },
@@ -203,20 +239,8 @@
         "score": "E"
       },
       {
-        "dg_id": 11952,
-        "player_name": "Grace, Branden",
-        "fin_text": "--",
-        "score": "E"
-      },
-      {
         "dg_id": 25611,
         "player_name": "Olesen, Jacob Skov",
-        "fin_text": "--",
-        "score": "E"
-      },
-      {
-        "dg_id": 20085,
-        "player_name": "Lindell, Oliver",
         "fin_text": "--",
         "score": "E"
       },
@@ -227,14 +251,8 @@
         "score": "E"
       },
       {
-        "dg_id": 6093,
-        "player_name": "Rose, Justin",
-        "fin_text": "--",
-        "score": "E"
-      },
-      {
-        "dg_id": 9531,
-        "player_name": "Wiesberger, Bernd",
+        "dg_id": 20085,
+        "player_name": "Lindell, Oliver",
         "fin_text": "--",
         "score": "E"
       },
@@ -245,26 +263,14 @@
         "score": "E"
       },
       {
+        "dg_id": 6093,
+        "player_name": "Rose, Justin",
+        "fin_text": "--",
+        "score": "E"
+      },
+      {
         "dg_id": 18027,
         "player_name": "Kimsey, Nathan",
-        "fin_text": "--",
-        "score": "E"
-      },
-      {
-        "dg_id": 12988,
-        "player_name": "Elvira Mijares, Ignacio",
-        "fin_text": "--",
-        "score": "E"
-      },
-      {
-        "dg_id": 29971,
-        "player_name": "Bradbury, Dan",
-        "fin_text": "--",
-        "score": "E"
-      },
-      {
-        "dg_id": 25131,
-        "player_name": "Hill, Calum",
         "fin_text": "--",
         "score": "E"
       },
@@ -275,14 +281,20 @@
         "score": "E"
       },
       {
-        "dg_id": 18770,
-        "player_name": "Rozner, Antoine",
+        "dg_id": 29971,
+        "player_name": "Bradbury, Dan",
         "fin_text": "--",
         "score": "E"
       },
       {
-        "dg_id": 7672,
-        "player_name": "Oosthuizen, Louis",
+        "dg_id": 12988,
+        "player_name": "Elvira Mijares, Ignacio",
+        "fin_text": "--",
+        "score": "E"
+      },
+      {
+        "dg_id": 18770,
+        "player_name": "Rozner, Antoine",
         "fin_text": "--",
         "score": "E"
       },
@@ -293,14 +305,20 @@
         "score": "E"
       },
       {
-        "dg_id": 24127,
-        "player_name": "Hidalgo, Angel",
+        "dg_id": 7672,
+        "player_name": "Oosthuizen, Louis",
         "fin_text": "--",
         "score": "E"
       },
       {
-        "dg_id": 27588,
-        "player_name": "Schott, Freddy",
+        "dg_id": 25131,
+        "player_name": "Hill, Calum",
+        "fin_text": "--",
+        "score": "E"
+      },
+      {
+        "dg_id": 24127,
+        "player_name": "Hidalgo, Angel",
         "fin_text": "--",
         "score": "E"
       },
@@ -341,14 +359,14 @@
         "score": "E"
       },
       {
-        "dg_id": 20448,
-        "player_name": "Katsuragawa, Yuto",
+        "dg_id": 12426,
+        "player_name": "Waring, Paul",
         "fin_text": "--",
         "score": "E"
       },
       {
-        "dg_id": 12426,
-        "player_name": "Waring, Paul",
+        "dg_id": 20448,
+        "player_name": "Katsuragawa, Yuto",
         "fin_text": "--",
         "score": "E"
       },
@@ -371,20 +389,8 @@
         "score": "E"
       },
       {
-        "dg_id": 7677,
-        "player_name": "Norris, Shaun",
-        "fin_text": "--",
-        "score": "E"
-      },
-      {
         "dg_id": 15680,
         "player_name": "Winther, Jeff",
-        "fin_text": "--",
-        "score": "E"
-      },
-      {
-        "dg_id": 16283,
-        "player_name": "Rodgers, Patrick",
         "fin_text": "--",
         "score": "E"
       },
@@ -395,8 +401,14 @@
         "score": "E"
       },
       {
-        "dg_id": 7049,
-        "player_name": "Sterne, Richard",
+        "dg_id": 16283,
+        "player_name": "Rodgers, Patrick",
+        "fin_text": "--",
+        "score": "E"
+      },
+      {
+        "dg_id": 27900,
+        "player_name": "Potgieter, Aldrich",
         "fin_text": "--",
         "score": "E"
       },
@@ -413,20 +425,8 @@
         "score": "E"
       },
       {
-        "dg_id": 27900,
-        "player_name": "Potgieter, Aldrich",
-        "fin_text": "--",
-        "score": "E"
-      },
-      {
         "dg_id": 20844,
         "player_name": "Mazzoli, Stefano",
-        "fin_text": "--",
-        "score": "E"
-      },
-      {
-        "dg_id": 11397,
-        "player_name": "Jamieson, Scott",
         "fin_text": "--",
         "score": "E"
       },
@@ -445,101 +445,149 @@
     ]
   },
   "live_scores": {
+    "15326": {
+      "name": "Andy Sullivan",
+      "pos": "1",
+      "score": -2,
+      "today": -2,
+      "thru": 2,
+      "rank": 1
+    },
     "19421": {
       "name": "Hennie Du Plessis",
-      "pos": "T1",
+      "pos": "T2",
       "score": -1,
       "today": -1,
       "thru": 1,
-      "rank": 1
+      "rank": 2
     },
     "23733": {
       "name": "Frederic LaCroix",
-      "pos": "T1",
-      "score": -1,
-      "today": -1,
-      "thru": 2,
-      "rank": 2
-    },
-    "14780": {
-      "name": "Joakim Lagergren",
-      "pos": "T1",
+      "pos": "T2",
       "score": -1,
       "today": -1,
       "thru": 2,
       "rank": 3
     },
-    "14016": {
-      "name": "Jorge Campillo",
-      "pos": "T1",
+    "14780": {
+      "name": "Joakim Lagergren",
+      "pos": "T2",
       "score": -1,
       "today": -1,
       "thru": 2,
       "rank": 4
     },
-    "14987": {
-      "name": "Francesco Laporta",
-      "pos": "T5",
-      "score": 0,
-      "today": 0,
+    "7049": {
+      "name": "Richard Sterne",
+      "pos": "T2",
+      "score": -1,
+      "today": -1,
       "thru": 1,
       "rank": 5
     },
-    "21646": {
-      "name": "Ewen Ferguson",
-      "pos": "T5",
-      "score": 0,
-      "today": 0,
-      "thru": 1,
+    "14016": {
+      "name": "Jorge Campillo",
+      "pos": "T2",
+      "score": -1,
+      "today": -1,
+      "thru": 2,
       "rank": 6
     },
-    "15326": {
-      "name": "Andy Sullivan",
-      "pos": "T5",
-      "score": 0,
-      "today": 0,
+    "11397": {
+      "name": "Scott Jamieson",
+      "pos": "T2",
+      "score": -1,
+      "today": -1,
       "thru": 1,
       "rank": 7
     },
-    "22259": {
-      "name": "Alejandro Del Rey",
-      "pos": "T5",
+    "20730": {
+      "name": "Victor Perez",
+      "pos": "T8",
       "score": 0,
       "today": 0,
       "thru": 1,
       "rank": 8
     },
-    "26193": {
-      "name": "Wenyi Ding",
-      "pos": "T5",
+    "14987": {
+      "name": "Francesco Laporta",
+      "pos": "T8",
       "score": 0,
       "today": 0,
       "thru": 1,
       "rank": 9
     },
-    "25890": {
-      "name": "Yurav Premlall",
-      "pos": "T5",
+    "9531": {
+      "name": "Bernd Wiesberger",
+      "pos": "T8",
       "score": 0,
       "today": 0,
       "thru": 1,
       "rank": 10
     },
-    "16497": {
-      "name": "Joe Dean",
-      "pos": "T11",
-      "score": 1,
-      "today": 1,
+    "21646": {
+      "name": "Ewen Ferguson",
+      "pos": "T8",
+      "score": 0,
+      "today": 0,
       "thru": 1,
       "rank": 11
     },
+    "27588": {
+      "name": "Freddy Schott",
+      "pos": "T8",
+      "score": 0,
+      "today": 0,
+      "thru": 1,
+      "rank": 12
+    },
+    "7677": {
+      "name": "Shaun Norris",
+      "pos": "T8",
+      "score": 0,
+      "today": 0,
+      "thru": 1,
+      "rank": 13
+    },
+    "22259": {
+      "name": "Alejandro Del Rey",
+      "pos": "T8",
+      "score": 0,
+      "today": 0,
+      "thru": 1,
+      "rank": 14
+    },
+    "26193": {
+      "name": "Wenyi Ding",
+      "pos": "T8",
+      "score": 0,
+      "today": 0,
+      "thru": 1,
+      "rank": 15
+    },
+    "25890": {
+      "name": "Yurav Premlall",
+      "pos": "T8",
+      "score": 0,
+      "today": 0,
+      "thru": 2,
+      "rank": 16
+    },
+    "16497": {
+      "name": "Joe Dean",
+      "pos": "T17",
+      "score": 1,
+      "today": 1,
+      "thru": 2,
+      "rank": 17
+    },
     "15993": {
       "name": "Michael Hollick",
-      "pos": "T11",
+      "pos": "T17",
       "score": 1,
       "today": 1,
       "thru": 1,
-      "rank": 12
+      "rank": 18
     },
     "18586": {
       "name": "Jordan Smith",
@@ -547,7 +595,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 13
+      "rank": 19
     },
     "19841": {
       "name": "Bryson DeChambeau",
@@ -555,7 +603,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 14
+      "rank": 20
     },
     "21407": {
       "name": "Kristoffer Reitan",
@@ -563,7 +611,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 15
+      "rank": 21
     },
     "18103": {
       "name": "Christiaan Bezuidenhout",
@@ -571,15 +619,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 16
-    },
-    "26991": {
-      "name": "Jayden Schaper",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 17
+      "rank": 22
     },
     "24968": {
       "name": "Ben Griffin",
@@ -587,7 +627,15 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 18
+      "rank": 23
+    },
+    "26991": {
+      "name": "Jayden Schaper",
+      "pos": "--",
+      "score": 0,
+      "today": 0,
+      "thru": 0,
+      "rank": 24
     },
     "23604": {
       "name": "Wyndham Clark",
@@ -595,7 +643,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 19
+      "rank": 25
     },
     "20706": {
       "name": "Matt Wallace",
@@ -603,23 +651,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 20
-    },
-    "20730": {
-      "name": "Victor Perez",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 21
-    },
-    "26947": {
-      "name": "Casey Jarvis",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 22
+      "rank": 26
     },
     "14424": {
       "name": "Dean Burmester",
@@ -627,7 +659,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 23
+      "rank": 27
     },
     "28984": {
       "name": "David Puig",
@@ -635,23 +667,15 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 24
+      "rank": 28
     },
-    "8825": {
-      "name": "Brian Harman",
+    "26947": {
+      "name": "Casey Jarvis",
       "pos": "--",
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 25
-    },
-    "22465": {
-      "name": "Marco Penge",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 26
+      "rank": 29
     },
     "11952": {
       "name": "Branden Grace",
@@ -659,7 +683,23 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 27
+      "rank": 30
+    },
+    "8825": {
+      "name": "Brian Harman",
+      "pos": "--",
+      "score": 0,
+      "today": 0,
+      "thru": 0,
+      "rank": 31
+    },
+    "22465": {
+      "name": "Marco Penge",
+      "pos": "--",
+      "score": 0,
+      "today": 0,
+      "thru": 0,
+      "rank": 32
     },
     "25611": {
       "name": "Jacob Skov Olesen",
@@ -667,15 +707,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 28
-    },
-    "20085": {
-      "name": "Oliver Lindell",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 29
+      "rank": 33
     },
     "30445": {
       "name": "Angel Ayora",
@@ -683,23 +715,15 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 30
+      "rank": 34
     },
-    "6093": {
-      "name": "Justin Rose",
+    "20085": {
+      "name": "Oliver Lindell",
       "pos": "--",
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 31
-    },
-    "9531": {
-      "name": "Bernd Wiesberger",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 32
+      "rank": 35
     },
     "25601": {
       "name": "Matthew Jordan",
@@ -707,7 +731,15 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 33
+      "rank": 36
+    },
+    "6093": {
+      "name": "Justin Rose",
+      "pos": "--",
+      "score": 0,
+      "today": 0,
+      "thru": 0,
+      "rank": 37
     },
     "18027": {
       "name": "Nathan Kimsey",
@@ -715,31 +747,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 34
-    },
-    "12988": {
-      "name": "Ignacio Elvira Mijares",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 35
-    },
-    "29971": {
-      "name": "Dan Bradbury",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 36
-    },
-    "25131": {
-      "name": "Calum Hill",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 37
+      "rank": 38
     },
     "27811": {
       "name": "Martin Couvra",
@@ -747,7 +755,23 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 38
+      "rank": 39
+    },
+    "29971": {
+      "name": "Dan Bradbury",
+      "pos": "--",
+      "score": 0,
+      "today": 0,
+      "thru": 0,
+      "rank": 40
+    },
+    "12988": {
+      "name": "Ignacio Elvira Mijares",
+      "pos": "--",
+      "score": 0,
+      "today": 0,
+      "thru": 0,
+      "rank": 41
     },
     "18770": {
       "name": "Antoine Rozner",
@@ -755,15 +779,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 39
-    },
-    "7672": {
-      "name": "Louis Oosthuizen",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 40
+      "rank": 42
     },
     "10158": {
       "name": "Joost Luiten",
@@ -771,7 +787,23 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 41
+      "rank": 43
+    },
+    "7672": {
+      "name": "Louis Oosthuizen",
+      "pos": "--",
+      "score": 0,
+      "today": 0,
+      "thru": 0,
+      "rank": 44
+    },
+    "25131": {
+      "name": "Calum Hill",
+      "pos": "--",
+      "score": 0,
+      "today": 0,
+      "thru": 0,
+      "rank": 45
     },
     "24127": {
       "name": "Angel Hidalgo",
@@ -779,15 +811,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 42
-    },
-    "27588": {
-      "name": "Freddy Schott",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 43
+      "rank": 46
     },
     "17813": {
       "name": "Marcus Armitage",
@@ -795,7 +819,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 44
+      "rank": 47
     },
     "13764": {
       "name": "John Parry",
@@ -803,7 +827,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 45
+      "rank": 48
     },
     "15676": {
       "name": "Niklas Norgaard",
@@ -811,7 +835,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 46
+      "rank": 49
     },
     "10201": {
       "name": "Julien Guerrier",
@@ -819,7 +843,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 47
+      "rank": 50
     },
     "26506": {
       "name": "Gregorio De Leo",
@@ -827,7 +851,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 48
+      "rank": 51
     },
     "20084": {
       "name": "Mikael Lindberg",
@@ -835,15 +859,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 49
-    },
-    "20448": {
-      "name": "Yuto Katsuragawa",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 50
+      "rank": 52
     },
     "12426": {
       "name": "Paul Waring",
@@ -851,7 +867,15 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 51
+      "rank": 53
+    },
+    "20448": {
+      "name": "Yuto Katsuragawa",
+      "pos": "--",
+      "score": 0,
+      "today": 0,
+      "thru": 0,
+      "rank": 54
     },
     "14975": {
       "name": "Adrian Otaegui",
@@ -859,7 +883,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 52
+      "rank": 55
     },
     "18105": {
       "name": "Thriston Lawrence",
@@ -867,7 +891,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 53
+      "rank": 56
     },
     "32550": {
       "name": "Davis Bryant",
@@ -875,15 +899,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 54
-    },
-    "7677": {
-      "name": "Shaun Norris",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 55
+      "rank": 57
     },
     "15680": {
       "name": "Jeff Winther",
@@ -891,15 +907,7 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 56
-    },
-    "16283": {
-      "name": "Patrick Rodgers",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 57
+      "rank": 58
     },
     "26008": {
       "name": "Manuel Elvira",
@@ -907,31 +915,15 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 58
-    },
-    "7049": {
-      "name": "Richard Sterne",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
       "rank": 59
     },
-    "7334": {
-      "name": "Bubba Watson",
+    "16283": {
+      "name": "Patrick Rodgers",
       "pos": "--",
       "score": 0,
       "today": 0,
       "thru": 0,
       "rank": 60
-    },
-    "14792": {
-      "name": "Adrien Saddier",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 61
     },
     "27900": {
       "name": "Aldrich Potgieter",
@@ -939,18 +931,26 @@
       "score": 0,
       "today": 0,
       "thru": 0,
+      "rank": 61
+    },
+    "7334": {
+      "name": "Bubba Watson",
+      "pos": "--",
+      "score": 0,
+      "today": 0,
+      "thru": 0,
       "rank": 62
     },
-    "20844": {
-      "name": "Stefano Mazzoli",
+    "14792": {
+      "name": "Adrien Saddier",
       "pos": "--",
       "score": 0,
       "today": 0,
       "thru": 0,
       "rank": 63
     },
-    "11397": {
-      "name": "Scott Jamieson",
+    "20844": {
+      "name": "Stefano Mazzoli",
       "pos": "--",
       "score": 0,
       "today": 0,
@@ -1041,7 +1041,7 @@
       "course": "GP",
       "rel": {}
     },
-    "26991": {
+    "24968": {
       "round": 1,
       "start": 1,
       "thru": 0,
@@ -1049,7 +1049,7 @@
       "course": "GP",
       "rel": {}
     },
-    "24968": {
+    "26991": {
       "round": 1,
       "start": 1,
       "thru": 0,
@@ -1086,18 +1086,22 @@
     "20730": {
       "round": 1,
       "start": 1,
-      "thru": 0,
+      "thru": 1,
       "today": 0,
       "course": "GP",
-      "rel": {}
+      "rel": {
+        "1": 0
+      }
     },
-    "26947": {
+    "15326": {
       "round": 1,
       "start": 1,
-      "thru": 0,
-      "today": 0,
+      "thru": 2,
+      "today": -2,
       "course": "GP",
-      "rel": {}
+      "rel": {
+        "2": -2
+      }
     },
     "14424": {
       "round": 1,
@@ -1115,7 +1119,31 @@
       "course": "GP",
       "rel": {}
     },
+    "26947": {
+      "round": 1,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "11952": {
+      "round": 1,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
     "8825": {
+      "round": 1,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "22465": {
       "round": 1,
       "start": 1,
       "thru": 0,
@@ -1133,31 +1161,17 @@
         "1": 0
       }
     },
-    "22465": {
+    "9531": {
       "round": 1,
       "start": 1,
-      "thru": 0,
+      "thru": 1,
       "today": 0,
       "course": "GP",
-      "rel": {}
-    },
-    "11952": {
-      "round": 1,
-      "start": 1,
-      "thru": 0,
-      "today": 0,
-      "course": "GP",
-      "rel": {}
+      "rel": {
+        "1": 0
+      }
     },
     "25611": {
-      "round": 1,
-      "start": 1,
-      "thru": 0,
-      "today": 0,
-      "course": "GP",
-      "rel": {}
-    },
-    "20085": {
       "round": 1,
       "start": 1,
       "thru": 0,
@@ -1173,15 +1187,7 @@
       "course": "GP",
       "rel": {}
     },
-    "6093": {
-      "round": 1,
-      "start": 1,
-      "thru": 0,
-      "today": 0,
-      "course": "GP",
-      "rel": {}
-    },
-    "9531": {
+    "20085": {
       "round": 1,
       "start": 1,
       "thru": 0,
@@ -1190,6 +1196,22 @@
       "rel": {}
     },
     "25601": {
+      "round": 1,
+      "start": 10,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "6093": {
+      "round": 1,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "18027": {
       "round": 1,
       "start": 10,
       "thru": 0,
@@ -1217,15 +1239,7 @@
         "11": 0
       }
     },
-    "18027": {
-      "round": 1,
-      "start": 10,
-      "thru": 0,
-      "today": 0,
-      "course": "GP",
-      "rel": {}
-    },
-    "12988": {
+    "27811": {
       "round": 1,
       "start": 10,
       "thru": 0,
@@ -1241,15 +1255,7 @@
       "course": "GP",
       "rel": {}
     },
-    "25131": {
-      "round": 1,
-      "start": 10,
-      "thru": 0,
-      "today": 0,
-      "course": "GP",
-      "rel": {}
-    },
-    "27811": {
+    "12988": {
       "round": 1,
       "start": 10,
       "thru": 0,
@@ -1265,6 +1271,14 @@
       "course": "GP",
       "rel": {}
     },
+    "10158": {
+      "round": 1,
+      "start": 10,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
     "7672": {
       "round": 1,
       "start": 1,
@@ -1273,15 +1287,7 @@
       "course": "GP",
       "rel": {}
     },
-    "15326": {
-      "round": 1,
-      "start": 1,
-      "thru": 1,
-      "today": 0,
-      "course": "GP",
-      "rel": {}
-    },
-    "10158": {
+    "25131": {
       "round": 1,
       "start": 10,
       "thru": 0,
@@ -1300,14 +1306,6 @@
       }
     },
     "24127": {
-      "round": 1,
-      "start": 10,
-      "thru": 0,
-      "today": 0,
-      "course": "GP",
-      "rel": {}
-    },
-    "27588": {
       "round": 1,
       "start": 10,
       "thru": 0,
@@ -1363,11 +1361,21 @@
       "course": "GP",
       "rel": {}
     },
-    "16497": {
+    "27588": {
       "round": 1,
-      "start": 1,
+      "start": 10,
       "thru": 1,
-      "today": 1,
+      "today": 0,
+      "course": "GP",
+      "rel": {
+        "10": 0
+      }
+    },
+    "12426": {
+      "round": 1,
+      "start": 10,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
       "rel": {}
     },
@@ -1379,13 +1387,41 @@
       "course": "GP",
       "rel": {}
     },
-    "12426": {
+    "14975": {
       "round": 1,
       "start": 10,
       "thru": 0,
       "today": 0,
       "course": "GP",
       "rel": {}
+    },
+    "16497": {
+      "round": 1,
+      "start": 1,
+      "thru": 2,
+      "today": 1,
+      "course": "GP",
+      "rel": {
+        "2": 0
+      }
+    },
+    "18105": {
+      "round": 1,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "7049": {
+      "round": 1,
+      "start": 10,
+      "thru": 1,
+      "today": -1,
+      "course": "GP",
+      "rel": {
+        "10": -1
+      }
     },
     "14016": {
       "round": 1,
@@ -1397,33 +1433,19 @@
         "11": 0
       }
     },
-    "14975": {
-      "round": 1,
-      "start": 10,
-      "thru": 0,
-      "today": 0,
-      "course": "GP",
-      "rel": {}
-    },
-    "18105": {
+    "7677": {
       "round": 1,
       "start": 1,
-      "thru": 0,
+      "thru": 1,
       "today": 0,
       "course": "GP",
-      "rel": {}
+      "rel": {
+        "1": 0
+      }
     },
     "32550": {
       "round": 1,
       "start": 10,
-      "thru": 0,
-      "today": 0,
-      "course": "GP",
-      "rel": {}
-    },
-    "7677": {
-      "round": 1,
-      "start": 1,
       "thru": 0,
       "today": 0,
       "course": "GP",
@@ -1447,22 +1469,6 @@
         "10": 0
       }
     },
-    "16283": {
-      "round": 1,
-      "start": 1,
-      "thru": 0,
-      "today": 0,
-      "course": "GP",
-      "rel": {}
-    },
-    "26008": {
-      "round": 1,
-      "start": 10,
-      "thru": 0,
-      "today": 0,
-      "course": "GP",
-      "rel": {}
-    },
     "26193": {
       "round": 1,
       "start": 1,
@@ -1473,7 +1479,7 @@
         "1": 0
       }
     },
-    "7049": {
+    "26008": {
       "round": 1,
       "start": 10,
       "thru": 0,
@@ -1481,17 +1487,9 @@
       "course": "GP",
       "rel": {}
     },
-    "7334": {
+    "16283": {
       "round": 1,
       "start": 1,
-      "thru": 0,
-      "today": 0,
-      "course": "GP",
-      "rel": {}
-    },
-    "14792": {
-      "round": 1,
-      "start": 10,
       "thru": 0,
       "today": 0,
       "course": "GP",
@@ -1505,7 +1503,25 @@
       "course": "GP",
       "rel": {}
     },
-    "20844": {
+    "7334": {
+      "round": 1,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "11397": {
+      "round": 1,
+      "start": 10,
+      "thru": 1,
+      "today": -1,
+      "course": "GP",
+      "rel": {
+        "10": -1
+      }
+    },
+    "14792": {
       "round": 1,
       "start": 10,
       "thru": 0,
@@ -1513,7 +1529,7 @@
       "course": "GP",
       "rel": {}
     },
-    "11397": {
+    "20844": {
       "round": 1,
       "start": 10,
       "thru": 0,
@@ -1537,14 +1553,6 @@
       "course": "GP",
       "rel": {}
     },
-    "25890": {
-      "round": 1,
-      "start": 1,
-      "thru": 1,
-      "today": 0,
-      "course": "GP",
-      "rel": {}
-    },
     "15993": {
       "round": 1,
       "start": 1,
@@ -1553,6 +1561,16 @@
       "course": "GP",
       "rel": {
         "1": 1
+      }
+    },
+    "25890": {
+      "round": 1,
+      "start": 1,
+      "thru": 2,
+      "today": 0,
+      "course": "GP",
+      "rel": {
+        "2": 0
       }
     }
   },
