@@ -40,95 +40,119 @@
   },
   "event_name": "Hero World Challenge",
   "leader_name": "Michael Brennan",
-  "last_leaderboard_post_ts": 1796314843.3341715,
+  "last_leaderboard_post_ts": 1796319352.8167114,
   "standings": {
     "event_name": "Hero World Challenge",
     "round": 1,
     "final": false,
     "event_stats": [
       {
-        "dg_id": 29433,
-        "player_name": "Bridgeman, Jacob",
+        "dg_id": 19483,
+        "player_name": "Burns, Sam",
         "fin_text": "T1",
-        "score": "-2"
+        "score": "-3"
       },
       {
         "dg_id": 29197,
         "player_name": "Brennan, Michael",
         "fin_text": "T1",
-        "score": "-2"
-      },
-      {
-        "dg_id": 19483,
-        "player_name": "Burns, Sam",
-        "fin_text": "T3",
-        "score": "-1"
+        "score": "-3"
       },
       {
         "dg_id": 26096,
         "player_name": "Bhatia, Akshay",
-        "fin_text": "T3",
-        "score": "-1"
+        "fin_text": "T1",
+        "score": "-3"
+      },
+      {
+        "dg_id": 12965,
+        "player_name": "Fowler, Rickie",
+        "fin_text": "4",
+        "score": "-2"
       },
       {
         "dg_id": 27774,
         "player_name": "Gotterup, Chris",
         "fin_text": "T5",
-        "score": "E"
+        "score": "-1"
       },
       {
-        "dg_id": 17536,
-        "player_name": "Spaun, J.J.",
+        "dg_id": 24766,
+        "player_name": "Kim, Tom",
         "fin_text": "T5",
-        "score": "E"
-      },
-      {
-        "dg_id": 14609,
-        "player_name": "Kim, Si Woo",
-        "fin_text": "T5",
-        "score": "E"
-      },
-      {
-        "dg_id": 23323,
-        "player_name": "MacIntyre, Robert",
-        "fin_text": "T5",
-        "score": "E"
-      },
-      {
-        "dg_id": 13872,
-        "player_name": "Bradley, Keegan",
-        "fin_text": "T5",
-        "score": "E"
-      },
-      {
-        "dg_id": 12965,
-        "player_name": "Fowler, Rickie",
-        "fin_text": "T5",
-        "score": "E"
-      },
-      {
-        "dg_id": 17511,
-        "player_name": "Straka, Sepp",
-        "fin_text": "T5",
-        "score": "E"
-      },
-      {
-        "dg_id": 29767,
-        "player_name": "Gerard, Ryan",
-        "fin_text": "12",
-        "score": "+1"
+        "score": "-1"
       },
       {
         "dg_id": 18417,
         "player_name": "Scheffler, Scottie",
-        "fin_text": "--",
+        "fin_text": "T7",
         "score": "E"
       },
       {
         "dg_id": 19895,
         "player_name": "Schauffele, Xander",
-        "fin_text": "--",
+        "fin_text": "T7",
         "score": "E"
+      },
+      {
+        "dg_id": 14139,
+        "player_name": "Thomas, Justin",
+        "fin_text": "T7",
+        "score": "E"
+      },
+      {
+        "dg_id": 14609,
+        "player_name": "Kim, Si Woo",
+        "fin_text": "T7",
+        "score": "E"
+      },
+      {
+        "dg_id": 29433,
+        "player_name": "Bridgeman, Jacob",
+        "fin_text": "T7",
+        "score": "E"
+      },
+      {
+        "dg_id": 23323,
+        "player_name": "MacIntyre, Robert",
+        "fin_text": "T7",
+        "score": "E"
+      },
+      {
+        "dg_id": 29767,
+        "player_name": "Gerard, Ryan",
+        "fin_text": "T7",
+        "score": "E"
+      },
+      {
+        "dg_id": 13872,
+        "player_name": "Bradley, Keegan",
+        "fin_text": "T7",
+        "score": "E"
+      },
+      {
+        "dg_id": 17646,
+        "player_name": "Fitzpatrick, Matt",
+        "fin_text": "T15",
+        "score": "+1"
+      },
+      {
+        "dg_id": 17536,
+        "player_name": "Spaun, J.J.",
+        "fin_text": "T15",
+        "score": "+1"
+      },
+      {
+        "dg_id": 17511,
+        "player_name": "Straka, Sepp",
+        "fin_text": "T15",
+        "score": "+1"
+      },
+      {
+        "dg_id": 5321,
+        "player_name": "Woods, Tiger",
+        "fin_text": "T15",
+        "score": "+1"
       },
       {
         "dg_id": 26651,
@@ -137,149 +161,157 @@
         "score": "E"
       },
       {
-        "dg_id": 14139,
-        "player_name": "Thomas, Justin",
-        "fin_text": "--",
-        "score": "E"
-      },
-      {
-        "dg_id": 17646,
-        "player_name": "Fitzpatrick, Matt",
-        "fin_text": "--",
-        "score": "E"
-      },
-      {
-        "dg_id": 24766,
-        "player_name": "Kim, Tom",
-        "fin_text": "--",
-        "score": "E"
-      },
-      {
         "dg_id": 13562,
         "player_name": "Matsuyama, Hideki",
-        "fin_text": "--",
-        "score": "E"
-      },
-      {
-        "dg_id": 5321,
-        "player_name": "Woods, Tiger",
         "fin_text": "--",
         "score": "E"
       }
     ]
   },
   "live_scores": {
-    "29433": {
-      "name": "Jacob Bridgeman",
+    "19483": {
+      "name": "Sam Burns",
       "pos": "T1",
-      "score": -2,
-      "today": -2,
-      "thru": 3,
+      "score": -3,
+      "today": -3,
+      "thru": 5,
       "rank": 1
     },
     "29197": {
       "name": "Michael Brennan",
       "pos": "T1",
-      "score": -2,
-      "today": -2,
-      "thru": 5,
+      "score": -3,
+      "today": -3,
+      "thru": 7,
       "rank": 2
-    },
-    "19483": {
-      "name": "Sam Burns",
-      "pos": "T3",
-      "score": -1,
-      "today": -1,
-      "thru": 2,
-      "rank": 3
     },
     "26096": {
       "name": "Akshay Bhatia",
-      "pos": "T3",
-      "score": -1,
-      "today": -1,
-      "thru": 5,
+      "pos": "T1",
+      "score": -3,
+      "today": -3,
+      "thru": 8,
+      "rank": 3
+    },
+    "12965": {
+      "name": "Rickie Fowler",
+      "pos": "4",
+      "score": -2,
+      "today": -2,
+      "thru": 4,
       "rank": 4
     },
     "27774": {
       "name": "Chris Gotterup",
       "pos": "T5",
-      "score": 0,
-      "today": 0,
-      "thru": 2,
+      "score": -1,
+      "today": -1,
+      "thru": 4,
       "rank": 5
     },
-    "17536": {
-      "name": "J.J. Spaun",
+    "24766": {
+      "name": "Tom Kim",
       "pos": "T5",
-      "score": 0,
-      "today": 0,
-      "thru": 3,
+      "score": -1,
+      "today": -1,
+      "thru": 2,
       "rank": 6
-    },
-    "14609": {
-      "name": "Si Woo Kim",
-      "pos": "T5",
-      "score": 0,
-      "today": 0,
-      "thru": 5,
-      "rank": 7
-    },
-    "23323": {
-      "name": "Robert MacIntyre",
-      "pos": "T5",
-      "score": 0,
-      "today": 0,
-      "thru": 4,
-      "rank": 8
-    },
-    "13872": {
-      "name": "Keegan Bradley",
-      "pos": "T5",
-      "score": 0,
-      "today": 0,
-      "thru": 1,
-      "rank": 9
-    },
-    "12965": {
-      "name": "Rickie Fowler",
-      "pos": "T5",
-      "score": 0,
-      "today": 0,
-      "thru": 1,
-      "rank": 10
-    },
-    "17511": {
-      "name": "Sepp Straka",
-      "pos": "T5",
-      "score": 0,
-      "today": 0,
-      "thru": 3,
-      "rank": 11
-    },
-    "29767": {
-      "name": "Ryan Gerard",
-      "pos": "12",
-      "score": 1,
-      "today": 1,
-      "thru": 5,
-      "rank": 12
     },
     "18417": {
       "name": "Scottie Scheffler",
-      "pos": "--",
+      "pos": "T7",
       "score": 0,
       "today": 0,
-      "thru": 0,
-      "rank": 13
+      "thru": 2,
+      "rank": 7
     },
     "19895": {
       "name": "Xander Schauffele",
-      "pos": "--",
+      "pos": "T7",
       "score": 0,
       "today": 0,
-      "thru": 0,
+      "thru": 1,
+      "rank": 8
+    },
+    "14139": {
+      "name": "Justin Thomas",
+      "pos": "T7",
+      "score": 0,
+      "today": 0,
+      "thru": 2,
+      "rank": 9
+    },
+    "14609": {
+      "name": "Si Woo Kim",
+      "pos": "T7",
+      "score": 0,
+      "today": 0,
+      "thru": 8,
+      "rank": 10
+    },
+    "29433": {
+      "name": "Jacob Bridgeman",
+      "pos": "T7",
+      "score": 0,
+      "today": 0,
+      "thru": 5,
+      "rank": 11
+    },
+    "23323": {
+      "name": "Robert MacIntyre",
+      "pos": "T7",
+      "score": 0,
+      "today": 0,
+      "thru": 6,
+      "rank": 12
+    },
+    "29767": {
+      "name": "Ryan Gerard",
+      "pos": "T7",
+      "score": 0,
+      "today": 0,
+      "thru": 7,
+      "rank": 13
+    },
+    "13872": {
+      "name": "Keegan Bradley",
+      "pos": "T7",
+      "score": 0,
+      "today": 0,
+      "thru": 4,
       "rank": 14
+    },
+    "17646": {
+      "name": "Matt Fitzpatrick",
+      "pos": "T15",
+      "score": 1,
+      "today": 1,
+      "thru": 1,
+      "rank": 15
+    },
+    "17536": {
+      "name": "J.J. Spaun",
+      "pos": "T15",
+      "score": 1,
+      "today": 1,
+      "thru": 5,
+      "rank": 16
+    },
+    "17511": {
+      "name": "Sepp Straka",
+      "pos": "T15",
+      "score": 1,
+      "today": 1,
+      "thru": 6,
+      "rank": 17
+    },
+    "5321": {
+      "name": "Tiger Woods",
+      "pos": "T15",
+      "score": 1,
+      "today": 1,
+      "thru": 2,
+      "rank": 18
     },
     "26651": {
       "name": "Cameron Young",
@@ -287,42 +319,10 @@
       "score": 0,
       "today": 0,
       "thru": 0,
-      "rank": 15
-    },
-    "14139": {
-      "name": "Justin Thomas",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 16
-    },
-    "17646": {
-      "name": "Matt Fitzpatrick",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 17
-    },
-    "24766": {
-      "name": "Tom Kim",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 18
+      "rank": 19
     },
     "13562": {
       "name": "Hideki Matsuyama",
-      "pos": "--",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 19
-    },
-    "5321": {
-      "name": "Tiger Woods",
       "pos": "--",
       "score": 0,
       "today": 0,
@@ -340,43 +340,35 @@
   "last_leaderboard_top5": [
     {
       "pos": "T1",
+      "name": "Sam Burns",
+      "score": "-3"
+    },
+    {
+      "pos": "T1",
       "name": "Michael Brennan",
-      "score": "E"
+      "score": "-3"
     },
     {
       "pos": "T1",
       "name": "Akshay Bhatia",
-      "score": "E"
+      "score": "-3"
     },
     {
-      "pos": "T3",
-      "name": "Si Woo Kim",
-      "score": "+1"
+      "pos": "4",
+      "name": "Rickie Fowler",
+      "score": "-2"
     },
     {
-      "pos": "T3",
-      "name": "Ryan Gerard",
-      "score": "+1"
-    },
-    {
-      "pos": "--",
-      "name": "Scottie Scheffler",
-      "score": "E"
+      "pos": "T5",
+      "name": "Chris Gotterup",
+      "score": "-1"
     }
   ],
   "holes": {
     "18417": {
       "round": 1,
       "start": 1,
-      "thru": 0,
-      "today": 0,
-      "course": "AB",
-      "rel": {}
-    },
-    "19895": {
-      "round": 1,
-      "start": 1,
-      "thru": 0,
+      "thru": 2,
       "today": 0,
       "course": "AB",
       "rel": {}
@@ -384,10 +376,47 @@
     "19483": {
       "round": 1,
       "start": 1,
+      "thru": 5,
+      "today": -3,
+      "course": "AB",
+      "rel": {}
+    },
+    "19895": {
+      "round": 1,
+      "start": 1,
+      "thru": 1,
+      "today": 0,
+      "course": "AB",
+      "rel": {
+        "1": 0
+      }
+    },
+    "27774": {
+      "round": 1,
+      "start": 1,
+      "thru": 4,
+      "today": -1,
+      "course": "AB",
+      "rel": {}
+    },
+    "24766": {
+      "round": 1,
+      "start": 1,
       "thru": 2,
       "today": -1,
       "course": "AB",
       "rel": {}
+    },
+    "29197": {
+      "round": 1,
+      "start": 1,
+      "thru": 7,
+      "today": -3,
+      "course": "AB",
+      "rel": {
+        "2": -1,
+        "5": 0
+      }
     },
     "26651": {
       "round": 1,
@@ -397,28 +426,7 @@
       "course": "AB",
       "rel": {}
     },
-    "29433": {
-      "round": 1,
-      "start": 1,
-      "thru": 3,
-      "today": -2,
-      "course": "AB",
-      "rel": {
-        "3": -1
-      }
-    },
-    "29197": {
-      "round": 1,
-      "start": 1,
-      "thru": 5,
-      "today": -2,
-      "course": "AB",
-      "rel": {
-        "2": -1,
-        "5": 0
-      }
-    },
-    "27774": {
+    "14139": {
       "round": 1,
       "start": 1,
       "thru": 2,
@@ -426,48 +434,34 @@
       "course": "AB",
       "rel": {}
     },
-    "14139": {
+    "26096": {
       "round": 1,
       "start": 1,
-      "thru": 0,
-      "today": 0,
-      "course": "AB",
-      "rel": {}
-    },
-    "17646": {
-      "round": 1,
-      "start": 1,
-      "thru": 0,
-      "today": 0,
-      "course": "AB",
-      "rel": {}
-    },
-    "24766": {
-      "round": 1,
-      "start": 1,
-      "thru": 0,
-      "today": 0,
-      "course": "AB",
-      "rel": {}
-    },
-    "17536": {
-      "round": 1,
-      "start": 1,
-      "thru": 3,
-      "today": 0,
+      "thru": 8,
+      "today": -3,
       "course": "AB",
       "rel": {
-        "3": 0
+        "3": -1
       }
     },
     "14609": {
       "round": 1,
       "start": 1,
-      "thru": 5,
+      "thru": 8,
       "today": 0,
       "course": "AB",
       "rel": {
         "3": -1
+      }
+    },
+    "17646": {
+      "round": 1,
+      "start": 1,
+      "thru": 1,
+      "today": 1,
+      "course": "AB",
+      "rel": {
+        "1": 1
       }
     },
     "13562": {
@@ -478,10 +472,30 @@
       "course": "AB",
       "rel": {}
     },
+    "17536": {
+      "round": 1,
+      "start": 1,
+      "thru": 5,
+      "today": 1,
+      "course": "AB",
+      "rel": {
+        "3": 0
+      }
+    },
+    "29433": {
+      "round": 1,
+      "start": 1,
+      "thru": 5,
+      "today": 0,
+      "course": "AB",
+      "rel": {
+        "3": -1
+      }
+    },
     "23323": {
       "round": 1,
       "start": 1,
-      "thru": 4,
+      "thru": 6,
       "today": 0,
       "course": "AB",
       "rel": {
@@ -489,41 +503,31 @@
         "4": 1
       }
     },
-    "13872": {
-      "round": 1,
-      "start": 1,
-      "thru": 1,
-      "today": 0,
-      "course": "AB",
-      "rel": {
-        "1": 0
-      }
-    },
     "29767": {
       "round": 1,
       "start": 1,
-      "thru": 5,
-      "today": 1,
+      "thru": 7,
+      "today": 0,
       "course": "AB",
       "rel": {
         "2": 0,
         "5": 1
       }
     },
-    "26096": {
-      "round": 1,
-      "start": 1,
-      "thru": 5,
-      "today": -1,
-      "course": "AB",
-      "rel": {
-        "3": -1
-      }
-    },
     "12965": {
       "round": 1,
       "start": 1,
-      "thru": 1,
+      "thru": 4,
+      "today": -2,
+      "course": "AB",
+      "rel": {
+        "1": 0
+      }
+    },
+    "13872": {
+      "round": 1,
+      "start": 1,
+      "thru": 4,
       "today": 0,
       "course": "AB",
       "rel": {
@@ -533,8 +537,8 @@
     "17511": {
       "round": 1,
       "start": 1,
-      "thru": 3,
-      "today": 0,
+      "thru": 6,
+      "today": 1,
       "course": "AB",
       "rel": {
         "1": 0
@@ -543,8 +547,8 @@
     "5321": {
       "round": 1,
       "start": 1,
-      "thru": 0,
-      "today": 0,
+      "thru": 2,
+      "today": 1,
       "course": "AB",
       "rel": {}
     }
@@ -571,6 +575,6 @@
       "18": 4
     }
   },
-  "last_public_post_ts": 1796314843.3341715,
+  "last_public_post_ts": 1796319352.8167114,
   "final_posted": "The RSM Classic"
 }
