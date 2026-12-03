@@ -65,15 +65,15 @@
         "score": "-3"
       },
       {
-        "dg_id": 27774,
-        "player_name": "Gotterup, Chris",
-        "fin_text": "T4",
-        "score": "-2"
-      },
-      {
         "dg_id": 12965,
         "player_name": "Fowler, Rickie",
-        "fin_text": "T4",
+        "fin_text": "T1",
+        "score": "-3"
+      },
+      {
+        "dg_id": 27774,
+        "player_name": "Gotterup, Chris",
+        "fin_text": "5",
         "score": "-2"
       },
       {
@@ -190,23 +190,23 @@
       "pos": "T1",
       "score": -3,
       "today": -3,
-      "thru": 9,
+      "thru": 10,
       "rank": 3
-    },
-    "27774": {
-      "name": "Chris Gotterup",
-      "pos": "T4",
-      "score": -2,
-      "today": -2,
-      "thru": 6,
-      "rank": 4
     },
     "12965": {
       "name": "Rickie Fowler",
-      "pos": "T4",
+      "pos": "T1",
+      "score": -3,
+      "today": -3,
+      "thru": 6,
+      "rank": 4
+    },
+    "27774": {
+      "name": "Chris Gotterup",
+      "pos": "5",
       "score": -2,
       "today": -2,
-      "thru": 5,
+      "thru": 6,
       "rank": 5
     },
     "19895": {
@@ -294,7 +294,7 @@
       "pos": "T10",
       "score": 0,
       "today": 0,
-      "thru": 5,
+      "thru": 6,
       "rank": 16
     },
     "5321": {
@@ -463,6 +463,18 @@
         "1": 1
       }
     },
+    "26096": {
+      "round": 1,
+      "start": 1,
+      "thru": 10,
+      "today": -3,
+      "course": "AB",
+      "rel": {
+        "3": -1,
+        "9": 0,
+        "10": 0
+      }
+    },
     "23323": {
       "round": 1,
       "start": 1,
@@ -474,17 +486,6 @@
         "4": 1
       }
     },
-    "26096": {
-      "round": 1,
-      "start": 1,
-      "thru": 9,
-      "today": -3,
-      "course": "AB",
-      "rel": {
-        "3": -1,
-        "9": 0
-      }
-    },
     "17536": {
       "round": 1,
       "start": 1,
@@ -493,6 +494,18 @@
       "course": "AB",
       "rel": {
         "3": 0
+      }
+    },
+    "12965": {
+      "round": 1,
+      "start": 1,
+      "thru": 6,
+      "today": -3,
+      "course": "AB",
+      "rel": {
+        "1": 0,
+        "5": 0,
+        "6": -1
       }
     },
     "29767": {
@@ -518,26 +531,16 @@
         "3": 0
       }
     },
-    "12965": {
-      "round": 1,
-      "start": 1,
-      "thru": 5,
-      "today": -2,
-      "course": "AB",
-      "rel": {
-        "1": 0,
-        "5": 0
-      }
-    },
     "13872": {
       "round": 1,
       "start": 1,
-      "thru": 5,
+      "thru": 6,
       "today": 0,
       "course": "AB",
       "rel": {
         "1": 0,
-        "5": 0
+        "5": 0,
+        "6": 0
       }
     },
     "29433": {
