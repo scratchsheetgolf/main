@@ -47,20 +47,14 @@
     "final": false,
     "event_stats": [
       {
-        "dg_id": 27774,
-        "player_name": "Gotterup, Chris",
-        "fin_text": "T1",
-        "score": "-3"
-      },
-      {
         "dg_id": 19483,
         "player_name": "Burns, Sam",
         "fin_text": "T1",
         "score": "-3"
       },
       {
-        "dg_id": 29197,
-        "player_name": "Brennan, Michael",
+        "dg_id": 27774,
+        "player_name": "Gotterup, Chris",
         "fin_text": "T1",
         "score": "-3"
       },
@@ -79,7 +73,13 @@
       {
         "dg_id": 23323,
         "player_name": "MacIntyre, Robert",
-        "fin_text": "6",
+        "fin_text": "T5",
+        "score": "-2"
+      },
+      {
+        "dg_id": 29197,
+        "player_name": "Brennan, Michael",
+        "fin_text": "T5",
         "score": "-2"
       },
       {
@@ -169,29 +169,21 @@
     ]
   },
   "live_scores": {
-    "27774": {
-      "name": "Chris Gotterup",
-      "pos": "T1",
-      "score": -3,
-      "today": -3,
-      "thru": 7,
-      "rank": 1
-    },
     "19483": {
       "name": "Sam Burns",
       "pos": "T1",
       "score": -3,
       "today": -3,
       "thru": 7,
-      "rank": 2
+      "rank": 1
     },
-    "29197": {
-      "name": "Michael Brennan",
+    "27774": {
+      "name": "Chris Gotterup",
       "pos": "T1",
       "score": -3,
       "today": -3,
-      "thru": 9,
-      "rank": 3
+      "thru": 7,
+      "rank": 2
     },
     "26096": {
       "name": "Akshay Bhatia",
@@ -199,7 +191,7 @@
       "score": -3,
       "today": -3,
       "thru": 10,
-      "rank": 4
+      "rank": 3
     },
     "12965": {
       "name": "Rickie Fowler",
@@ -207,14 +199,22 @@
       "score": -3,
       "today": -3,
       "thru": 6,
-      "rank": 5
+      "rank": 4
     },
     "23323": {
       "name": "Robert MacIntyre",
-      "pos": "6",
+      "pos": "T5",
       "score": -2,
       "today": -2,
       "thru": 9,
+      "rank": 5
+    },
+    "29197": {
+      "name": "Michael Brennan",
+      "pos": "T5",
+      "score": -2,
+      "today": -2,
+      "thru": 10,
       "rank": 6
     },
     "26651": {
@@ -286,7 +286,7 @@
       "pos": "T11",
       "score": 0,
       "today": 0,
-      "thru": 9,
+      "thru": 10,
       "rank": 15
     },
     "13872": {
@@ -375,6 +375,17 @@
         "5": 0
       }
     },
+    "19483": {
+      "round": 1,
+      "start": 1,
+      "thru": 7,
+      "today": -3,
+      "course": "AB",
+      "rel": {
+        "6": 0,
+        "7": 0
+      }
+    },
     "27774": {
       "round": 1,
       "start": 1,
@@ -385,17 +396,6 @@
         "5": 0,
         "6": -1,
         "7": -1
-      }
-    },
-    "19483": {
-      "round": 1,
-      "start": 1,
-      "thru": 7,
-      "today": -3,
-      "course": "AB",
-      "rel": {
-        "6": 0,
-        "7": 0
       }
     },
     "26651": {
@@ -419,19 +419,6 @@
         "2": 0,
         "3": -1,
         "4": 1
-      }
-    },
-    "29197": {
-      "round": 1,
-      "start": 1,
-      "thru": 9,
-      "today": -3,
-      "course": "AB",
-      "rel": {
-        "2": -1,
-        "5": 0,
-        "8": 0,
-        "9": 0
       }
     },
     "24766": {
@@ -464,6 +451,20 @@
       "course": "AB",
       "rel": {
         "3": -1
+      }
+    },
+    "29197": {
+      "round": 1,
+      "start": 1,
+      "thru": 10,
+      "today": -2,
+      "course": "AB",
+      "rel": {
+        "2": -1,
+        "5": 0,
+        "8": 0,
+        "9": 0,
+        "10": 1
       }
     },
     "17646": {
@@ -522,19 +523,6 @@
         "8": 0
       }
     },
-    "29767": {
-      "round": 1,
-      "start": 1,
-      "thru": 9,
-      "today": 0,
-      "course": "AB",
-      "rel": {
-        "2": 0,
-        "5": 1,
-        "8": 1,
-        "9": -1
-      }
-    },
     "14139": {
       "round": 1,
       "start": 1,
@@ -543,6 +531,20 @@
       "course": "AB",
       "rel": {
         "3": 0
+      }
+    },
+    "29767": {
+      "round": 1,
+      "start": 1,
+      "thru": 10,
+      "today": 0,
+      "course": "AB",
+      "rel": {
+        "2": 0,
+        "5": 1,
+        "8": 1,
+        "9": -1,
+        "10": 0
       }
     },
     "13872": {
