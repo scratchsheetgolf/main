@@ -40,7 +40,7 @@
   },
   "event_name": "Hero World Challenge",
   "leader_name": "Sam Burns",
-  "last_leaderboard_post_ts": 1796327148.8983371,
+  "last_leaderboard_post_ts": 1796331037.0579588,
   "standings": {
     "event_name": "Hero World Challenge",
     "round": 1,
@@ -164,7 +164,7 @@
         "dg_id": 5321,
         "player_name": "Woods, Tiger",
         "fin_text": "20",
-        "score": "+4"
+        "score": "+3"
       }
     ]
   },
@@ -198,7 +198,7 @@
       "pos": "T4",
       "score": -4,
       "today": -4,
-      "thru": 15,
+      "thru": 16,
       "rank": 4
     },
     "13562": {
@@ -222,7 +222,7 @@
       "pos": "T4",
       "score": -4,
       "today": -4,
-      "thru": 17,
+      "thru": 18,
       "rank": 7
     },
     "17536": {
@@ -302,7 +302,7 @@
       "pos": "T15",
       "score": 1,
       "today": 1,
-      "thru": 16,
+      "thru": 17,
       "rank": 17
     },
     "29433": {
@@ -324,9 +324,9 @@
     "5321": {
       "name": "Tiger Woods",
       "pos": "20",
-      "score": 4,
-      "today": 4,
-      "thru": 16,
+      "score": 3,
+      "today": 3,
+      "thru": 17,
       "rank": 20
     }
   },
@@ -344,36 +344,36 @@
   "wraps": [],
   "last_leaderboard_top5": [
     {
-      "pos": "1",
+      "pos": "T1",
+      "name": "Xander Schauffele",
+      "score": "-5"
+    },
+    {
+      "pos": "T1",
       "name": "Sam Burns",
       "score": "-5"
     },
     {
-      "pos": "2",
-      "name": "Hideki Matsuyama",
+      "pos": "T1",
+      "name": "Matt Fitzpatrick",
+      "score": "-5"
+    },
+    {
+      "pos": "T4",
+      "name": "Scottie Scheffler",
       "score": "-4"
     },
     {
-      "pos": "T3",
-      "name": "Scottie Scheffler",
-      "score": "-3"
-    },
-    {
-      "pos": "T3",
-      "name": "Xander Schauffele",
-      "score": "-3"
-    },
-    {
-      "pos": "T3",
-      "name": "Michael Brennan",
-      "score": "-3"
+      "pos": "T4",
+      "name": "Hideki Matsuyama",
+      "score": "-4"
     }
   ],
   "holes": {
     "18417": {
       "round": 1,
       "start": 1,
-      "thru": 15,
+      "thru": 16,
       "today": -4,
       "course": "AB",
       "rel": {
@@ -383,7 +383,8 @@
         "10": 0,
         "11": 0,
         "12": 0,
-        "13": -1
+        "13": -1,
+        "16": 0
       }
     },
     "19895": {
@@ -523,7 +524,7 @@
     "12965": {
       "round": 1,
       "start": 1,
-      "thru": 17,
+      "thru": 18,
       "today": -4,
       "course": "AB",
       "rel": {
@@ -535,7 +536,8 @@
         "11": 0,
         "12": 0,
         "13": 0,
-        "14": 0
+        "14": 0,
+        "18": 0
       }
     },
     "29767": {
@@ -631,7 +633,7 @@
     "14139": {
       "round": 1,
       "start": 1,
-      "thru": 16,
+      "thru": 17,
       "today": 1,
       "course": "AB",
       "rel": {
@@ -642,7 +644,8 @@
         "11": -1,
         "12": 1,
         "13": 1,
-        "14": 0
+        "14": 0,
+        "17": 0
       }
     },
     "17511": {
@@ -698,8 +701,8 @@
     "5321": {
       "round": 1,
       "start": 1,
-      "thru": 16,
-      "today": 4,
+      "thru": 17,
+      "today": 3,
       "course": "AB",
       "rel": {
         "3": -1,
@@ -709,7 +712,8 @@
         "11": 0,
         "12": 0,
         "13": 0,
-        "14": 1
+        "14": 1,
+        "17": -1
       }
     }
   },
@@ -735,6 +739,6 @@
       "18": 4
     }
   },
-  "last_public_post_ts": 1796327148.8983371,
+  "last_public_post_ts": 1796331037.0579588,
   "final_posted": "The RSM Classic"
 }
