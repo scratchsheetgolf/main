@@ -40,7 +40,7 @@
   },
   "event_name": "Nedbank Golf Challenge in honour of Gary Player",
   "leader_name": "Brian Harman",
-  "last_leaderboard_post_ts": 1796375751.7196825,
+  "last_leaderboard_post_ts": 1796379373.6303692,
   "standings": {
     "event_name": "Nedbank Golf Challenge in honour of Gary Player",
     "round": 2,
@@ -985,29 +985,29 @@
   "wraps": [],
   "last_leaderboard_top5": [
     {
-      "pos": "1",
+      "pos": "T1",
       "name": "Brian Harman",
-      "score": "-7"
+      "score": "-6"
     },
     {
-      "pos": "T2",
-      "name": "Wyndham Clark",
-      "score": "-5"
+      "pos": "T1",
+      "name": "Frederic LaCroix",
+      "score": "-6"
     },
     {
-      "pos": "T2",
+      "pos": "T1",
       "name": "Davis Bryant",
+      "score": "-6"
+    },
+    {
+      "pos": "T4",
+      "name": "Wyndham Clark",
       "score": "-5"
     },
     {
       "pos": "T4",
       "name": "David Puig",
-      "score": "-4"
-    },
-    {
-      "pos": "T4",
-      "name": "Oliver Lindell",
-      "score": "-4"
+      "score": "-5"
     }
   ],
   "holes": {
@@ -2286,6 +2286,6 @@
       "18": 3
     }
   },
-  "last_public_post_ts": 1796375751.7196825,
+  "last_public_post_ts": 1796379373.6303692,
   "final_posted": "BMW Australian PGA Championship"
 }
