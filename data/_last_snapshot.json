@@ -73,55 +73,55 @@
       {
         "dg_id": 29197,
         "player_name": "Brennan, Michael",
-        "fin_text": "T5",
+        "fin_text": "5",
         "score": "-4"
       },
       {
-        "dg_id": 12965,
-        "player_name": "Fowler, Rickie",
-        "fin_text": "T5",
-        "score": "-4"
+        "dg_id": 26651,
+        "player_name": "Young, Cameron",
+        "fin_text": "T6",
+        "score": "-3"
       },
       {
         "dg_id": 14609,
         "player_name": "Kim, Si Woo",
-        "fin_text": "T7",
+        "fin_text": "T6",
         "score": "-3"
       },
       {
         "dg_id": 29767,
         "player_name": "Gerard, Ryan",
-        "fin_text": "T7",
+        "fin_text": "T6",
         "score": "-3"
       },
       {
-        "dg_id": 17511,
-        "player_name": "Straka, Sepp",
-        "fin_text": "T7",
+        "dg_id": 12965,
+        "player_name": "Fowler, Rickie",
+        "fin_text": "T6",
         "score": "-3"
       },
       {
-        "dg_id": 26651,
-        "player_name": "Young, Cameron",
-        "fin_text": "T10",
+        "dg_id": 13562,
+        "player_name": "Matsuyama, Hideki",
+        "fin_text": "10",
         "score": "-2"
       },
       {
         "dg_id": 23323,
         "player_name": "MacIntyre, Robert",
-        "fin_text": "T10",
-        "score": "-2"
-      },
-      {
-        "dg_id": 13562,
-        "player_name": "Matsuyama, Hideki",
-        "fin_text": "T10",
-        "score": "-2"
+        "fin_text": "T11",
+        "score": "-1"
       },
       {
         "dg_id": 13872,
         "player_name": "Bradley, Keegan",
-        "fin_text": "13",
+        "fin_text": "T11",
+        "score": "-1"
+      },
+      {
+        "dg_id": 17511,
+        "player_name": "Straka, Sepp",
+        "fin_text": "T11",
         "score": "-1"
       },
       {
@@ -203,23 +203,23 @@
     },
     "29197": {
       "name": "Michael Brennan",
-      "pos": "T5",
+      "pos": "5",
       "score": -4,
       "today": 0,
       "thru": 1,
       "rank": 5
     },
-    "12965": {
-      "name": "Rickie Fowler",
-      "pos": "T5",
-      "score": -4,
-      "today": 0,
-      "thru": 1,
+    "26651": {
+      "name": "Cameron Young",
+      "pos": "T6",
+      "score": -3,
+      "today": -1,
+      "thru": 3,
       "rank": 6
     },
     "14609": {
       "name": "Si Woo Kim",
-      "pos": "T7",
+      "pos": "T6",
       "score": -3,
       "today": -1,
       "thru": 2,
@@ -227,47 +227,47 @@
     },
     "29767": {
       "name": "Ryan Gerard",
-      "pos": "T7",
+      "pos": "T6",
       "score": -3,
       "today": -2,
       "thru": 4,
       "rank": 8
     },
-    "17511": {
-      "name": "Sepp Straka",
-      "pos": "T7",
+    "12965": {
+      "name": "Rickie Fowler",
+      "pos": "T6",
       "score": -3,
-      "today": -2,
-      "thru": 3,
+      "today": 1,
+      "thru": 2,
       "rank": 9
     },
-    "26651": {
-      "name": "Cameron Young",
-      "pos": "T10",
+    "13562": {
+      "name": "Hideki Matsuyama",
+      "pos": "10",
       "score": -2,
-      "today": 0,
+      "today": 1,
       "thru": 2,
       "rank": 10
     },
     "23323": {
       "name": "Robert MacIntyre",
-      "pos": "T10",
-      "score": -2,
-      "today": -1,
-      "thru": 4,
+      "pos": "T11",
+      "score": -1,
+      "today": 0,
+      "thru": 5,
       "rank": 11
-    },
-    "13562": {
-      "name": "Hideki Matsuyama",
-      "pos": "T10",
-      "score": -2,
-      "today": 1,
-      "thru": 2,
-      "rank": 12
     },
     "13872": {
       "name": "Keegan Bradley",
-      "pos": "13",
+      "pos": "T11",
+      "score": -1,
+      "today": 0,
+      "thru": 5,
+      "rank": 12
+    },
+    "17511": {
+      "name": "Sepp Straka",
+      "pos": "T11",
       "score": -1,
       "today": 0,
       "thru": 4,
@@ -278,7 +278,7 @@
       "pos": "T14",
       "score": 0,
       "today": 2,
-      "thru": 2,
+      "thru": 3,
       "rank": 14
     },
     "29433": {
@@ -302,7 +302,7 @@
       "pos": "T16",
       "score": 1,
       "today": -1,
-      "thru": 5,
+      "thru": 6,
       "rank": 17
     },
     "24766": {
@@ -401,6 +401,18 @@
       "course": "AB",
       "rel": {}
     },
+    "26651": {
+      "round": 2,
+      "start": 1,
+      "thru": 3,
+      "today": -1,
+      "course": "AB",
+      "rel": {
+        "1": 0,
+        "2": 0,
+        "3": -1
+      }
+    },
     "14609": {
       "round": 2,
       "start": 1,
@@ -422,17 +434,6 @@
         "1": 0
       }
     },
-    "26651": {
-      "round": 2,
-      "start": 1,
-      "thru": 2,
-      "today": 0,
-      "course": "AB",
-      "rel": {
-        "1": 0,
-        "2": 0
-      }
-    },
     "29767": {
       "round": 2,
       "start": 1,
@@ -446,29 +447,6 @@
         "4": 0
       }
     },
-    "12965": {
-      "round": 2,
-      "start": 1,
-      "thru": 1,
-      "today": 0,
-      "course": "AB",
-      "rel": {
-        "1": 0
-      }
-    },
-    "23323": {
-      "round": 2,
-      "start": 1,
-      "thru": 4,
-      "today": -1,
-      "course": "AB",
-      "rel": {
-        "1": 0,
-        "2": -1,
-        "3": -1,
-        "4": 1
-      }
-    },
     "13562": {
       "round": 2,
       "start": 1,
@@ -480,40 +458,55 @@
         "2": 1
       }
     },
-    "17536": {
+    "12965": {
       "round": 2,
       "start": 1,
       "thru": 2,
+      "today": 1,
+      "course": "AB",
+      "rel": {
+        "1": 0,
+        "2": 1
+      }
+    },
+    "23323": {
+      "round": 2,
+      "start": 1,
+      "thru": 5,
+      "today": 0,
+      "course": "AB",
+      "rel": {
+        "1": 0,
+        "2": -1,
+        "3": -1,
+        "4": 1,
+        "5": 1
+      }
+    },
+    "17536": {
+      "round": 2,
+      "start": 1,
+      "thru": 3,
       "today": 2,
       "course": "AB",
       "rel": {
         "1": 1,
-        "2": 1
-      }
-    },
-    "17511": {
-      "round": 2,
-      "start": 1,
-      "thru": 3,
-      "today": -2,
-      "course": "AB",
-      "rel": {
-        "1": 0,
-        "2": 0,
-        "3": -2
+        "2": 1,
+        "3": 0
       }
     },
     "13872": {
       "round": 2,
       "start": 1,
-      "thru": 4,
+      "thru": 5,
       "today": 0,
       "course": "AB",
       "rel": {
         "1": 0,
         "2": 0,
         "3": 0,
-        "4": 0
+        "4": 0,
+        "5": 0
       }
     },
     "27774": {
@@ -544,6 +537,19 @@
         "6": 0
       }
     },
+    "17511": {
+      "round": 2,
+      "start": 1,
+      "thru": 4,
+      "today": 0,
+      "course": "AB",
+      "rel": {
+        "1": 0,
+        "2": 0,
+        "3": -2,
+        "4": 2
+      }
+    },
     "24766": {
       "round": 2,
       "start": 1,
@@ -561,14 +567,15 @@
     "26096": {
       "round": 2,
       "start": 1,
-      "thru": 5,
+      "thru": 6,
       "today": -1,
       "course": "AB",
       "rel": {
         "2": 0,
         "3": -1,
         "4": 0,
-        "5": 0
+        "5": 0,
+        "6": 0
       }
     },
     "14139": {
