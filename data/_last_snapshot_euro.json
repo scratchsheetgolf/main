@@ -43,7 +43,7 @@
   "last_leaderboard_post_ts": 1796310973.7909057,
   "standings": {
     "event_name": "Nedbank Golf Challenge in honour of Gary Player",
-    "round": 1,
+    "round": 2,
     "final": false,
     "event_stats": [
       {
@@ -83,20 +83,26 @@
         "score": "-3"
       },
       {
-        "dg_id": 28984,
-        "player_name": "Puig, David",
-        "fin_text": "T6",
-        "score": "-3"
-      },
-      {
         "dg_id": 21646,
         "player_name": "Ferguson, Ewen",
         "fin_text": "T6",
         "score": "-3"
       },
       {
+        "dg_id": 28984,
+        "player_name": "Puig, David",
+        "fin_text": "T6",
+        "score": "-3"
+      },
+      {
         "dg_id": 20085,
         "player_name": "Lindell, Oliver",
+        "fin_text": "T6",
+        "score": "-3"
+      },
+      {
+        "dg_id": 6093,
+        "player_name": "Rose, Justin",
         "fin_text": "T6",
         "score": "-3"
       },
@@ -113,249 +119,243 @@
         "score": "-3"
       },
       {
-        "dg_id": 26193,
-        "player_name": "Ding, Wenyi",
-        "fin_text": "T6",
-        "score": "-3"
-      },
-      {
         "dg_id": 26008,
         "player_name": "Elvira, Manuel",
         "fin_text": "T6",
         "score": "-3"
       },
       {
+        "dg_id": 26193,
+        "player_name": "Ding, Wenyi",
+        "fin_text": "T6",
+        "score": "-3"
+      },
+      {
         "dg_id": 21407,
         "player_name": "Reitan, Kristoffer",
-        "fin_text": "T14",
+        "fin_text": "T15",
         "score": "-2"
       },
       {
         "dg_id": 24968,
         "player_name": "Griffin, Ben",
-        "fin_text": "T14",
+        "fin_text": "T15",
+        "score": "-2"
+      },
+      {
+        "dg_id": 25611,
+        "player_name": "Olesen, Jacob Skov",
+        "fin_text": "T15",
         "score": "-2"
       },
       {
         "dg_id": 15676,
         "player_name": "Norgaard, Niklas",
-        "fin_text": "T14",
+        "fin_text": "T15",
         "score": "-2"
       },
       {
         "dg_id": 7677,
         "player_name": "Norris, Shaun",
-        "fin_text": "T14",
+        "fin_text": "T15",
         "score": "-2"
       },
       {
         "dg_id": 14975,
         "player_name": "Otaegui, Adrian",
-        "fin_text": "T14",
+        "fin_text": "T15",
         "score": "-2"
       },
       {
         "dg_id": 25890,
         "player_name": "Premlall, Yurav",
-        "fin_text": "T14",
+        "fin_text": "T15",
         "score": "-2"
       },
       {
         "dg_id": 18586,
         "player_name": "Smith, Jordan",
-        "fin_text": "T20",
-        "score": "-1"
-      },
-      {
-        "dg_id": 22465,
-        "player_name": "Penge, Marco",
-        "fin_text": "T20",
+        "fin_text": "T22",
         "score": "-1"
       },
       {
         "dg_id": 11952,
         "player_name": "Grace, Branden",
-        "fin_text": "T20",
+        "fin_text": "T22",
         "score": "-1"
       },
       {
-        "dg_id": 25611,
-        "player_name": "Olesen, Jacob Skov",
-        "fin_text": "T20",
+        "dg_id": 14424,
+        "player_name": "Burmester, Dean",
+        "fin_text": "T22",
         "score": "-1"
       },
       {
-        "dg_id": 30445,
-        "player_name": "Ayora, Angel",
-        "fin_text": "T20",
-        "score": "-1"
-      },
-      {
-        "dg_id": 6093,
-        "player_name": "Rose, Justin",
-        "fin_text": "T20",
+        "dg_id": 22465,
+        "player_name": "Penge, Marco",
+        "fin_text": "T22",
         "score": "-1"
       },
       {
         "dg_id": 29971,
         "player_name": "Bradbury, Dan",
-        "fin_text": "T20",
+        "fin_text": "T22",
         "score": "-1"
       },
       {
         "dg_id": 23733,
         "player_name": "LaCroix, Frederic",
-        "fin_text": "T20",
+        "fin_text": "T22",
         "score": "-1"
       },
       {
         "dg_id": 25131,
         "player_name": "Hill, Calum",
-        "fin_text": "T20",
+        "fin_text": "T22",
         "score": "-1"
       },
       {
         "dg_id": 24127,
         "player_name": "Hidalgo, Angel",
-        "fin_text": "T20",
+        "fin_text": "T22",
         "score": "-1"
       },
       {
-        "dg_id": 17813,
-        "player_name": "Armitage, Marcus",
-        "fin_text": "T20",
-        "score": "-1"
-      },
-      {
-        "dg_id": 20084,
-        "player_name": "Lindberg, Mikael",
-        "fin_text": "T20",
-        "score": "-1"
-      },
-      {
-        "dg_id": 13764,
-        "player_name": "Parry, John",
-        "fin_text": "T20",
+        "dg_id": 18770,
+        "player_name": "Rozner, Antoine",
+        "fin_text": "T22",
         "score": "-1"
       },
       {
         "dg_id": 22259,
         "player_name": "Del Rey, Alejandro",
-        "fin_text": "T20",
+        "fin_text": "T22",
+        "score": "-1"
+      },
+      {
+        "dg_id": 20084,
+        "player_name": "Lindberg, Mikael",
+        "fin_text": "T22",
+        "score": "-1"
+      },
+      {
+        "dg_id": 13764,
+        "player_name": "Parry, John",
+        "fin_text": "T22",
         "score": "-1"
       },
       {
         "dg_id": 16283,
         "player_name": "Rodgers, Patrick",
-        "fin_text": "T20",
+        "fin_text": "T22",
         "score": "-1"
       },
       {
-        "dg_id": 11397,
-        "player_name": "Jamieson, Scott",
-        "fin_text": "T20",
+        "dg_id": 17813,
+        "player_name": "Armitage, Marcus",
+        "fin_text": "T22",
         "score": "-1"
       },
       {
-        "dg_id": 23892,
-        "player_name": "Gumberg, Jordan",
-        "fin_text": "T20",
+        "dg_id": 7049,
+        "player_name": "Sterne, Richard",
+        "fin_text": "T22",
         "score": "-1"
       },
       {
         "dg_id": 20844,
         "player_name": "Mazzoli, Stefano",
-        "fin_text": "T20",
+        "fin_text": "T22",
+        "score": "-1"
+      },
+      {
+        "dg_id": 16475,
+        "player_name": "Forrest, Grant",
+        "fin_text": "T22",
         "score": "-1"
       },
       {
         "dg_id": 19841,
         "player_name": "DeChambeau, Bryson",
-        "fin_text": "T38",
+        "fin_text": "T39",
         "score": "E"
       },
       {
-        "dg_id": 14424,
-        "player_name": "Burmester, Dean",
-        "fin_text": "T38",
+        "dg_id": 30445,
+        "player_name": "Ayora, Angel",
+        "fin_text": "T39",
+        "score": "E"
+      },
+      {
+        "dg_id": 16497,
+        "player_name": "Dean, Joe",
+        "fin_text": "T39",
         "score": "E"
       },
       {
         "dg_id": 15326,
         "player_name": "Sullivan, Andy",
-        "fin_text": "T38",
+        "fin_text": "T39",
         "score": "E"
       },
       {
-        "dg_id": 18770,
-        "player_name": "Rozner, Antoine",
-        "fin_text": "T38",
+        "dg_id": 23892,
+        "player_name": "Gumberg, Jordan",
+        "fin_text": "T39",
         "score": "E"
       },
       {
-        "dg_id": 7049,
-        "player_name": "Sterne, Richard",
-        "fin_text": "T38",
+        "dg_id": 11397,
+        "player_name": "Jamieson, Scott",
+        "fin_text": "T39",
         "score": "E"
       },
       {
         "dg_id": 14016,
         "player_name": "Campillo, Jorge",
-        "fin_text": "T38",
-        "score": "E"
-      },
-      {
-        "dg_id": 16475,
-        "player_name": "Forrest, Grant",
-        "fin_text": "T38",
+        "fin_text": "T39",
         "score": "E"
       },
       {
         "dg_id": 26991,
         "player_name": "Schaper, Jayden",
-        "fin_text": "T45",
+        "fin_text": "T46",
         "score": "+1"
       },
       {
         "dg_id": 18103,
         "player_name": "Bezuidenhout, Christiaan",
-        "fin_text": "T45",
+        "fin_text": "T46",
         "score": "+1"
       },
       {
         "dg_id": 26947,
         "player_name": "Jarvis, Casey",
-        "fin_text": "T45",
+        "fin_text": "T46",
         "score": "+1"
       },
       {
         "dg_id": 9531,
         "player_name": "Wiesberger, Bernd",
-        "fin_text": "T45",
-        "score": "+1"
-      },
-      {
-        "dg_id": 16497,
-        "player_name": "Dean, Joe",
-        "fin_text": "T45",
-        "score": "+1"
-      },
-      {
-        "dg_id": 10201,
-        "player_name": "Guerrier, Julien",
-        "fin_text": "T45",
+        "fin_text": "T46",
         "score": "+1"
       },
       {
         "dg_id": 12426,
         "player_name": "Waring, Paul",
-        "fin_text": "T45",
+        "fin_text": "T46",
+        "score": "+1"
+      },
+      {
+        "dg_id": 10201,
+        "player_name": "Guerrier, Julien",
+        "fin_text": "T46",
         "score": "+1"
       },
       {
         "dg_id": 14792,
         "player_name": "Saddier, Adrien",
-        "fin_text": "T45",
+        "fin_text": "T46",
         "score": "+1"
       },
       {
@@ -371,14 +371,14 @@
         "score": "+2"
       },
       {
-        "dg_id": 18105,
-        "player_name": "Lawrence, Thriston",
+        "dg_id": 7334,
+        "player_name": "Watson, Bubba",
         "fin_text": "T53",
         "score": "+2"
       },
       {
-        "dg_id": 7334,
-        "player_name": "Watson, Bubba",
+        "dg_id": 18105,
+        "player_name": "Lawrence, Thriston",
         "fin_text": "T53",
         "score": "+2"
       },
@@ -389,14 +389,14 @@
         "score": "+3"
       },
       {
-        "dg_id": 7672,
-        "player_name": "Oosthuizen, Louis",
+        "dg_id": 27588,
+        "player_name": "Schott, Freddy",
         "fin_text": "T57",
         "score": "+3"
       },
       {
-        "dg_id": 27588,
-        "player_name": "Schott, Freddy",
+        "dg_id": 7672,
+        "player_name": "Oosthuizen, Louis",
         "fin_text": "T57",
         "score": "+3"
       },
@@ -413,6 +413,12 @@
         "score": "+3"
       },
       {
+        "dg_id": 27811,
+        "player_name": "Couvra, Martin",
+        "fin_text": "T62",
+        "score": "+4"
+      },
+      {
         "dg_id": 18027,
         "player_name": "Kimsey, Nathan",
         "fin_text": "T62",
@@ -421,12 +427,6 @@
       {
         "dg_id": 12988,
         "player_name": "Elvira Mijares, Ignacio",
-        "fin_text": "T62",
-        "score": "+4"
-      },
-      {
-        "dg_id": 27811,
-        "player_name": "Couvra, Martin",
         "fin_text": "T62",
         "score": "+4"
       },
@@ -449,538 +449,535 @@
       "name": "Wyndham Clark",
       "pos": "T1",
       "score": -6,
-      "today": -6,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 1
     },
     "32550": {
       "name": "Davis Bryant",
       "pos": "T1",
       "score": -6,
-      "today": -6,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 2
     },
     "8825": {
       "name": "Brian Harman",
       "pos": "T3",
       "score": -5,
-      "today": -5,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 3
     },
     "20448": {
       "name": "Yuto Katsuragawa",
       "pos": "T3",
       "score": -5,
-      "today": -5,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 4
     },
     "14987": {
       "name": "Francesco Laporta",
       "pos": "5",
       "score": -4,
-      "today": -4,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 5
     },
     "19421": {
       "name": "Hennie Du Plessis",
       "pos": "T6",
       "score": -3,
-      "today": -3,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 6
-    },
-    "28984": {
-      "name": "David Puig",
-      "pos": "T6",
-      "score": -3,
-      "today": -3,
-      "thru": 18,
-      "rank": 7
     },
     "21646": {
       "name": "Ewen Ferguson",
       "pos": "T6",
       "score": -3,
-      "today": -3,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
+      "rank": 7
+    },
+    "28984": {
+      "name": "David Puig",
+      "pos": "T6",
+      "score": -3,
+      "today": 0,
+      "thru": 0,
       "rank": 8
     },
     "20085": {
       "name": "Oliver Lindell",
       "pos": "T6",
       "score": -3,
-      "today": -3,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 9
+    },
+    "6093": {
+      "name": "Justin Rose",
+      "pos": "T6",
+      "score": -3,
+      "today": -2,
+      "thru": 3,
+      "rank": 10
     },
     "10158": {
       "name": "Joost Luiten",
       "pos": "T6",
       "score": -3,
-      "today": -3,
-      "thru": 18,
-      "rank": 10
+      "today": 0,
+      "thru": 0,
+      "rank": 11
     },
     "14780": {
       "name": "Joakim Lagergren",
       "pos": "T6",
       "score": -3,
-      "today": -3,
-      "thru": 18,
-      "rank": 11
-    },
-    "26193": {
-      "name": "Wenyi Ding",
-      "pos": "T6",
-      "score": -3,
-      "today": -3,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 12
     },
     "26008": {
       "name": "Manuel Elvira",
       "pos": "T6",
       "score": -3,
-      "today": -3,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 13
+    },
+    "26193": {
+      "name": "Wenyi Ding",
+      "pos": "T6",
+      "score": -3,
+      "today": 0,
+      "thru": 0,
+      "rank": 14
     },
     "21407": {
       "name": "Kristoffer Reitan",
-      "pos": "T14",
+      "pos": "T15",
       "score": -2,
-      "today": -2,
-      "thru": 18,
-      "rank": 14
+      "today": 0,
+      "thru": 0,
+      "rank": 15
     },
     "24968": {
       "name": "Ben Griffin",
-      "pos": "T14",
+      "pos": "T15",
       "score": -2,
-      "today": -2,
-      "thru": 18,
-      "rank": 15
-    },
-    "15676": {
-      "name": "Niklas Norgaard",
-      "pos": "T14",
-      "score": -2,
-      "today": -2,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 16
-    },
-    "7677": {
-      "name": "Shaun Norris",
-      "pos": "T14",
-      "score": -2,
-      "today": -2,
-      "thru": 18,
-      "rank": 17
-    },
-    "14975": {
-      "name": "Adrian Otaegui",
-      "pos": "T14",
-      "score": -2,
-      "today": -2,
-      "thru": 18,
-      "rank": 18
-    },
-    "25890": {
-      "name": "Yurav Premlall",
-      "pos": "T14",
-      "score": -2,
-      "today": -2,
-      "thru": 18,
-      "rank": 19
-    },
-    "18586": {
-      "name": "Jordan Smith",
-      "pos": "T20",
-      "score": -1,
-      "today": -1,
-      "thru": 18,
-      "rank": 20
-    },
-    "22465": {
-      "name": "Marco Penge",
-      "pos": "T20",
-      "score": -1,
-      "today": -1,
-      "thru": 18,
-      "rank": 21
-    },
-    "11952": {
-      "name": "Branden Grace",
-      "pos": "T20",
-      "score": -1,
-      "today": -1,
-      "thru": 18,
-      "rank": 22
     },
     "25611": {
       "name": "Jacob Skov Olesen",
-      "pos": "T20",
-      "score": -1,
+      "pos": "T15",
+      "score": -2,
       "today": -1,
-      "thru": 18,
+      "thru": 2,
+      "rank": 17
+    },
+    "15676": {
+      "name": "Niklas Norgaard",
+      "pos": "T15",
+      "score": -2,
+      "today": 0,
+      "thru": 0,
+      "rank": 18
+    },
+    "7677": {
+      "name": "Shaun Norris",
+      "pos": "T15",
+      "score": -2,
+      "today": 0,
+      "thru": 0,
+      "rank": 19
+    },
+    "14975": {
+      "name": "Adrian Otaegui",
+      "pos": "T15",
+      "score": -2,
+      "today": 0,
+      "thru": 0,
+      "rank": 20
+    },
+    "25890": {
+      "name": "Yurav Premlall",
+      "pos": "T15",
+      "score": -2,
+      "today": 0,
+      "thru": 0,
+      "rank": 21
+    },
+    "18586": {
+      "name": "Jordan Smith",
+      "pos": "T22",
+      "score": -1,
+      "today": 0,
+      "thru": 2,
+      "rank": 22
+    },
+    "11952": {
+      "name": "Branden Grace",
+      "pos": "T22",
+      "score": -1,
+      "today": 0,
+      "thru": 1,
       "rank": 23
     },
-    "30445": {
-      "name": "Angel Ayora",
-      "pos": "T20",
+    "14424": {
+      "name": "Dean Burmester",
+      "pos": "T22",
       "score": -1,
       "today": -1,
-      "thru": 18,
+      "thru": 2,
       "rank": 24
     },
-    "6093": {
-      "name": "Justin Rose",
-      "pos": "T20",
+    "22465": {
+      "name": "Marco Penge",
+      "pos": "T22",
       "score": -1,
-      "today": -1,
-      "thru": 18,
+      "today": 0,
+      "thru": 3,
       "rank": 25
     },
     "29971": {
       "name": "Dan Bradbury",
-      "pos": "T20",
+      "pos": "T22",
       "score": -1,
-      "today": -1,
-      "thru": 18,
+      "today": 0,
+      "thru": 1,
       "rank": 26
     },
     "23733": {
       "name": "Frederic LaCroix",
-      "pos": "T20",
+      "pos": "T22",
       "score": -1,
-      "today": -1,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 27
     },
     "25131": {
       "name": "Calum Hill",
-      "pos": "T20",
+      "pos": "T22",
       "score": -1,
-      "today": -1,
-      "thru": 18,
+      "today": 0,
+      "thru": 2,
       "rank": 28
     },
     "24127": {
       "name": "Angel Hidalgo",
-      "pos": "T20",
+      "pos": "T22",
       "score": -1,
-      "today": -1,
-      "thru": 18,
+      "today": 0,
+      "thru": 3,
       "rank": 29
     },
-    "17813": {
-      "name": "Marcus Armitage",
-      "pos": "T20",
+    "18770": {
+      "name": "Antoine Rozner",
+      "pos": "T22",
       "score": -1,
       "today": -1,
-      "thru": 18,
+      "thru": 2,
       "rank": 30
-    },
-    "20084": {
-      "name": "Mikael Lindberg",
-      "pos": "T20",
-      "score": -1,
-      "today": -1,
-      "thru": 18,
-      "rank": 31
-    },
-    "13764": {
-      "name": "John Parry",
-      "pos": "T20",
-      "score": -1,
-      "today": -1,
-      "thru": 18,
-      "rank": 32
     },
     "22259": {
       "name": "Alejandro Del Rey",
-      "pos": "T20",
+      "pos": "T22",
       "score": -1,
-      "today": -1,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
+      "rank": 31
+    },
+    "20084": {
+      "name": "Mikael Lindberg",
+      "pos": "T22",
+      "score": -1,
+      "today": 0,
+      "thru": 3,
+      "rank": 32
+    },
+    "13764": {
+      "name": "John Parry",
+      "pos": "T22",
+      "score": -1,
+      "today": 0,
+      "thru": 3,
       "rank": 33
     },
     "16283": {
       "name": "Patrick Rodgers",
-      "pos": "T20",
+      "pos": "T22",
       "score": -1,
-      "today": -1,
-      "thru": 18,
+      "today": 0,
+      "thru": 1,
       "rank": 34
     },
-    "11397": {
-      "name": "Scott Jamieson",
-      "pos": "T20",
+    "17813": {
+      "name": "Marcus Armitage",
+      "pos": "T22",
       "score": -1,
-      "today": -1,
-      "thru": 18,
+      "today": 0,
+      "thru": 4,
       "rank": 35
     },
-    "23892": {
-      "name": "Jordan Gumberg",
-      "pos": "T20",
+    "7049": {
+      "name": "Richard Sterne",
+      "pos": "T22",
       "score": -1,
       "today": -1,
-      "thru": 18,
+      "thru": 2,
       "rank": 36
     },
     "20844": {
       "name": "Stefano Mazzoli",
-      "pos": "T20",
+      "pos": "T22",
       "score": -1,
-      "today": -1,
-      "thru": 18,
+      "today": 0,
+      "thru": 3,
       "rank": 37
-    },
-    "19841": {
-      "name": "Bryson DeChambeau",
-      "pos": "T38",
-      "score": 0,
-      "today": 0,
-      "thru": 18,
-      "rank": 38
-    },
-    "14424": {
-      "name": "Dean Burmester",
-      "pos": "T38",
-      "score": 0,
-      "today": 0,
-      "thru": 18,
-      "rank": 39
-    },
-    "15326": {
-      "name": "Andy Sullivan",
-      "pos": "T38",
-      "score": 0,
-      "today": 0,
-      "thru": 18,
-      "rank": 40
-    },
-    "18770": {
-      "name": "Antoine Rozner",
-      "pos": "T38",
-      "score": 0,
-      "today": 0,
-      "thru": 18,
-      "rank": 41
-    },
-    "7049": {
-      "name": "Richard Sterne",
-      "pos": "T38",
-      "score": 0,
-      "today": 0,
-      "thru": 18,
-      "rank": 42
-    },
-    "14016": {
-      "name": "Jorge Campillo",
-      "pos": "T38",
-      "score": 0,
-      "today": 0,
-      "thru": 18,
-      "rank": 43
     },
     "16475": {
       "name": "Grant Forrest",
-      "pos": "T38",
+      "pos": "T22",
+      "score": -1,
+      "today": -1,
+      "thru": 1,
+      "rank": 38
+    },
+    "19841": {
+      "name": "Bryson DeChambeau",
+      "pos": "T39",
       "score": 0,
       "today": 0,
-      "thru": 18,
-      "rank": 44
+      "thru": 1,
+      "rank": 39
     },
-    "26991": {
-      "name": "Jayden Schaper",
-      "pos": "T45",
-      "score": 1,
+    "30445": {
+      "name": "Angel Ayora",
+      "pos": "T39",
+      "score": 0,
       "today": 1,
-      "thru": 18,
-      "rank": 45
-    },
-    "18103": {
-      "name": "Christiaan Bezuidenhout",
-      "pos": "T45",
-      "score": 1,
-      "today": 1,
-      "thru": 18,
-      "rank": 46
-    },
-    "26947": {
-      "name": "Casey Jarvis",
-      "pos": "T45",
-      "score": 1,
-      "today": 1,
-      "thru": 18,
-      "rank": 47
-    },
-    "9531": {
-      "name": "Bernd Wiesberger",
-      "pos": "T45",
-      "score": 1,
-      "today": 1,
-      "thru": 18,
-      "rank": 48
+      "thru": 1,
+      "rank": 40
     },
     "16497": {
       "name": "Joe Dean",
-      "pos": "T45",
-      "score": 1,
-      "today": 1,
-      "thru": 18,
-      "rank": 49
+      "pos": "T39",
+      "score": 0,
+      "today": -1,
+      "thru": 1,
+      "rank": 41
     },
-    "10201": {
-      "name": "Julien Guerrier",
-      "pos": "T45",
-      "score": 1,
+    "15326": {
+      "name": "Andy Sullivan",
+      "pos": "T39",
+      "score": 0,
+      "today": 0,
+      "thru": 3,
+      "rank": 42
+    },
+    "23892": {
+      "name": "Jordan Gumberg",
+      "pos": "T39",
+      "score": 0,
       "today": 1,
-      "thru": 18,
-      "rank": 50
+      "thru": 1,
+      "rank": 43
+    },
+    "11397": {
+      "name": "Scott Jamieson",
+      "pos": "T39",
+      "score": 0,
+      "today": 1,
+      "thru": 1,
+      "rank": 44
+    },
+    "14016": {
+      "name": "Jorge Campillo",
+      "pos": "T39",
+      "score": 0,
+      "today": 0,
+      "thru": 3,
+      "rank": 45
+    },
+    "26991": {
+      "name": "Jayden Schaper",
+      "pos": "T46",
+      "score": 1,
+      "today": 0,
+      "thru": 0,
+      "rank": 46
+    },
+    "18103": {
+      "name": "Christiaan Bezuidenhout",
+      "pos": "T46",
+      "score": 1,
+      "today": 0,
+      "thru": 0,
+      "rank": 47
+    },
+    "26947": {
+      "name": "Casey Jarvis",
+      "pos": "T46",
+      "score": 1,
+      "today": 0,
+      "thru": 0,
+      "rank": 48
+    },
+    "9531": {
+      "name": "Bernd Wiesberger",
+      "pos": "T46",
+      "score": 1,
+      "today": 0,
+      "thru": 0,
+      "rank": 49
     },
     "12426": {
       "name": "Paul Waring",
-      "pos": "T45",
+      "pos": "T46",
       "score": 1,
-      "today": 1,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
+      "rank": 50
+    },
+    "10201": {
+      "name": "Julien Guerrier",
+      "pos": "T46",
+      "score": 1,
+      "today": 0,
+      "thru": 0,
       "rank": 51
     },
     "14792": {
       "name": "Adrien Saddier",
-      "pos": "T45",
+      "pos": "T46",
       "score": 1,
-      "today": 1,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 52
     },
     "25601": {
       "name": "Matthew Jordan",
       "pos": "T53",
       "score": 2,
-      "today": 2,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 53
     },
     "26506": {
       "name": "Gregorio De Leo",
       "pos": "T53",
       "score": 2,
-      "today": 2,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 54
-    },
-    "18105": {
-      "name": "Thriston Lawrence",
-      "pos": "T53",
-      "score": 2,
-      "today": 2,
-      "thru": 18,
-      "rank": 55
     },
     "7334": {
       "name": "Bubba Watson",
       "pos": "T53",
       "score": 2,
-      "today": 2,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
+      "rank": 55
+    },
+    "18105": {
+      "name": "Thriston Lawrence",
+      "pos": "T53",
+      "score": 2,
+      "today": 0,
+      "thru": 0,
       "rank": 56
     },
     "20730": {
       "name": "Victor Perez",
       "pos": "T57",
       "score": 3,
-      "today": 3,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 57
-    },
-    "7672": {
-      "name": "Louis Oosthuizen",
-      "pos": "T57",
-      "score": 3,
-      "today": 3,
-      "thru": 18,
-      "rank": 58
     },
     "27588": {
       "name": "Freddy Schott",
       "pos": "T57",
       "score": 3,
-      "today": 3,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
+      "rank": 58
+    },
+    "7672": {
+      "name": "Louis Oosthuizen",
+      "pos": "T57",
+      "score": 3,
+      "today": 0,
+      "thru": 0,
       "rank": 59
     },
     "15680": {
       "name": "Jeff Winther",
       "pos": "T57",
       "score": 3,
-      "today": 3,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 60
     },
     "27900": {
       "name": "Aldrich Potgieter",
       "pos": "T57",
       "score": 3,
-      "today": 3,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 61
-    },
-    "18027": {
-      "name": "Nathan Kimsey",
-      "pos": "T62",
-      "score": 4,
-      "today": 4,
-      "thru": 18,
-      "rank": 62
-    },
-    "12988": {
-      "name": "Ignacio Elvira Mijares",
-      "pos": "T62",
-      "score": 4,
-      "today": 4,
-      "thru": 18,
-      "rank": 63
     },
     "27811": {
       "name": "Martin Couvra",
       "pos": "T62",
       "score": 4,
-      "today": 4,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
+      "rank": 62
+    },
+    "18027": {
+      "name": "Nathan Kimsey",
+      "pos": "T62",
+      "score": 4,
+      "today": 0,
+      "thru": 0,
+      "rank": 63
+    },
+    "12988": {
+      "name": "Ignacio Elvira Mijares",
+      "pos": "T62",
+      "score": 4,
+      "today": 0,
+      "thru": 0,
       "rank": 64
     },
     "15993": {
       "name": "Michael Hollick",
       "pos": "T62",
       "score": 4,
-      "today": 4,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 65
     },
     "20706": {
       "name": "Matt Wallace",
       "pos": "66",
       "score": 5,
-      "today": 5,
-      "thru": 18,
+      "today": 0,
+      "thru": 0,
       "rank": 66
     }
   },
   "alerts": {
-    "round": 1,
-    "sent": [
-      "hole:20448:1:11",
-      "charge:23604:1"
-    ],
-    "last_ts": 1796305856.5521998,
+    "round": 2,
+    "sent": [],
+    "last_ts": 0,
     "times": []
   },
   "wraps": [],
@@ -1013,1780 +1010,532 @@
   ],
   "holes": {
     "23604": {
-      "round": 1,
+      "round": 2,
       "start": 1,
-      "thru": 18,
-      "today": -6,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "1": -1,
-        "2": -1,
-        "3": 1,
-        "4": 0,
-        "5": 0,
-        "6": -1,
-        "7": 0,
-        "8": 0,
-        "9": -1,
-        "10": -1,
-        "11": -1,
-        "12": 0,
-        "13": 1,
-        "14": -1,
-        "15": -1,
-        "16": 0,
-        "17": -1,
-        "18": 1
-      }
+      "rel": {}
     },
     "8825": {
-      "round": 1,
+      "round": 2,
       "start": 1,
-      "thru": 18,
-      "today": -5,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": -1,
-        "3": 1,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": -1,
-        "9": -2,
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": -1,
-        "18": 0
-      }
+      "rel": {}
     },
     "14987": {
-      "round": 1,
+      "round": 2,
       "start": 1,
-      "thru": 18,
-      "today": -4,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": -1,
-        "3": -1,
-        "4": 0,
-        "5": -1,
-        "6": 1,
-        "7": 0,
-        "8": 0,
-        "9": -1,
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": -1,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 1
-      }
+      "rel": {}
     },
     "32550": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": -6,
+      "round": 2,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": -1,
-        "16": 0,
-        "17": 0,
-        "18": -1,
-        "1": 0,
-        "2": -1,
-        "3": 0,
-        "4": -1,
-        "5": 0,
-        "6": -1,
-        "7": 0,
-        "8": 1,
-        "9": -1
-      }
-    },
-    "20448": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": -5,
-      "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": -1,
-        "16": 1,
-        "17": 0,
-        "18": 0,
-        "1": 1,
-        "2": -2,
-        "3": 0,
-        "4": -1,
-        "5": -1,
-        "6": 0,
-        "7": 0,
-        "8": 1,
-        "9": -2
-      }
+      "rel": {}
     },
     "19421": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": -3,
+      "round": 2,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": -1,
-        "14": 1,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "1": 0,
-        "2": -1,
-        "3": 0,
-        "4": 0,
-        "5": -1,
-        "6": 1,
-        "7": 0,
-        "8": 0,
-        "9": -1
-      }
+      "rel": {}
+    },
+    "20448": {
+      "round": 2,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
     },
     "21407": {
-      "round": 1,
+      "round": 2,
       "start": 1,
-      "thru": 18,
-      "today": -2,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": -1,
-        "3": 1,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": -1,
-        "9": -1,
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 1,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0
-      }
-    },
-    "28984": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": -3,
-      "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 1,
-        "5": 1,
-        "6": -1,
-        "7": -1,
-        "8": 0,
-        "9": -1,
-        "10": -1,
-        "11": -1,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": -1,
-        "17": 0,
-        "18": 1
-      }
+      "rel": {}
     },
     "21646": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": -3,
+      "round": 2,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "10": 0,
-        "11": -1,
-        "12": 0,
-        "13": -1,
-        "14": 0,
-        "15": 0,
-        "16": 1,
-        "17": 0,
-        "18": 0,
-        "1": 0,
-        "2": -1,
-        "3": 2,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": -1,
-        "9": -1
-      }
+      "rel": {}
+    },
+    "28984": {
+      "round": 2,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
     },
     "24968": {
-      "round": 1,
+      "round": 2,
       "start": 1,
-      "thru": 18,
-      "today": -2,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 1,
-        "6": 0,
-        "7": -1,
-        "8": 0,
-        "9": 0,
-        "10": -1,
-        "11": 0,
-        "12": -1,
-        "13": 0,
-        "14": -1,
-        "15": 0,
-        "16": 1,
-        "17": -1,
-        "18": 1
-      }
+      "rel": {}
     },
     "20085": {
-      "round": 1,
+      "round": 2,
       "start": 1,
-      "thru": 18,
-      "today": -3,
-      "course": "GP",
-      "rel": {
-        "1": -1,
-        "2": 0,
-        "3": 0,
-        "4": 1,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": -1,
-        "10": 0,
-        "11": -1,
-        "12": -1,
-        "13": 0,
-        "14": -1,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 1
-      }
-    },
-    "18586": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": -1,
-      "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": -1,
-        "3": -1,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": -1,
-        "8": 0,
-        "9": -1,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 1,
-        "14": 0,
-        "15": 0,
-        "16": 1,
-        "17": 1,
-        "18": 0
-      }
-    },
-    "10158": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": -3,
-      "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": -1,
-        "15": -1,
-        "16": 0,
-        "17": 0,
-        "18": 1,
-        "1": -1,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": -1,
-        "6": 0,
-        "7": 1,
-        "8": 0,
-        "9": 0
-      }
-    },
-    "14780": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": -3,
-      "course": "GP",
-      "rel": {
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 1,
-        "1": -1,
-        "2": -1,
-        "3": 0,
-        "4": 0,
-        "5": -1,
-        "6": 0,
-        "7": 1,
-        "8": 0,
-        "9": -1
-      }
-    },
-    "19841": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
+      "thru": 0,
       "today": 0,
       "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 1,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 1,
-        "9": -1,
-        "10": -1,
-        "11": -1,
-        "12": 1,
-        "13": 0,
-        "14": -1,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 1
-      }
-    },
-    "22465": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": -1,
-      "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": -1,
-        "3": 0,
-        "4": 1,
-        "5": -1,
-        "6": -1,
-        "7": 1,
-        "8": 0,
-        "9": 0,
-        "10": 1,
-        "11": 0,
-        "12": -1,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": -1,
-        "17": 0,
-        "18": 1
-      }
-    },
-    "11952": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": -1,
-      "course": "GP",
-      "rel": {
-        "1": 1,
-        "2": -1,
-        "3": 0,
-        "4": 1,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 1,
-        "9": 0,
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": -1,
-        "15": -1,
-        "16": 0,
-        "17": 0,
-        "18": 0
-      }
-    },
-    "25611": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": -1,
-      "course": "GP",
-      "rel": {
-        "1": 1,
-        "2": -1,
-        "3": 2,
-        "4": -1,
-        "5": 0,
-        "6": 1,
-        "7": 0,
-        "8": -1,
-        "9": 0,
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 1,
-        "14": 0,
-        "15": -1,
-        "16": 1,
-        "17": -1,
-        "18": -1
-      }
-    },
-    "30445": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": -1,
-      "course": "GP",
-      "rel": {
-        "1": 1,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 1,
-        "6": 1,
-        "7": 0,
-        "8": 0,
-        "9": -1,
-        "10": -1,
-        "11": -1,
-        "12": 0,
-        "13": 0,
-        "14": -1,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0
-      }
+      "rel": {}
     },
     "6093": {
-      "round": 1,
+      "round": 2,
       "start": 1,
-      "thru": 18,
-      "today": -1,
-      "course": "GP",
-      "rel": {
-        "1": 1,
-        "2": -1,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 0,
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 1,
-        "16": 0,
-        "17": 0,
-        "18": -1
-      }
-    },
-    "26193": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": -3,
-      "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": 0,
-        "3": -1,
-        "4": 0,
-        "5": 0,
-        "6": 1,
-        "7": 0,
-        "8": 0,
-        "9": 0,
-        "10": -1,
-        "11": 1,
-        "12": 0,
-        "13": 0,
-        "14": -1,
-        "15": -1,
-        "16": 0,
-        "17": 0,
-        "18": -1
-      }
-    },
-    "26008": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": -3,
-      "course": "GP",
-      "rel": {
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 1,
-        "14": -1,
-        "15": -1,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": -1,
-        "5": 0,
-        "6": -1,
-        "7": 1,
-        "8": -1,
-        "9": 0
-      }
-    },
-    "15676": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
+      "thru": 3,
       "today": -2,
       "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": -1,
-        "15": 1,
-        "16": 2,
-        "17": 0,
-        "18": -1,
-        "1": 0,
-        "2": -1,
-        "3": 0,
-        "4": -1,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": -1,
-        "9": 1
-      }
+      "rel": {}
     },
-    "29971": {
-      "round": 1,
+    "18586": {
+      "round": 2,
       "start": 1,
-      "thru": 18,
+      "thru": 2,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "10158": {
+      "round": 2,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "14780": {
+      "round": 2,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "25611": {
+      "round": 2,
+      "start": 1,
+      "thru": 2,
       "today": -1,
       "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": -1,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 0,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": -1,
-        "15": 0,
-        "16": -1,
-        "17": 2,
-        "18": 0
-      }
+      "rel": {}
+    },
+    "11952": {
+      "round": 2,
+      "start": 1,
+      "thru": 1,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "19841": {
+      "round": 2,
+      "start": 10,
+      "thru": 1,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
     },
     "14424": {
-      "round": 1,
+      "round": 2,
+      "start": 10,
+      "thru": 2,
+      "today": -1,
+      "course": "GP",
+      "rel": {}
+    },
+    "26008": {
+      "round": 2,
       "start": 1,
-      "thru": 18,
+      "thru": 0,
       "today": 0,
       "course": "GP",
-      "rel": {
-        "1": -1,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 0,
-        "10": 1,
-        "11": 0,
-        "12": 0,
-        "13": 1,
-        "14": 0,
-        "15": 0,
-        "16": -1,
-        "17": 0,
-        "18": 0
-      }
+      "rel": {}
+    },
+    "22465": {
+      "round": 2,
+      "start": 1,
+      "thru": 3,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "26193": {
+      "round": 2,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "15676": {
+      "round": 2,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "29971": {
+      "round": 2,
+      "start": 1,
+      "thru": 1,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
     },
     "23733": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": -1,
+      "round": 2,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "11": 0,
-        "12": 0,
-        "13": 1,
-        "14": -1,
-        "15": 0,
-        "16": 0,
-        "17": 1,
-        "18": 0,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": -1
-      }
+      "rel": {}
     },
     "25131": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": -1,
+      "round": 2,
+      "start": 1,
+      "thru": 2,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 0,
-        "12": -1,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 1,
-        "17": 1,
-        "18": 1,
-        "1": 0,
-        "2": -1,
-        "3": 0,
-        "4": -1,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 1,
-        "9": -1
-      }
+      "rel": {}
     },
     "7677": {
-      "round": 1,
+      "round": 2,
       "start": 1,
-      "thru": 18,
-      "today": -2,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": 1,
-        "3": 0,
-        "4": 0,
-        "5": -1,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 0,
-        "10": -1,
-        "11": 1,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": -1,
-        "17": -1,
-        "18": 0
-      }
+      "rel": {}
     },
     "14975": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": -2,
+      "round": 2,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": -1,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": -1,
-        "18": 0,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": -1,
-        "8": 1,
-        "9": 0
-      }
-    },
-    "24127": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": -1,
-      "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 1,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 1,
-        "1": 0,
-        "2": -1,
-        "3": 0,
-        "4": 0,
-        "5": -1,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 0
-      }
+      "rel": {}
     },
     "26991": {
-      "round": 1,
+      "round": 2,
+      "start": 10,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "30445": {
+      "round": 2,
       "start": 1,
-      "thru": 18,
+      "thru": 1,
       "today": 1,
       "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": 1,
-        "3": 1,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 1,
-        "8": 0,
-        "9": -1,
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 1,
-        "17": -1,
-        "18": 0
-      }
+      "rel": {}
     },
     "18103": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": 1,
-      "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": 0,
-        "3": 2,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 1,
-        "9": -1,
-        "10": -1,
-        "11": 1,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": -1
-      }
-    },
-    "17813": {
-      "round": 1,
+      "round": 2,
       "start": 10,
-      "thru": 18,
-      "today": -1,
-      "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 0,
-        "12": 1,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "1": 1,
-        "2": -1,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": -1,
-        "9": 0
-      }
-    },
-    "20084": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": -1,
-      "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 1,
-        "18": 1,
-        "1": 0,
-        "2": -1,
-        "3": 0,
-        "4": 0,
-        "5": -1,
-        "6": 0,
-        "7": 1,
-        "8": 0,
-        "9": -1
-      }
-    },
-    "13764": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": -1,
-      "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": -1,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "1": 1,
-        "2": -1,
-        "3": 2,
-        "4": -1,
-        "5": -1,
-        "6": 0,
-        "7": 0,
-        "8": 1,
-        "9": 0
-      }
-    },
-    "22259": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": -1,
-      "course": "GP",
-      "rel": {
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": -1,
-        "14": 0,
-        "15": 0,
-        "16": -1,
-        "17": 0,
-        "18": 0,
-        "1": 0,
-        "2": -1,
-        "3": 1,
-        "4": 0,
-        "5": 1,
-        "6": 0,
-        "7": -1,
-        "8": 0,
-        "9": 0
-      }
-    },
-    "15326": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
+      "thru": 0,
       "today": 0,
       "course": "GP",
-      "rel": {
-        "2": -2,
-        "3": 1,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 1,
-        "8": 1,
-        "9": 0,
-        "10": -1,
-        "11": 1,
-        "12": -1,
-        "13": 0,
-        "14": -1,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 1
-      }
+      "rel": {}
     },
-    "26947": {
-      "round": 1,
+    "24127": {
+      "round": 2,
       "start": 1,
-      "thru": 18,
-      "today": 1,
+      "thru": 3,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "1": 2,
-        "2": 0,
-        "3": 0,
-        "4": 1,
-        "5": 0,
-        "6": 0,
-        "7": 1,
-        "8": 0,
-        "9": -1,
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": -1,
-        "18": 0
-      }
+      "rel": {}
     },
     "18770": {
-      "round": 1,
+      "round": 2,
       "start": 10,
-      "thru": 18,
+      "thru": 2,
+      "today": -1,
+      "course": "GP",
+      "rel": {}
+    },
+    "22259": {
+      "round": 2,
+      "start": 1,
+      "thru": 0,
       "today": 0,
       "course": "GP",
-      "rel": {
-        "10": 0,
-        "11": 0,
-        "12": -1,
-        "13": 0,
-        "14": -1,
-        "15": 2,
-        "16": 0,
-        "17": -1,
-        "18": 0,
-        "1": 2,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 1,
-        "6": -1,
-        "7": 0,
-        "8": 0,
-        "9": -1
-      }
+      "rel": {}
+    },
+    "26947": {
+      "round": 2,
+      "start": 10,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "20084": {
+      "round": 2,
+      "start": 10,
+      "thru": 3,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "13764": {
+      "round": 2,
+      "start": 10,
+      "thru": 3,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
     },
     "16283": {
-      "round": 1,
+      "round": 2,
       "start": 1,
-      "thru": 18,
-      "today": -1,
+      "thru": 1,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": -1,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 1,
-        "9": 0,
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": -1,
-        "15": 2,
-        "16": -1,
-        "17": 0,
-        "18": 0
-      }
+      "rel": {}
+    },
+    "17813": {
+      "round": 2,
+      "start": 10,
+      "thru": 4,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
     },
     "9531": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": 1,
-      "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 1,
-        "5": 1,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": -1,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 1,
-        "15": -1,
-        "16": 0,
-        "17": -1,
-        "18": 1
-      }
-    },
-    "25890": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": -2,
-      "course": "GP",
-      "rel": {
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": -1,
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": -1,
-        "16": 0,
-        "17": 0,
-        "18": 1
-      }
-    },
-    "11397": {
-      "round": 1,
+      "round": 2,
       "start": 10,
-      "thru": 18,
-      "today": -1,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 1,
-        "16": 1,
-        "17": 0,
-        "18": -1,
-        "1": 0,
-        "2": -1,
-        "3": -1,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 1,
-        "9": 0
-      }
+      "rel": {}
     },
     "16497": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": 1,
-      "course": "GP",
-      "rel": {
-        "2": 0,
-        "3": 0,
-        "4": -1,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 1,
-        "9": 0,
-        "10": 0,
-        "11": 1,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": -1,
-        "17": -1,
-        "18": 1
-      }
-    },
-    "23892": {
-      "round": 1,
+      "round": 2,
       "start": 10,
-      "thru": 18,
+      "thru": 1,
       "today": -1,
       "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": -1,
-        "15": 0,
-        "16": 1,
-        "17": 0,
-        "18": -1,
-        "1": 1,
-        "2": -1,
-        "3": 0,
-        "4": 0,
-        "5": 1,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 0
-      }
+      "rel": {}
     },
-    "20844": {
-      "round": 1,
+    "15326": {
+      "round": 2,
       "start": 10,
-      "thru": 18,
-      "today": -1,
+      "thru": 3,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": -1,
-        "16": 1,
-        "17": 0,
-        "18": 0,
-        "1": -1,
-        "2": -1,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 1,
-        "7": 0,
-        "8": 0,
-        "9": 0
-      }
+      "rel": {}
     },
     "7049": {
-      "round": 1,
+      "round": 2,
       "start": 10,
-      "thru": 18,
+      "thru": 2,
+      "today": -1,
+      "course": "GP",
+      "rel": {}
+    },
+    "25890": {
+      "round": 2,
+      "start": 1,
+      "thru": 0,
       "today": 0,
       "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 0,
-        "12": 1,
-        "13": -1,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 1,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 1,
-        "6": -1,
-        "7": 0,
-        "8": 0,
-        "9": 0
-      }
-    },
-    "10201": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": 1,
-      "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "1": 0,
-        "2": -1,
-        "3": 0,
-        "4": 1,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 2
-      }
-    },
-    "14016": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": 0,
-      "course": "GP",
-      "rel": {
-        "11": 0,
-        "12": 0,
-        "13": 1,
-        "14": -1,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "1": 1,
-        "2": 0,
-        "3": 1,
-        "4": -1,
-        "5": -1,
-        "6": 0,
-        "7": 1,
-        "8": 0,
-        "9": 0
-      }
-    },
-    "12426": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": 1,
-      "course": "GP",
-      "rel": {
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": -1,
-        "15": 1,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "1": -1,
-        "2": -1,
-        "3": 0,
-        "4": 2,
-        "5": 0,
-        "6": 0,
-        "7": 1,
-        "8": 0,
-        "9": 0
-      }
+      "rel": {}
     },
     "25601": {
-      "round": 1,
+      "round": 2,
       "start": 10,
-      "thru": 18,
-      "today": 2,
-      "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": -1,
-        "12": -1,
-        "13": 1,
-        "14": -1,
-        "15": 3,
-        "16": 0,
-        "17": 1,
-        "18": 1,
-        "1": 0,
-        "2": -1,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 1
-      }
-    },
-    "20730": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": 3,
-      "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": -1,
-        "3": -1,
-        "4": 3,
-        "5": 0,
-        "6": 0,
-        "7": 1,
-        "8": 1,
-        "9": 0,
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 1,
-        "18": 0
-      }
-    },
-    "26506": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
-      "today": 2,
-      "course": "GP",
-      "rel": {
-        "10": 0,
-        "11": 0,
-        "12": 2,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 2,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": -1,
-        "9": -1
-      }
-    },
-    "16475": {
-      "round": 1,
-      "start": 10,
-      "thru": 18,
+      "thru": 0,
       "today": 0,
       "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 1,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": -1,
-        "16": 0,
-        "17": 1,
-        "18": 1,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": -1,
-        "5": 0,
-        "6": 1,
-        "7": 0,
-        "8": 0,
-        "9": -1
-      }
+      "rel": {}
     },
-    "14792": {
-      "round": 1,
+    "12426": {
+      "round": 2,
       "start": 10,
-      "thru": 18,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "10201": {
+      "round": 2,
+      "start": 10,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "20844": {
+      "round": 2,
+      "start": 10,
+      "thru": 3,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "23892": {
+      "round": 2,
+      "start": 1,
+      "thru": 1,
       "today": 1,
       "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 1,
-        "12": 0,
-        "13": -1,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "1": 1,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 1,
-        "8": 0,
-        "9": 0
-      }
+      "rel": {}
     },
-    "20706": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": 5,
+    "20730": {
+      "round": 2,
+      "start": 10,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "1": 1,
-        "2": 1,
-        "3": 0,
-        "4": -1,
-        "5": 0,
-        "6": 2,
-        "7": 1,
-        "8": 1,
-        "9": 0,
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 2,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": -1
-      }
+      "rel": {}
     },
-    "18105": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": 2,
+    "16475": {
+      "round": 2,
+      "start": 10,
+      "thru": 1,
+      "today": -1,
       "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": -1,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 1,
-        "7": 2,
-        "8": 0,
-        "9": 0,
-        "10": -1,
-        "11": 0,
-        "12": 1,
-        "13": 0,
-        "14": -1,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 1
-      }
+      "rel": {}
     },
-    "7672": {
-      "round": 1,
+    "11397": {
+      "round": 2,
       "start": 1,
-      "thru": 18,
-      "today": 3,
+      "thru": 1,
+      "today": 1,
       "course": "GP",
-      "rel": {
-        "1": 0,
-        "2": -1,
-        "3": 0,
-        "4": 1,
-        "5": 1,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 0,
-        "10": 0,
-        "11": -1,
-        "12": 0,
-        "13": 1,
-        "14": 1,
-        "15": 1,
-        "16": 0,
-        "17": 0,
-        "18": 0
-      }
+      "rel": {}
+    },
+    "14016": {
+      "round": 2,
+      "start": 10,
+      "thru": 3,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "14792": {
+      "round": 2,
+      "start": 10,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "26506": {
+      "round": 2,
+      "start": 10,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
     },
     "27588": {
-      "round": 1,
+      "round": 2,
       "start": 10,
-      "thru": 18,
-      "today": 3,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "10": 0,
-        "11": 1,
-        "12": 0,
-        "13": 0,
-        "14": -1,
-        "15": -1,
-        "16": 0,
-        "17": 0,
-        "18": 1,
-        "1": 1,
-        "2": -1,
-        "3": 2,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 1
-      }
+      "rel": {}
     },
-    "18027": {
-      "round": 1,
+    "7672": {
+      "round": 2,
       "start": 10,
-      "thru": 18,
-      "today": 4,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 1,
-        "12": 0,
-        "13": 1,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 1,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 1,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 1
-      }
+      "rel": {}
     },
-    "7334": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": 2,
-      "course": "GP",
-      "rel": {
-        "1": -1,
-        "2": 1,
-        "3": 0,
-        "4": 1,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 0,
-        "10": 0,
-        "11": 2,
-        "12": 1,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": -1,
-        "18": -1
-      }
-    },
-    "12988": {
-      "round": 1,
+    "20706": {
+      "round": 2,
       "start": 10,
-      "thru": 18,
-      "today": 4,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "10": 1,
-        "11": -1,
-        "12": 0,
-        "13": 1,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 1,
-        "18": 0,
-        "1": 0,
-        "2": -1,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 3
-      }
+      "rel": {}
     },
     "27811": {
-      "round": 1,
+      "round": 2,
       "start": 10,
-      "thru": 18,
-      "today": 4,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": -1,
-        "12": 0,
-        "13": 0,
-        "14": 2,
-        "15": -1,
-        "16": 0,
-        "17": 0,
-        "18": 1,
-        "1": 1,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 1,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 2
-      }
+      "rel": {}
+    },
+    "7334": {
+      "round": 2,
+      "start": 10,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "18105": {
+      "round": 2,
+      "start": 10,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
     },
     "15680": {
-      "round": 1,
+      "round": 2,
       "start": 10,
-      "thru": 18,
-      "today": 3,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 1,
-        "14": 0,
-        "15": 2,
-        "16": 0,
-        "17": 1,
-        "18": 0,
-        "1": 0,
-        "2": -1,
-        "3": -1,
-        "4": 1,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 1
-      }
+      "rel": {}
     },
     "27900": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": 3,
+      "round": 2,
+      "start": 10,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "1": 1,
-        "2": -1,
-        "3": 2,
-        "4": 1,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": -1,
-        "10": -1,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 1,
-        "15": 0,
-        "16": 1,
-        "17": -1,
-        "18": 1
-      }
+      "rel": {}
+    },
+    "18027": {
+      "round": 2,
+      "start": 10,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
+    },
+    "12988": {
+      "round": 2,
+      "start": 10,
+      "thru": 0,
+      "today": 0,
+      "course": "GP",
+      "rel": {}
     },
     "15993": {
-      "round": 1,
-      "start": 1,
-      "thru": 18,
-      "today": 4,
+      "round": 2,
+      "start": 10,
+      "thru": 0,
+      "today": 0,
       "course": "GP",
-      "rel": {
-        "1": 1,
-        "2": 0,
-        "3": 0,
-        "4": 1,
-        "5": 0,
-        "6": 1,
-        "7": 1,
-        "8": 0,
-        "9": -1,
-        "10": -1,
-        "11": 0,
-        "12": 1,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 1,
-        "17": 0,
-        "18": 0
-      }
+      "rel": {}
     }
   },
   "pars": {
