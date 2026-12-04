@@ -95,14 +95,14 @@
         "score": "-2"
       },
       {
-        "dg_id": 17536,
-        "player_name": "Spaun, J.J.",
+        "dg_id": 14609,
+        "player_name": "Kim, Si Woo",
         "fin_text": "T8",
         "score": "-2"
       },
       {
-        "dg_id": 14609,
-        "player_name": "Kim, Si Woo",
+        "dg_id": 17536,
+        "player_name": "Spaun, J.J.",
         "fin_text": "T8",
         "score": "-2"
       },
@@ -233,16 +233,16 @@
       "thru": 0,
       "rank": 8
     },
-    "17536": {
-      "name": "J.J. Spaun",
+    "14609": {
+      "name": "Si Woo Kim",
       "pos": "T8",
       "score": -2,
       "today": 0,
       "thru": 0,
       "rank": 9
     },
-    "14609": {
-      "name": "Si Woo Kim",
+    "17536": {
+      "name": "J.J. Spaun",
       "pos": "T8",
       "score": -2,
       "today": 0,
@@ -413,7 +413,7 @@
       "course": "AB",
       "rel": {}
     },
-    "17536": {
+    "14609": {
       "round": 2,
       "start": 1,
       "thru": 0,
@@ -421,7 +421,7 @@
       "course": "AB",
       "rel": {}
     },
-    "14609": {
+    "17536": {
       "round": 2,
       "start": 1,
       "thru": 0,
@@ -469,7 +469,7 @@
       "course": "AB",
       "rel": {}
     },
-    "27774": {
+    "13872": {
       "round": 2,
       "start": 1,
       "thru": 0,
@@ -477,7 +477,7 @@
       "course": "AB",
       "rel": {}
     },
-    "13872": {
+    "27774": {
       "round": 2,
       "start": 1,
       "thru": 0,
@@ -501,19 +501,19 @@
       "course": "AB",
       "rel": {}
     },
-    "14139": {
-      "round": 2,
-      "start": 1,
-      "thru": 2,
-      "today": 1,
-      "course": "AB",
-      "rel": {}
-    },
     "26096": {
       "round": 2,
       "start": 1,
       "thru": 1,
       "today": 0,
+      "course": "AB",
+      "rel": {}
+    },
+    "14139": {
+      "round": 2,
+      "start": 1,
+      "thru": 2,
+      "today": 1,
       "course": "AB",
       "rel": {}
     },
