@@ -158,7 +158,7 @@
         "dg_id": 14139,
         "player_name": "Thomas, Justin",
         "fin_text": "19",
-        "score": "+4"
+        "score": "+3"
       },
       {
         "dg_id": 5321,
@@ -316,9 +316,9 @@
     "14139": {
       "name": "Justin Thomas",
       "pos": "19",
-      "score": 4,
-      "today": 1,
-      "thru": 2,
+      "score": 3,
+      "today": 0,
+      "thru": 3,
       "rank": 19
     },
     "5321": {
@@ -326,7 +326,7 @@
       "pos": "20",
       "score": 7,
       "today": 2,
-      "thru": 2,
+      "thru": 3,
       "rank": 20
     }
   },
@@ -479,6 +479,16 @@
         "1": 1
       }
     },
+    "29433": {
+      "round": 2,
+      "start": 1,
+      "thru": 2,
+      "today": -1,
+      "course": "AB",
+      "rel": {
+        "2": 0
+      }
+    },
     "27774": {
       "round": 2,
       "start": 1,
@@ -497,14 +507,14 @@
       "course": "AB",
       "rel": {}
     },
-    "29433": {
+    "14139": {
       "round": 2,
       "start": 1,
-      "thru": 2,
-      "today": -1,
+      "thru": 3,
+      "today": 0,
       "course": "AB",
       "rel": {
-        "2": 0
+        "3": -1
       }
     },
     "26096": {
@@ -517,21 +527,15 @@
         "2": 0
       }
     },
-    "14139": {
-      "round": 2,
-      "start": 1,
-      "thru": 2,
-      "today": 1,
-      "course": "AB",
-      "rel": {}
-    },
     "5321": {
       "round": 2,
       "start": 1,
-      "thru": 2,
+      "thru": 3,
       "today": 2,
       "course": "AB",
-      "rel": {}
+      "rel": {
+        "3": 0
+      }
     }
   },
   "pars": {
