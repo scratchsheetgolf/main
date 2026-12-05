@@ -143,22 +143,22 @@
         "score": "-1"
       },
       {
-        "dg_id": 24766,
-        "player_name": "Kim, Tom",
-        "fin_text": "T17",
-        "score": "+2"
-      },
-      {
         "dg_id": 23323,
         "player_name": "MacIntyre, Robert",
         "fin_text": "T17",
-        "score": "+2"
+        "score": "+3"
+      },
+      {
+        "dg_id": 24766,
+        "player_name": "Kim, Tom",
+        "fin_text": "T17",
+        "score": "+3"
       },
       {
         "dg_id": 5321,
         "player_name": "Woods, Tiger",
         "fin_text": "19",
-        "score": "+10"
+        "score": "+9"
       },
       {
         "dg_id": 14139,
@@ -297,28 +297,28 @@
       "thru": 0,
       "rank": 16
     },
-    "24766": {
-      "name": "Tom Kim",
-      "pos": "T17",
-      "score": 2,
-      "today": 0,
-      "thru": 0,
-      "rank": 17
-    },
     "23323": {
       "name": "Robert MacIntyre",
       "pos": "T17",
-      "score": 2,
-      "today": 0,
+      "score": 3,
+      "today": 1,
+      "thru": 2,
+      "rank": 17
+    },
+    "24766": {
+      "name": "Tom Kim",
+      "pos": "T17",
+      "score": 3,
+      "today": 1,
       "thru": 1,
       "rank": 18
     },
     "5321": {
       "name": "Tiger Woods",
       "pos": "19",
-      "score": 10,
-      "today": 2,
-      "thru": 1,
+      "score": 9,
+      "today": 1,
+      "thru": 2,
       "rank": 19
     },
     "14139": {
@@ -493,30 +493,35 @@
       "course": "AB",
       "rel": {}
     },
-    "24766": {
-      "round": 3,
-      "start": 1,
-      "thru": 0,
-      "today": 0,
-      "course": "AB",
-      "rel": {}
-    },
     "23323": {
       "round": 3,
       "start": 1,
-      "thru": 1,
-      "today": 0,
+      "thru": 2,
+      "today": 1,
       "course": "AB",
-      "rel": {}
+      "rel": {
+        "2": 1
+      }
+    },
+    "24766": {
+      "round": 3,
+      "start": 1,
+      "thru": 1,
+      "today": 1,
+      "course": "AB",
+      "rel": {
+        "1": 1
+      }
     },
     "5321": {
       "round": 3,
       "start": 1,
-      "thru": 1,
-      "today": 2,
+      "thru": 2,
+      "today": 1,
       "course": "AB",
       "rel": {
-        "1": 2
+        "1": 2,
+        "2": -1
       }
     },
     "14139": {
