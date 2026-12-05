@@ -121,14 +121,14 @@
       {
         "dg_id": 13872,
         "player_name": "Bradley, Keegan",
-        "fin_text": "T13",
-        "score": "-3"
+        "fin_text": "T11",
+        "score": "-4"
       },
       {
         "dg_id": 12965,
         "player_name": "Fowler, Rickie",
-        "fin_text": "T13",
-        "score": "-3"
+        "fin_text": "T11",
+        "score": "-4"
       },
       {
         "dg_id": 26096,
@@ -158,7 +158,7 @@
         "dg_id": 5321,
         "player_name": "Woods, Tiger",
         "fin_text": "19",
-        "score": "+9"
+        "score": "+10"
       },
       {
         "dg_id": 14139,
@@ -254,7 +254,7 @@
       "pos": "T11",
       "score": -4,
       "today": -1,
-      "thru": 1,
+      "thru": 2,
       "rank": 11
     },
     "29197": {
@@ -267,18 +267,18 @@
     },
     "13872": {
       "name": "Keegan Bradley",
-      "pos": "T13",
-      "score": -3,
-      "today": 0,
-      "thru": 1,
+      "pos": "T11",
+      "score": -4,
+      "today": -1,
+      "thru": 2,
       "rank": 13
     },
     "12965": {
       "name": "Rickie Fowler",
-      "pos": "T13",
-      "score": -3,
-      "today": -1,
-      "thru": 2,
+      "pos": "T11",
+      "score": -4,
+      "today": -2,
+      "thru": 3,
       "rank": 14
     },
     "26096": {
@@ -316,9 +316,9 @@
     "5321": {
       "name": "Tiger Woods",
       "pos": "19",
-      "score": 9,
-      "today": 1,
-      "thru": 3,
+      "score": 10,
+      "today": 2,
+      "thru": 4,
       "rank": 19
     },
     "14139": {
@@ -444,11 +444,12 @@
     "29767": {
       "round": 3,
       "start": 1,
-      "thru": 1,
+      "thru": 2,
       "today": -1,
       "course": "AB",
       "rel": {
-        "1": -1
+        "1": -1,
+        "2": 0
       }
     },
     "29197": {
@@ -462,25 +463,7 @@
         "2": 0
       }
     },
-    "17511": {
-      "round": 3,
-      "start": 1,
-      "thru": 0,
-      "today": 0,
-      "course": "AB",
-      "rel": {}
-    },
     "13872": {
-      "round": 3,
-      "start": 1,
-      "thru": 1,
-      "today": 0,
-      "course": "AB",
-      "rel": {
-        "1": 0
-      }
-    },
-    "12965": {
       "round": 3,
       "start": 1,
       "thru": 2,
@@ -489,6 +472,26 @@
       "rel": {
         "1": 0,
         "2": -1
+      }
+    },
+    "17511": {
+      "round": 3,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
+      "course": "AB",
+      "rel": {}
+    },
+    "12965": {
+      "round": 3,
+      "start": 1,
+      "thru": 3,
+      "today": -2,
+      "course": "AB",
+      "rel": {
+        "1": 0,
+        "2": -1,
+        "3": -1
       }
     },
     "27774": {
@@ -544,13 +547,14 @@
     "5321": {
       "round": 3,
       "start": 1,
-      "thru": 3,
-      "today": 1,
+      "thru": 4,
+      "today": 2,
       "course": "AB",
       "rel": {
         "1": 2,
         "2": -1,
-        "3": 0
+        "3": 0,
+        "4": 1
       }
     },
     "14139": {
