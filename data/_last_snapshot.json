@@ -59,14 +59,14 @@
         "score": "-9"
       },
       {
-        "dg_id": 17536,
-        "player_name": "Spaun, J.J.",
+        "dg_id": 19483,
+        "player_name": "Burns, Sam",
         "fin_text": "T3",
         "score": "-8"
       },
       {
-        "dg_id": 19483,
-        "player_name": "Burns, Sam",
+        "dg_id": 17536,
+        "player_name": "Spaun, J.J.",
         "fin_text": "T3",
         "score": "-8"
       },
@@ -83,6 +83,12 @@
         "score": "-6"
       },
       {
+        "dg_id": 26651,
+        "player_name": "Young, Cameron",
+        "fin_text": "T6",
+        "score": "-6"
+      },
+      {
         "dg_id": 29433,
         "player_name": "Bridgeman, Jacob",
         "fin_text": "T6",
@@ -91,12 +97,6 @@
       {
         "dg_id": 13562,
         "player_name": "Matsuyama, Hideki",
-        "fin_text": "T6",
-        "score": "-6"
-      },
-      {
-        "dg_id": 26651,
-        "player_name": "Young, Cameron",
         "fin_text": "T9",
         "score": "-5"
       },
@@ -185,20 +185,20 @@
       "thru": 0,
       "rank": 2
     },
-    "17536": {
-      "name": "J.J. Spaun",
-      "pos": "T3",
-      "score": -8,
-      "today": 0,
-      "thru": 0,
-      "rank": 3
-    },
     "19483": {
       "name": "Sam Burns",
       "pos": "T3",
       "score": -8,
       "today": -2,
       "thru": 2,
+      "rank": 3
+    },
+    "17536": {
+      "name": "J.J. Spaun",
+      "pos": "T3",
+      "score": -8,
+      "today": 0,
+      "thru": 0,
       "rank": 4
     },
     "17646": {
@@ -214,8 +214,16 @@
       "pos": "T6",
       "score": -6,
       "today": 0,
-      "thru": 0,
+      "thru": 1,
       "rank": 6
+    },
+    "26651": {
+      "name": "Cameron Young",
+      "pos": "T6",
+      "score": -6,
+      "today": -1,
+      "thru": 3,
+      "rank": 7
     },
     "29433": {
       "name": "Jacob Bridgeman",
@@ -223,22 +231,14 @@
       "score": -6,
       "today": -1,
       "thru": 2,
-      "rank": 7
+      "rank": 8
     },
     "13562": {
       "name": "Hideki Matsuyama",
-      "pos": "T6",
-      "score": -6,
-      "today": 0,
-      "thru": 0,
-      "rank": 8
-    },
-    "26651": {
-      "name": "Cameron Young",
       "pos": "T9",
       "score": -5,
-      "today": 0,
-      "thru": 2,
+      "today": 1,
+      "thru": 1,
       "rank": 9
     },
     "29197": {
@@ -302,7 +302,7 @@
       "pos": "T15",
       "score": -2,
       "today": -1,
-      "thru": 5,
+      "thru": 6,
       "rank": 17
     },
     "23323": {
@@ -385,14 +385,6 @@
       "course": "AB",
       "rel": {}
     },
-    "17536": {
-      "round": 3,
-      "start": 1,
-      "thru": 0,
-      "today": 0,
-      "course": "AB",
-      "rel": {}
-    },
     "19483": {
       "round": 3,
       "start": 1,
@@ -403,6 +395,14 @@
         "1": -1,
         "2": -1
       }
+    },
+    "17536": {
+      "round": 3,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
+      "course": "AB",
+      "rel": {}
     },
     "17646": {
       "round": 3,
@@ -415,20 +415,23 @@
     "14609": {
       "round": 3,
       "start": 1,
-      "thru": 0,
+      "thru": 1,
       "today": 0,
       "course": "AB",
-      "rel": {}
+      "rel": {
+        "1": 0
+      }
     },
     "26651": {
       "round": 3,
       "start": 1,
-      "thru": 2,
-      "today": 0,
+      "thru": 3,
+      "today": -1,
       "course": "AB",
       "rel": {
         "1": 0,
-        "2": 0
+        "2": 0,
+        "3": -1
       }
     },
     "29433": {
@@ -445,10 +448,12 @@
     "13562": {
       "round": 3,
       "start": 1,
-      "thru": 0,
-      "today": 0,
+      "thru": 1,
+      "today": 1,
       "course": "AB",
-      "rel": {}
+      "rel": {
+        "1": 1
+      }
     },
     "29197": {
       "round": 3,
@@ -549,7 +554,7 @@
     "26096": {
       "round": 3,
       "start": 1,
-      "thru": 5,
+      "thru": 6,
       "today": -1,
       "course": "AB",
       "rel": {
@@ -557,7 +562,8 @@
         "2": 0,
         "3": -2,
         "4": 0,
-        "5": 0
+        "5": 0,
+        "6": 0
       }
     },
     "23323": {
