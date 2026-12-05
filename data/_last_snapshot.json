@@ -107,21 +107,21 @@
         "score": "-5"
       },
       {
-        "dg_id": 29767,
-        "player_name": "Gerard, Ryan",
-        "fin_text": "T11",
-        "score": "-3"
-      },
-      {
         "dg_id": 29197,
         "player_name": "Brennan, Michael",
-        "fin_text": "T11",
+        "fin_text": "11",
+        "score": "-4"
+      },
+      {
+        "dg_id": 29767,
+        "player_name": "Gerard, Ryan",
+        "fin_text": "T12",
         "score": "-3"
       },
       {
         "dg_id": 13872,
         "player_name": "Bradley, Keegan",
-        "fin_text": "T11",
+        "fin_text": "T12",
         "score": "-3"
       },
       {
@@ -143,15 +143,15 @@
         "score": "E"
       },
       {
-        "dg_id": 23323,
-        "player_name": "MacIntyre, Robert",
-        "fin_text": "T17",
-        "score": "+3"
-      },
-      {
         "dg_id": 24766,
         "player_name": "Kim, Tom",
-        "fin_text": "T17",
+        "fin_text": "17",
+        "score": "+1"
+      },
+      {
+        "dg_id": 23323,
+        "player_name": "MacIntyre, Robert",
+        "fin_text": "18",
         "score": "+3"
       },
       {
@@ -249,17 +249,17 @@
       "thru": 0,
       "rank": 10
     },
-    "29767": {
-      "name": "Ryan Gerard",
-      "pos": "T11",
-      "score": -3,
-      "today": 0,
-      "thru": 0,
-      "rank": 11
-    },
     "29197": {
       "name": "Michael Brennan",
-      "pos": "T11",
+      "pos": "11",
+      "score": -4,
+      "today": -1,
+      "thru": 1,
+      "rank": 11
+    },
+    "29767": {
+      "name": "Ryan Gerard",
+      "pos": "T12",
       "score": -3,
       "today": 0,
       "thru": 0,
@@ -267,7 +267,7 @@
     },
     "13872": {
       "name": "Keegan Bradley",
-      "pos": "T11",
+      "pos": "T12",
       "score": -3,
       "today": 0,
       "thru": 0,
@@ -278,7 +278,7 @@
       "pos": "14",
       "score": -2,
       "today": 0,
-      "thru": 0,
+      "thru": 1,
       "rank": 14
     },
     "27774": {
@@ -286,7 +286,7 @@
       "pos": "15",
       "score": -1,
       "today": 0,
-      "thru": 1,
+      "thru": 2,
       "rank": 15
     },
     "26096": {
@@ -294,20 +294,20 @@
       "pos": "16",
       "score": 0,
       "today": 1,
-      "thru": 1,
-      "rank": 16
-    },
-    "23323": {
-      "name": "Robert MacIntyre",
-      "pos": "T17",
-      "score": 3,
-      "today": 1,
       "thru": 2,
-      "rank": 17
+      "rank": 16
     },
     "24766": {
       "name": "Tom Kim",
-      "pos": "T17",
+      "pos": "17",
+      "score": 1,
+      "today": -1,
+      "thru": 3,
+      "rank": 17
+    },
+    "23323": {
+      "name": "Robert MacIntyre",
+      "pos": "18",
       "score": 3,
       "today": 1,
       "thru": 2,
@@ -332,9 +332,13 @@
   },
   "alerts": {
     "round": 3,
-    "sent": [],
-    "last_ts": 0,
-    "times": []
+    "sent": [
+      "hole:24766:3:3"
+    ],
+    "last_ts": 1796489731.2267573,
+    "times": [
+      1796489731.2267573
+    ]
   },
   "wraps": [],
   "last_leaderboard_top5": [
@@ -405,7 +409,7 @@
       "course": "AB",
       "rel": {}
     },
-    "14609": {
+    "26651": {
       "round": 3,
       "start": 1,
       "thru": 0,
@@ -413,7 +417,7 @@
       "course": "AB",
       "rel": {}
     },
-    "26651": {
+    "14609": {
       "round": 3,
       "start": 1,
       "thru": 0,
@@ -437,13 +441,15 @@
       "course": "AB",
       "rel": {}
     },
-    "29767": {
+    "29197": {
       "round": 3,
       "start": 1,
-      "thru": 0,
-      "today": 0,
+      "thru": 1,
+      "today": -1,
       "course": "AB",
-      "rel": {}
+      "rel": {
+        "1": -1
+      }
     },
     "17511": {
       "round": 3,
@@ -453,7 +459,7 @@
       "course": "AB",
       "rel": {}
     },
-    "29197": {
+    "29767": {
       "round": 3,
       "start": 1,
       "thru": 0,
@@ -472,6 +478,17 @@
     "27774": {
       "round": 3,
       "start": 1,
+      "thru": 2,
+      "today": 0,
+      "course": "AB",
+      "rel": {
+        "1": 0,
+        "2": 0
+      }
+    },
+    "12965": {
+      "round": 3,
+      "start": 1,
       "thru": 1,
       "today": 0,
       "course": "AB",
@@ -479,22 +496,27 @@
         "1": 0
       }
     },
-    "12965": {
+    "24766": {
       "round": 3,
       "start": 1,
-      "thru": 0,
-      "today": 0,
+      "thru": 3,
+      "today": -1,
       "course": "AB",
-      "rel": {}
+      "rel": {
+        "1": 1,
+        "2": 0,
+        "3": -2
+      }
     },
     "26096": {
       "round": 3,
       "start": 1,
-      "thru": 1,
+      "thru": 2,
       "today": 1,
       "course": "AB",
       "rel": {
-        "1": 1
+        "1": 1,
+        "2": 0
       }
     },
     "23323": {
@@ -505,17 +527,6 @@
       "course": "AB",
       "rel": {
         "2": 1
-      }
-    },
-    "24766": {
-      "round": 3,
-      "start": 1,
-      "thru": 2,
-      "today": 1,
-      "course": "AB",
-      "rel": {
-        "1": 1,
-        "2": 0
       }
     },
     "5321": {
