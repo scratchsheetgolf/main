@@ -143,14 +143,14 @@
         "score": "-1"
       },
       {
-        "dg_id": 23323,
-        "player_name": "MacIntyre, Robert",
+        "dg_id": 24766,
+        "player_name": "Kim, Tom",
         "fin_text": "T17",
         "score": "+3"
       },
       {
-        "dg_id": 24766,
-        "player_name": "Kim, Tom",
+        "dg_id": 23323,
+        "player_name": "MacIntyre, Robert",
         "fin_text": "T17",
         "score": "+3"
       },
@@ -297,20 +297,20 @@
       "thru": 0,
       "rank": 16
     },
-    "23323": {
-      "name": "Robert MacIntyre",
+    "24766": {
+      "name": "Tom Kim",
       "pos": "T17",
       "score": 3,
       "today": 1,
       "thru": 2,
       "rank": 17
     },
-    "24766": {
-      "name": "Tom Kim",
+    "23323": {
+      "name": "Robert MacIntyre",
       "pos": "T17",
       "score": 3,
       "today": 1,
-      "thru": 1,
+      "thru": 2,
       "rank": 18
     },
     "5321": {
@@ -493,6 +493,17 @@
       "course": "AB",
       "rel": {}
     },
+    "24766": {
+      "round": 3,
+      "start": 1,
+      "thru": 2,
+      "today": 1,
+      "course": "AB",
+      "rel": {
+        "1": 1,
+        "2": 0
+      }
+    },
     "23323": {
       "round": 3,
       "start": 1,
@@ -501,16 +512,6 @@
       "course": "AB",
       "rel": {
         "2": 1
-      }
-    },
-    "24766": {
-      "round": 3,
-      "start": 1,
-      "thru": 1,
-      "today": 1,
-      "course": "AB",
-      "rel": {
-        "1": 1
       }
     },
     "5321": {
