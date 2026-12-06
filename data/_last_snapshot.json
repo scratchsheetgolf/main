@@ -71,12 +71,6 @@
         "score": "-14"
       },
       {
-        "dg_id": 19895,
-        "player_name": "Schauffele, Xander",
-        "fin_text": "T5",
-        "score": "-13"
-      },
-      {
         "dg_id": 19483,
         "player_name": "Burns, Sam",
         "fin_text": "T5",
@@ -91,7 +85,13 @@
       {
         "dg_id": 29433,
         "player_name": "Bridgeman, Jacob",
-        "fin_text": "8",
+        "fin_text": "T7",
+        "score": "-12"
+      },
+      {
+        "dg_id": 19895,
+        "player_name": "Schauffele, Xander",
+        "fin_text": "T7",
         "score": "-12"
       },
       {
@@ -198,16 +198,8 @@
       "pos": "4",
       "score": -14,
       "today": -2,
-      "thru": 15,
+      "thru": 16,
       "rank": 4
-    },
-    "19895": {
-      "name": "Xander Schauffele",
-      "pos": "T5",
-      "score": -13,
-      "today": 0,
-      "thru": 15,
-      "rank": 5
     },
     "19483": {
       "name": "Sam Burns",
@@ -215,21 +207,29 @@
       "score": -13,
       "today": 1,
       "thru": 14,
-      "rank": 6
+      "rank": 5
     },
     "17536": {
       "name": "J.J. Spaun",
       "pos": "T5",
       "score": -13,
       "today": -1,
-      "thru": 16,
-      "rank": 7
+      "thru": 17,
+      "rank": 6
     },
     "29433": {
       "name": "Jacob Bridgeman",
-      "pos": "8",
+      "pos": "T7",
       "score": -12,
       "today": -4,
+      "thru": 17,
+      "rank": 7
+    },
+    "19895": {
+      "name": "Xander Schauffele",
+      "pos": "T7",
+      "score": -12,
+      "today": 1,
       "thru": 16,
       "rank": 8
     },
@@ -549,7 +549,7 @@
     "14609": {
       "round": 4,
       "start": 1,
-      "thru": 15,
+      "thru": 16,
       "today": -2,
       "course": "AB",
       "rel": {
@@ -567,31 +567,8 @@
         "12": 1,
         "13": 0,
         "14": -1,
-        "15": 1
-      }
-    },
-    "19895": {
-      "round": 4,
-      "start": 1,
-      "thru": 15,
-      "today": 0,
-      "course": "AB",
-      "rel": {
-        "1": -1,
-        "2": 0,
-        "3": -1,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 1,
-        "8": 0,
-        "9": 0,
-        "10": 0,
-        "11": 0,
-        "12": 1,
-        "13": 0,
-        "14": 0,
-        "15": 0
+        "15": 1,
+        "16": 0
       }
     },
     "19483": {
@@ -620,7 +597,7 @@
     "29433": {
       "round": 4,
       "start": 1,
-      "thru": 16,
+      "thru": 17,
       "today": -4,
       "course": "AB",
       "rel": {
@@ -639,13 +616,39 @@
         "13": -1,
         "14": 0,
         "15": -1,
-        "16": 0
+        "16": 0,
+        "17": 0
+      }
+    },
+    "19895": {
+      "round": 4,
+      "start": 1,
+      "thru": 16,
+      "today": 1,
+      "course": "AB",
+      "rel": {
+        "1": -1,
+        "2": 0,
+        "3": -1,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 1,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 1,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 1
       }
     },
     "17536": {
       "round": 4,
       "start": 1,
-      "thru": 16,
+      "thru": 17,
       "today": -1,
       "course": "AB",
       "rel": {
@@ -664,7 +667,8 @@
         "13": 0,
         "14": 1,
         "15": -1,
-        "16": -1
+        "16": -1,
+        "17": 0
       }
     },
     "29767": {
