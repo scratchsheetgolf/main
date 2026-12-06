@@ -77,14 +77,14 @@
         "score": "-13"
       },
       {
-        "dg_id": 17536,
-        "player_name": "Spaun, J.J.",
+        "dg_id": 14609,
+        "player_name": "Kim, Si Woo",
         "fin_text": "T6",
         "score": "-12"
       },
       {
-        "dg_id": 14609,
-        "player_name": "Kim, Si Woo",
+        "dg_id": 17536,
+        "player_name": "Spaun, J.J.",
         "fin_text": "T6",
         "score": "-12"
       },
@@ -209,16 +209,16 @@
       "thru": 0,
       "rank": 5
     },
-    "17536": {
-      "name": "J.J. Spaun",
+    "14609": {
+      "name": "Si Woo Kim",
       "pos": "T6",
       "score": -12,
       "today": 0,
       "thru": 0,
       "rank": 6
     },
-    "14609": {
-      "name": "Si Woo Kim",
+    "17536": {
+      "name": "J.J. Spaun",
       "pos": "T6",
       "score": -12,
       "today": 0,
@@ -238,7 +238,7 @@
       "pos": "T9",
       "score": -7,
       "today": 0,
-      "thru": 0,
+      "thru": 1,
       "rank": 9
     },
     "13872": {
@@ -254,7 +254,7 @@
       "pos": "11",
       "score": -6,
       "today": 0,
-      "thru": 0,
+      "thru": 1,
       "rank": 11
     },
     "13562": {
@@ -405,7 +405,7 @@
       "course": "AB",
       "rel": {}
     },
-    "17536": {
+    "14609": {
       "round": 4,
       "start": 1,
       "thru": 0,
@@ -413,7 +413,7 @@
       "course": "AB",
       "rel": {}
     },
-    "14609": {
+    "17536": {
       "round": 4,
       "start": 1,
       "thru": 0,
@@ -432,10 +432,22 @@
     "29767": {
       "round": 4,
       "start": 1,
-      "thru": 0,
+      "thru": 1,
       "today": 0,
       "course": "AB",
-      "rel": {}
+      "rel": {
+        "1": 0
+      }
+    },
+    "29197": {
+      "round": 4,
+      "start": 1,
+      "thru": 1,
+      "today": 0,
+      "course": "AB",
+      "rel": {
+        "1": 0
+      }
     },
     "13872": {
       "round": 4,
@@ -447,14 +459,6 @@
         "1": 0,
         "2": -1
       }
-    },
-    "29197": {
-      "round": 4,
-      "start": 1,
-      "thru": 0,
-      "today": 0,
-      "course": "AB",
-      "rel": {}
     },
     "13562": {
       "round": 4,
