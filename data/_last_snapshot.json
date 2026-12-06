@@ -101,14 +101,14 @@
         "score": "-7"
       },
       {
-        "dg_id": 13872,
-        "player_name": "Bradley, Keegan",
+        "dg_id": 29197,
+        "player_name": "Brennan, Michael",
         "fin_text": "T10",
         "score": "-6"
       },
       {
-        "dg_id": 29197,
-        "player_name": "Brennan, Michael",
+        "dg_id": 13872,
+        "player_name": "Bradley, Keegan",
         "fin_text": "T10",
         "score": "-6"
       },
@@ -119,8 +119,8 @@
         "score": "-5"
       },
       {
-        "dg_id": 12965,
-        "player_name": "Fowler, Rickie",
+        "dg_id": 17511,
+        "player_name": "Straka, Sepp",
         "fin_text": "T13",
         "score": "-4"
       },
@@ -131,10 +131,10 @@
         "score": "-4"
       },
       {
-        "dg_id": 17511,
-        "player_name": "Straka, Sepp",
-        "fin_text": "15",
-        "score": "-3"
+        "dg_id": 12965,
+        "player_name": "Fowler, Rickie",
+        "fin_text": "T13",
+        "score": "-4"
       },
       {
         "dg_id": 27774,
@@ -146,7 +146,7 @@
         "dg_id": 26096,
         "player_name": "Bhatia, Akshay",
         "fin_text": "17",
-        "score": "+1"
+        "score": "+2"
       },
       {
         "dg_id": 23323,
@@ -241,16 +241,16 @@
       "thru": 0,
       "rank": 9
     },
-    "13872": {
-      "name": "Keegan Bradley",
+    "29197": {
+      "name": "Michael Brennan",
       "pos": "T10",
       "score": -6,
       "today": 0,
       "thru": 0,
       "rank": 10
     },
-    "29197": {
-      "name": "Michael Brennan",
+    "13872": {
+      "name": "Keegan Bradley",
       "pos": "T10",
       "score": -6,
       "today": 0,
@@ -265,12 +265,12 @@
       "thru": 0,
       "rank": 12
     },
-    "12965": {
-      "name": "Rickie Fowler",
+    "17511": {
+      "name": "Sepp Straka",
       "pos": "T13",
       "score": -4,
       "today": 0,
-      "thru": 0,
+      "thru": 2,
       "rank": 13
     },
     "24766": {
@@ -281,12 +281,12 @@
       "thru": 0,
       "rank": 14
     },
-    "17511": {
-      "name": "Sepp Straka",
-      "pos": "15",
-      "score": -3,
-      "today": 1,
-      "thru": 1,
+    "12965": {
+      "name": "Rickie Fowler",
+      "pos": "T13",
+      "score": -4,
+      "today": 0,
+      "thru": 0,
       "rank": 15
     },
     "27774": {
@@ -294,15 +294,15 @@
       "pos": "16",
       "score": 0,
       "today": 0,
-      "thru": 2,
+      "thru": 3,
       "rank": 16
     },
     "26096": {
       "name": "Akshay Bhatia",
       "pos": "17",
-      "score": 1,
-      "today": 1,
-      "thru": 1,
+      "score": 2,
+      "today": 2,
+      "thru": 2,
       "rank": 17
     },
     "23323": {
@@ -318,7 +318,7 @@
       "pos": "19",
       "score": 8,
       "today": -1,
-      "thru": 3,
+      "thru": 4,
       "rank": 19
     },
     "14139": {
@@ -437,7 +437,7 @@
       "course": "AB",
       "rel": {}
     },
-    "13872": {
+    "29197": {
       "round": 4,
       "start": 1,
       "thru": 0,
@@ -445,7 +445,7 @@
       "course": "AB",
       "rel": {}
     },
-    "29197": {
+    "13872": {
       "round": 4,
       "start": 1,
       "thru": 0,
@@ -456,12 +456,13 @@
     "5321": {
       "round": 4,
       "start": 1,
-      "thru": 3,
+      "thru": 4,
       "today": -1,
       "course": "AB",
       "rel": {
         "2": 0,
-        "3": -1
+        "3": -1,
+        "4": 0
       }
     },
     "13562": {
@@ -472,7 +473,18 @@
       "course": "AB",
       "rel": {}
     },
-    "12965": {
+    "17511": {
+      "round": 4,
+      "start": 1,
+      "thru": 2,
+      "today": 0,
+      "course": "AB",
+      "rel": {
+        "1": 1,
+        "2": -1
+      }
+    },
+    "24766": {
       "round": 4,
       "start": 1,
       "thru": 0,
@@ -480,35 +492,27 @@
       "course": "AB",
       "rel": {}
     },
-    "17511": {
-      "round": 4,
-      "start": 1,
-      "thru": 1,
-      "today": 1,
-      "course": "AB",
-      "rel": {
-        "1": 1
-      }
-    },
     "26096": {
       "round": 4,
       "start": 1,
-      "thru": 1,
-      "today": 1,
+      "thru": 2,
+      "today": 2,
       "course": "AB",
       "rel": {
-        "1": 1
+        "1": 1,
+        "2": 1
       }
     },
     "27774": {
       "round": 4,
       "start": 1,
-      "thru": 2,
+      "thru": 3,
       "today": 0,
       "course": "AB",
       "rel": {
         "1": 0,
-        "2": 0
+        "2": 0,
+        "3": 0
       }
     },
     "23323": {
@@ -522,7 +526,7 @@
         "2": 1
       }
     },
-    "24766": {
+    "12965": {
       "round": 4,
       "start": 1,
       "thru": 0,
