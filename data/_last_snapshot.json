@@ -137,14 +137,14 @@
         "score": "-4"
       },
       {
-        "dg_id": 27774,
-        "player_name": "Gotterup, Chris",
+        "dg_id": 26096,
+        "player_name": "Bhatia, Akshay",
         "fin_text": "T16",
         "score": "E"
       },
       {
-        "dg_id": 26096,
-        "player_name": "Bhatia, Akshay",
+        "dg_id": 27774,
+        "player_name": "Gotterup, Chris",
         "fin_text": "T16",
         "score": "E"
       },
@@ -289,20 +289,20 @@
       "thru": 0,
       "rank": 15
     },
-    "27774": {
-      "name": "Chris Gotterup",
-      "pos": "T16",
-      "score": 0,
-      "today": 0,
-      "thru": 0,
-      "rank": 16
-    },
     "26096": {
       "name": "Akshay Bhatia",
       "pos": "T16",
       "score": 0,
       "today": 0,
       "thru": 0,
+      "rank": 16
+    },
+    "27774": {
+      "name": "Chris Gotterup",
+      "pos": "T16",
+      "score": 0,
+      "today": 0,
+      "thru": 1,
       "rank": 17
     },
     "23323": {
@@ -310,7 +310,7 @@
       "pos": "18",
       "score": 3,
       "today": 0,
-      "thru": 0,
+      "thru": 1,
       "rank": 18
     },
     "5321": {
@@ -445,7 +445,7 @@
       "course": "AB",
       "rel": {}
     },
-    "13872": {
+    "13562": {
       "round": 4,
       "start": 1,
       "thru": 0,
@@ -453,17 +453,7 @@
       "course": "AB",
       "rel": {}
     },
-    "5321": {
-      "round": 4,
-      "start": 1,
-      "thru": 2,
-      "today": 0,
-      "course": "AB",
-      "rel": {
-        "2": 0
-      }
-    },
-    "13562": {
+    "13872": {
       "round": 4,
       "start": 1,
       "thru": 0,
@@ -487,14 +477,6 @@
       "course": "AB",
       "rel": {}
     },
-    "27774": {
-      "round": 4,
-      "start": 1,
-      "thru": 0,
-      "today": 0,
-      "course": "AB",
-      "rel": {}
-    },
     "26096": {
       "round": 4,
       "start": 1,
@@ -503,13 +485,35 @@
       "course": "AB",
       "rel": {}
     },
+    "27774": {
+      "round": 4,
+      "start": 1,
+      "thru": 1,
+      "today": 0,
+      "course": "AB",
+      "rel": {
+        "1": 0
+      }
+    },
     "23323": {
       "round": 4,
       "start": 1,
-      "thru": 0,
+      "thru": 1,
       "today": 0,
       "course": "AB",
-      "rel": {}
+      "rel": {
+        "1": 0
+      }
+    },
+    "5321": {
+      "round": 4,
+      "start": 1,
+      "thru": 2,
+      "today": 0,
+      "course": "AB",
+      "rel": {
+        "2": 0
+      }
     },
     "24766": {
       "round": 4,
