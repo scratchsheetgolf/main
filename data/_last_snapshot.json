@@ -125,16 +125,16 @@
         "score": "-4"
       },
       {
-        "dg_id": 17511,
-        "player_name": "Straka, Sepp",
-        "fin_text": "T13",
-        "score": "-4"
-      },
-      {
         "dg_id": 24766,
         "player_name": "Kim, Tom",
         "fin_text": "T13",
         "score": "-4"
+      },
+      {
+        "dg_id": 17511,
+        "player_name": "Straka, Sepp",
+        "fin_text": "15",
+        "score": "-3"
       },
       {
         "dg_id": 27774,
@@ -273,20 +273,20 @@
       "thru": 0,
       "rank": 13
     },
-    "17511": {
-      "name": "Sepp Straka",
-      "pos": "T13",
-      "score": -4,
-      "today": 0,
-      "thru": 0,
-      "rank": 14
-    },
     "24766": {
       "name": "Tom Kim",
       "pos": "T13",
       "score": -4,
       "today": 0,
       "thru": 0,
+      "rank": 14
+    },
+    "17511": {
+      "name": "Sepp Straka",
+      "pos": "15",
+      "score": -3,
+      "today": 1,
+      "thru": 1,
       "rank": 15
     },
     "27774": {
@@ -445,6 +445,14 @@
       "course": "AB",
       "rel": {}
     },
+    "29197": {
+      "round": 4,
+      "start": 1,
+      "thru": 0,
+      "today": 0,
+      "course": "AB",
+      "rel": {}
+    },
     "5321": {
       "round": 4,
       "start": 1,
@@ -475,18 +483,12 @@
     "17511": {
       "round": 4,
       "start": 1,
-      "thru": 0,
-      "today": 0,
+      "thru": 1,
+      "today": 1,
       "course": "AB",
-      "rel": {}
-    },
-    "29197": {
-      "round": 4,
-      "start": 1,
-      "thru": 0,
-      "today": 0,
-      "course": "AB",
-      "rel": {}
+      "rel": {
+        "1": 1
+      }
     },
     "26096": {
       "round": 4,
