@@ -334,10 +334,13 @@
     "round": 4,
     "sent": [
       "hole:26651:4:3",
-      "hole:29197:4:14"
+      "hole:29197:4:14",
+      "charge:18417:4"
     ],
-    "last_ts": 1796585728.8373182,
-    "times": []
+    "last_ts": 1796590232.5593836,
+    "times": [
+      1796590232.5593836
+    ]
   },
   "wraps": [],
   "last_leaderboard_top5": [
@@ -891,6 +894,6 @@
       "18": 4
     }
   },
-  "last_public_post_ts": 1796588744.7116907,
+  "last_public_post_ts": 1796590296.3729925,
   "final_posted": "The RSM Classic"
 }
