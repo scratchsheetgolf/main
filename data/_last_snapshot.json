@@ -40,11 +40,11 @@
   },
   "event_name": "Hero World Challenge",
   "leader_name": "Scottie Scheffler",
-  "last_leaderboard_post_ts": 1796588744.7116907,
+  "last_leaderboard_post_ts": 1796592633.2071474,
   "standings": {
     "event_name": "Hero World Challenge",
     "round": 4,
-    "final": false,
+    "final": true,
     "event_stats": [
       {
         "dg_id": 18417,
@@ -174,7 +174,7 @@
       "pos": "1",
       "score": -22,
       "today": -8,
-      "thru": 17,
+      "thru": 18,
       "rank": 1
     },
     "26651": {
@@ -347,34 +347,34 @@
     {
       "pos": "1",
       "name": "Scottie Scheffler",
-      "score": "-20"
+      "score": "-22"
     },
     {
       "pos": "2",
       "name": "Cameron Young",
-      "score": "-18"
+      "score": "-20"
     },
     {
-      "pos": "3",
-      "name": "Si Woo Kim",
-      "score": "-15"
-    },
-    {
-      "pos": "4",
+      "pos": "T3",
       "name": "Sam Burns",
       "score": "-14"
     },
     {
-      "pos": "T5",
+      "pos": "T3",
+      "name": "Si Woo Kim",
+      "score": "-14"
+    },
+    {
+      "pos": "T3",
       "name": "Xander Schauffele",
-      "score": "-13"
+      "score": "-14"
     }
   ],
   "holes": {
     "18417": {
       "round": 4,
       "start": 1,
-      "thru": 17,
+      "thru": 18,
       "today": -8,
       "course": "AB",
       "rel": {
@@ -394,33 +394,7 @@
         "14": -1,
         "15": -1,
         "16": 0,
-        "17": 0
-      }
-    },
-    "26651": {
-      "round": 4,
-      "start": 1,
-      "thru": 18,
-      "today": -7,
-      "course": "AB",
-      "rel": {
-        "1": 0,
-        "2": 0,
-        "3": -2,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 1,
-        "8": 0,
-        "9": -1,
-        "10": -1,
-        "11": 0,
-        "12": 1,
-        "13": -1,
-        "14": -2,
-        "15": -1,
-        "16": 0,
-        "17": -1,
+        "17": 0,
         "18": 0
       }
     },
@@ -527,6 +501,33 @@
         "14": 1,
         "15": 0,
         "16": 1,
+        "17": -1,
+        "18": 0
+      }
+    },
+    "26651": {
+      "round": 4,
+      "start": 1,
+      "thru": 18,
+      "today": -7,
+      "course": "AB",
+      "rel": {
+        "1": 0,
+        "2": 0,
+        "3": -2,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 1,
+        "8": 0,
+        "9": -1,
+        "10": -1,
+        "11": 0,
+        "12": 1,
+        "13": -1,
+        "14": -2,
+        "15": -1,
+        "16": 0,
         "17": -1,
         "18": 0
       }
@@ -913,6 +914,6 @@
       "18": 4
     }
   },
-  "last_public_post_ts": 1796590296.3729925,
-  "final_posted": "The RSM Classic"
+  "last_public_post_ts": 1796592633.2071474,
+  "final_posted": "Hero World Challenge"
 }
