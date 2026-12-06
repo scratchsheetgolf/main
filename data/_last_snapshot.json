@@ -55,19 +55,19 @@
       {
         "dg_id": 26651,
         "player_name": "Young, Cameron",
-        "fin_text": "T2",
+        "fin_text": "2",
         "score": "-15"
       },
       {
         "dg_id": 19895,
         "player_name": "Schauffele, Xander",
-        "fin_text": "T2",
-        "score": "-15"
+        "fin_text": "T3",
+        "score": "-14"
       },
       {
         "dg_id": 19483,
         "player_name": "Burns, Sam",
-        "fin_text": "4",
+        "fin_text": "T3",
         "score": "-14"
       },
       {
@@ -143,16 +143,16 @@
         "score": "-2"
       },
       {
-        "dg_id": 26096,
-        "player_name": "Bhatia, Akshay",
-        "fin_text": "17",
+        "dg_id": 23323,
+        "player_name": "MacIntyre, Robert",
+        "fin_text": "T17",
         "score": "+2"
       },
       {
-        "dg_id": 23323,
-        "player_name": "MacIntyre, Robert",
-        "fin_text": "18",
-        "score": "+3"
+        "dg_id": 26096,
+        "player_name": "Bhatia, Akshay",
+        "fin_text": "T17",
+        "score": "+2"
       },
       {
         "dg_id": 5321,
@@ -179,7 +179,7 @@
     },
     "26651": {
       "name": "Cameron Young",
-      "pos": "T2",
+      "pos": "2",
       "score": -15,
       "today": -2,
       "thru": 6,
@@ -187,18 +187,18 @@
     },
     "19895": {
       "name": "Xander Schauffele",
-      "pos": "T2",
-      "score": -15,
-      "today": -2,
-      "thru": 6,
+      "pos": "T3",
+      "score": -14,
+      "today": -1,
+      "thru": 7,
       "rank": 3
     },
     "19483": {
       "name": "Sam Burns",
-      "pos": "4",
+      "pos": "T3",
       "score": -14,
       "today": 0,
-      "thru": 5,
+      "thru": 6,
       "rank": 4
     },
     "17646": {
@@ -270,7 +270,7 @@
       "pos": "T13",
       "score": -5,
       "today": -1,
-      "thru": 11,
+      "thru": 12,
       "rank": 13
     },
     "13562": {
@@ -297,20 +297,20 @@
       "thru": 14,
       "rank": 16
     },
+    "23323": {
+      "name": "Robert MacIntyre",
+      "pos": "T17",
+      "score": 2,
+      "today": -1,
+      "thru": 15,
+      "rank": 17
+    },
     "26096": {
       "name": "Akshay Bhatia",
-      "pos": "17",
+      "pos": "T17",
       "score": 2,
       "today": 2,
       "thru": 12,
-      "rank": 17
-    },
-    "23323": {
-      "name": "Robert MacIntyre",
-      "pos": "18",
-      "score": 3,
-      "today": 0,
-      "thru": 14,
       "rank": 18
     },
     "5321": {
@@ -401,8 +401,8 @@
     "19895": {
       "round": 4,
       "start": 1,
-      "thru": 6,
-      "today": -2,
+      "thru": 7,
+      "today": -1,
       "course": "AB",
       "rel": {
         "1": -1,
@@ -410,13 +410,14 @@
         "3": -1,
         "4": 0,
         "5": 0,
-        "6": 0
+        "6": 0,
+        "7": 1
       }
     },
     "19483": {
       "round": 4,
       "start": 1,
-      "thru": 5,
+      "thru": 6,
       "today": 0,
       "course": "AB",
       "rel": {
@@ -424,7 +425,8 @@
         "2": 0,
         "3": -1,
         "4": 0,
-        "5": 0
+        "5": 0,
+        "6": 0
       }
     },
     "17646": {
@@ -555,7 +557,7 @@
     "24766": {
       "round": 4,
       "start": 1,
-      "thru": 11,
+      "thru": 12,
       "today": -1,
       "course": "AB",
       "rel": {
@@ -569,7 +571,8 @@
         "8": -1,
         "9": 0,
         "10": 0,
-        "11": 0
+        "11": 0,
+        "12": 0
       }
     },
     "29767": {
@@ -631,25 +634,28 @@
         "12": 0
       }
     },
-    "26096": {
+    "23323": {
       "round": 4,
       "start": 1,
-      "thru": 12,
-      "today": 2,
+      "thru": 15,
+      "today": -1,
       "course": "AB",
       "rel": {
-        "1": 1,
+        "1": 0,
         "2": 1,
         "3": -1,
-        "4": 1,
-        "5": -1,
-        "6": 0,
-        "7": -1,
+        "4": -1,
+        "5": 0,
+        "6": -1,
+        "7": 1,
         "8": 0,
-        "9": -1,
+        "9": 1,
         "10": 0,
-        "11": 0,
-        "12": 3
+        "11": 1,
+        "12": 0,
+        "13": 0,
+        "14": -1,
+        "15": -1
       }
     },
     "27774": {
@@ -675,27 +681,25 @@
         "14": 0
       }
     },
-    "23323": {
+    "26096": {
       "round": 4,
       "start": 1,
-      "thru": 14,
-      "today": 0,
+      "thru": 12,
+      "today": 2,
       "course": "AB",
       "rel": {
-        "1": 0,
+        "1": 1,
         "2": 1,
         "3": -1,
-        "4": -1,
-        "5": 0,
-        "6": -1,
-        "7": 1,
+        "4": 1,
+        "5": -1,
+        "6": 0,
+        "7": -1,
         "8": 0,
-        "9": 1,
+        "9": -1,
         "10": 0,
-        "11": 1,
-        "12": 0,
-        "13": 0,
-        "14": -1
+        "11": 0,
+        "12": 3
       }
     },
     "13562": {
