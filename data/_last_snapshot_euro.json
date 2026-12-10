@@ -1721,10 +1721,13 @@
   "alerts": {
     "round": 1,
     "sent": [
-      "hole:11952:1:5"
+      "hole:11952:1:5",
+      "charge:19421:1"
     ],
-    "last_ts": 1796876139.4054022,
-    "times": []
+    "last_ts": 1796884540.3430178,
+    "times": [
+      1796884540.3430178
+    ]
   },
   "wraps": [],
   "last_leaderboard_top5": [
